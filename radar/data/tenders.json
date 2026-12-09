@@ -1,8 +1,35 @@
 {
-  "generated_at": "2026-12-08T07:25:48.224897+00:00",
+  "generated_at": "2026-12-09T06:29:01.175877+00:00",
   "sumber_catatan": "Sinyal dari Google News RSS — bukan daftar tender resmi yang lengkap dan tidak real-time atas semua LPSE.",
   "errors": [],
   "items": [
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Pengadaan Pakaian Dinas Pemkot Bandar Lampung Rp2,49 M Disorot",
+      "instansi_terdeteksi": "Dinas Pemkot Bandar Lampung Rp",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWZ0U1QzZmczQ2RMQU95ajZWUjZxT0ZCRVVTZ3Vrcnd3emI2djdWVHdscTN5dVE3TUJwY29ncjdwTTdsaDNqVjdfYWZYZ1NHcVpzSU0tVUV4Q0U0LWNaZkk0XzBuTnhERFhEZkxkYXZvTE5MbHV3OVpLOHRxLVI4VnhvVENKbloxTm4wa0lxbjA5WmNjWjdYczhJZTR4RHA2WXBOVXYzbEZEN0ZEakVhdllPWGN0UDJFZ0Y0RFBrbGZoR09fN2YzNjhkZXY4TVBhVGdrM3hXdS0xejd1X21GUg?oc=5",
+      "sumber": "google_news_rss (LIDIK ID)",
+      "published": "2026-12-08T12:08:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Pengadaan Pakaian Dinas Pemkot Bandar Lampung Rp2,49 Miliar Disorot, BALAK Pertanyakan Urgensi",
+      "instansi_terdeteksi": "Dinas Pemkot Bandar Lampung Rp",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTkRHM3BEWjVfV2M5QWtRVDVrNXhialBBRWtPNlpQNXFxdE9Qbm9GdlV6X2RUcXRpeWZGRFJMYkhNamF4bkU0dzJfMzlWNzQtbE1ocWpyRWtVS1FmODFzYUFvcHQ3ZnAyMWs5bm5ZTnJyUHNjMEZPOHE5ZEdic2o0Q1hxbzN1TU1ucV9nbW9BczhiMEJLcTZ4U1BaWWg0anRhcnFoWTY4OGtNU043TmIxQ0s3VFFIelZL?oc=5",
+      "sumber": "google_news_rss (LIDIK ID)",
+      "published": "2026-12-08T10:20:00+00:00"
+    },
+    {
+      "keyword": "pengadaan seragam",
+      "judul": "Tak Perlu Beli Seragam, Bunda PAUD Tabalong Mulai Bagikan Seragam Gratis untuk Anak TK",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUk1TNFJfQjhtOEd5Wmx0b1pWMzI3ZTFxekdqRFpqTVM0Q3dNNENObmw5bzdkQ0tUS2JrSG1yb1NzQUxuTkFOMEF0YlprTHh3RW1TY0ViMm9PT3NSZnViZ2IwRzdqam9DUVVFU05ob2lnVDB0OE1YWkJrLUlfTkFiaGViZDgyRVdYTjRBRkljbkFBdi1MUUdPNHBIa0VGSHVKLXJtR3k3MEZhZW5RWmtr?oc=5",
+      "sumber": "google_news_rss (majalahfakta.id)",
+      "published": "2026-12-08T08:23:07+00:00"
+    },
     {
       "keyword": "pengadaan seragam",
       "judul": "63 Ribu Lebih Seragam Sekolah Gratis Mulai Dibagikan di Tabalong",
@@ -10,7 +37,7 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbG1MRjhIanVVUjNsYlBaQ1l1VF9mc2puRFU5dGdVODkwN3dJZWdGeDRaRjN0SmtGbnZrQ1JRcXc3U0Y5UkhOX0xGdnBGWkl0cE1XYXJJRjdHemhfUlpPQV9MNGpEZ0VKa0psdmVaaTJKblFDdURuQXE2aHZqYjNCWUdkQTN5OWF0RWp3SURhTDFWeXlHcTJMSWNhVnZ3QjBHSlZOYjd3?oc=5",
       "sumber": "google_news_rss (lenteraKalimantan.com)",
-      "published": "2026-12-08T02:34:17+00:00"
+      "published": "2026-12-08T02:44:11+00:00"
     },
     {
       "keyword": "tender seragam",
@@ -45,8 +72,26 @@
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "tidak_diketahui",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPODlZbklpMVRHcU00dDU5cjJhc1F5dko3am5IMDdxRWlHTmMwQTNVc3RaX0UyVUh6anduVDBMd2hkVkQ3cHpOUFpnXzlmcV9hTnBoS3h1TXpHUFpDU1NuSjZXdUZSdHNNSnotOXM3NVpGMkVFNnU5TlRtV1FFVEQzcTREQWhIZjZobkRNQ3FMYlBZbGFnVWctOVRDZGk4c3ZBSENhcjViTjktdzlVUHZKOVd6emxfZjJWenUyOTg1TXhSRjRRQWpOWHhJM214bjNiRlE?oc=5",
-      "sumber": "google_news_rss (Metro Times News)",
+      "sumber": "google_news_rss (metrotimes.news)",
       "published": "2026-12-06T03:32:56+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Termin Pertama 30 Persen Rampung, Seragam Sekolah Prabumulih Segera Didistribusikan",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeHlUS3dYeUlHN0hxcnFtODNLOUtUbURMOGJPc1RkdzVZMlZleFlFWnphY3U2aWdKTG43WERGcjd2REFscEF0N25NR0VWSUptbTM1TG5aN0lzd1NjeHpsYk1YQkhPRmhsbWpzTTU1bnY5VV9nNS1lQVRnSnhWU0o0LVh5d3dDanotc01PQ1ctem9BRXpqb0FBbkJ0eC0xNlFiNHZyOHF4bnBuSENENnc?oc=5",
+      "sumber": "google_news_rss (Info Media Kota)",
+      "published": "2026-12-04T14:36:40+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Termin Pertama 30 Persen Terpenuhi, Baju Seragam Sekolah Siap Didistribusikan Kepenerima Manfaat",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQck04RGVNUGZEQkVSM0Y1aVFUa1BRelRReFNiUlJhaFlZRTFUYkREenNOZXNoNnhfbndfSUVZdjhINDBXMll6MkYtbUhmSEtQMkhKS2t3ZWNvT1hsYVN5ZUpsWTBaSC1ZaXp0YzBiWERMQ3JUSjI3QlBIWXFtSFZNcU13UXE4SGhBMFhDY3RZVUF2Nml2S3ExbFVzZnp3b09hcExaU0oxZC1XVFJFR243UG9UcUdGNmNKUmI3bw?oc=5",
+      "sumber": "google_news_rss (fajarsumsel.com)",
+      "published": "2026-12-04T11:47:59+00:00"
     },
     {
       "keyword": "tender seragam",
@@ -67,31 +112,13 @@
       "published": "2026-12-04T05:12:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Dewan Dukung Program Seragam Sekolah Gratis, Tapi Tetap Libatkan Penjahit Lokal",
+      "keyword": "tender seragam",
+      "judul": "Pengadaan Seragam Gratis Pasaman Molor, Ulul Azmi Soroti Lemahnya Perencanaan dan Manajemen Risiko",
       "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTXBLN1pLOVRwcWNpWm5Yd1dSSkY0V0xfVENBcHRIcEk1VFBhODlCbGNNV1Zha09LVUJ4YTN4dFJ2X3VtWGNIbUQzcjVwemJHenBrTFN6RHJwRVdFVUFZa0tuOUxMSzR6UE5KOUcyY0t6SDNvd1VzUXJNSVRZdy1iSkwxcGI5ZDZjVTRmd2QxcVFSQzhhOGlrNGxsc2UtaUVDdFppSlVSN1hMU3ZzUDF0cDRfOENTZGJVb1E?oc=5",
-      "sumber": "google_news_rss (RiauPagi.com)",
-      "published": "2026-12-04T03:10:44+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Hampir Enam Bulan, Seragam Sekolah Gratis Program Lis-Raja Belum Juga Dibagikan",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUWc1NGh5U1YyRWVLTVN0YVFxa2hYb2RPM1p0STlMZG5GS0RENDJmMzctUXR6UTFpbVdVaVdPRGlPNXBHWjd5ZlJZWEg4NE1JNWdEaVpFV2htQ3JiNVp1aUZwZ1FmSTMtWkFKcEFZMWg1cmFFekJfMFJZcklwSElVN3JGNlpUOG1YY1FoXzFHWXk5TXR5NmNMTlRmelZScWhJTWc4QkViOG8?oc=5",
-      "sumber": "google_news_rss (Tuah Kepri)",
-      "published": "2026-12-02T12:49:10+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Seragam Sekolah Gratis Pekanbaru Ditambah Jadi 4 Stel pada 2027, DPRD Usulkan Libatkan Penjahit UMKM Lokal",
-      "instansi_terdeteksi": "DPRD Usulkan Libatkan",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2ZxdFpmdVY3QzFVQWlsVzBDNmxic1owODFnQ1YxQ21SOFdCQk1GQ3R2MTZLVEI4X1lWelpzWFVDT3A5OXFmYkhMOFQxcjFYQldQNEJETWRfWVJiclBueVFVOHJvZFo2Y2NlVU5qZmtxM0Z0Uk13UTVGSVhOWFVwNFRrMHJQU1NQWW13VWsyRXNfWjBGa1JucTZxT2x3MV9XMURNTEU4cFBGcFdybzB0cy11MHJqRlNWMGhBa2wwNGpIbEVGTlN0ZGhmWllBZ2tSX0FzTjdNVllHX3h3QU11SlhmUDkzNzc3?oc=5",
-      "sumber": "google_news_rss (DataRiau.com)",
-      "published": "2026-12-02T07:13:00+00:00"
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRjM5TS04N3Q1aFJkQnJ4ZjVGaDFJVDdhUUVYUWRkTi1XZzNNUDJTU1BRZE5RUzVleGwxYmY3TDJxZXhFdTAyQzlXdHcyclF0cHFJV091U3pQSm5KdGNrOXA3V0x5cjkxVGkzM3FOR0VDZW1OR1JtZGlYbHQ1UEdJRWF0ejYzejVLM2FLcG1PTFdiU21aUGJsTlN1NUlXV3R5bFJPNTV4TVVYY3dhTmJWZ0oxU1Y2d0lmWEJhaGFQcnhka0Z1MXFz?oc=5",
+      "sumber": "google_news_rss (HarianHaluan.id)",
+      "published": "2026-12-02T06:41:00+00:00"
     },
     {
       "keyword": "tender seragam",
@@ -121,15 +148,6 @@
       "published": "2026-12-01T06:42:56+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Keuangan Daerah Terbatas, Yan Usulkan Penundaan Pengadaan Sepatu Dan Seragam Sekolah",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTVCR2h6LVA3WExFcVRJWVhQUF91RzFuYnF0eDlnLURCbjdoT2hvOW1HYzVyYlU4TXgwOHMydUcwRUk4ZmprZWl6YUJTXzQwb0JvTUtTMkJyRmpOMDZBTnZqR3JCcEpBNVlSQUxFT09zSklKWmVqb2xoREVlOTExeTR3ZVFkZ200cDZDMW5uZ0dhdkVwUzZheUljNk4xeC1iYzNCVDJR?oc=5",
-      "sumber": "google_news_rss (G-Smart.ID)",
-      "published": "2026-11-30T12:15:33+00:00"
-    },
-    {
       "keyword": "pengadaan seragam",
       "judul": "Ini Empat Jenis Seragam Sekolah Gratis untuk Siswa Baru Pekanbaru Tahun 2027",
       "instansi_terdeteksi": null,
@@ -139,6 +157,15 @@
       "published": "2026-11-30T04:43:00+00:00"
     },
     {
+      "keyword": "tender seragam",
+      "judul": "Anggaran Cimahi Dipangkas, Pengadaan Seragam Linmas Cibeureum Diupayakan",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1h5UmRSd25RQVBFZDhwd2hxYXJkelBibXBqN1ZmbHh3QmpzVURGRVRhRFpFalJwSzBkN2ZPUW5vVnFjaTBaWHhxdFVQVEN0YURXRGZsaFZvcVFRdW5xcGg5VkNUeTltbF8wYmcwVWMxLVhRa0JRclpkQnN0dmtuMEpJTGQyN1pzR2JZYzZuaXFDQWlOcWZ6Z0ItTndoWHpydDRPMkJFdUw1VElnN0syMFptS3Y?oc=5",
+      "sumber": "google_news_rss (RRI.co.id)",
+      "published": "2026-11-29T07:52:00+00:00"
+    },
+    {
       "keyword": "pengadaan seragam",
       "judul": "Kadisdikbud Subang Ungkap Penyebab Seragam Gratis Siswa Baru Belum Dibagikan",
       "instansi_terdeteksi": null,
@@ -146,15 +173,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2xmSTBPR09scHF6U0VDTngwUDBzSEFoUkxqdEtEVkUtVlEzQkRueTNYV0p5Ykhwa1hvb0RxZ3NJd21EZTMwWFh4NXlzYVpLVFJyNHRJOFlaYjQ1c19HRm54STZISkFuSUVBeU13Z3I2VlpGV2xCZnREdHNKV0tNSkVvREwxRkQtQkFTa0NMb0VvenN0eGtKaEU4NmVOckpCdGdnbl90bmJpZ1NNaUxpUlBKUlVkNmFW?oc=5",
       "sumber": "google_news_rss (TINTAHIJAU.com)",
       "published": "2026-11-26T08:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Polisi Tunggu Audit BPK untuk Tetapkan Tersangka Korupsi Seragam Sekolah di Gowa",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQlhlRlktblBQVFl3cnJIMWFLVS1adEtnWUZDM1c3WTFhVzFncFVRNW1XZjhWODRXZnA5Nk9DbnhWZjh0X1RpdEYwMmtRZDV6RS1uLV9rNDdpQ0lzWnFqd0xWRWg3SUN4Y0Q1VHhZd25CcHdHczExNVNxaU5NU0Q1TWJvODZ2djhHaEozUVpBelczUjdQM2dnWDh2LTRPVVlKc0JTc01mM2wtNUZ2d2MzVUt4TFlPRVhaRUpPblcyWGh6MlgxWlV6aHh3?oc=5",
-      "sumber": "google_news_rss (republika.co.id)",
-      "published": "2026-11-25T21:15:15+00:00"
     },
     {
       "keyword": "pengadaan seragam",
@@ -175,15 +193,6 @@
       "published": "2026-11-24T13:26:31+00:00"
     },
     {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Tekad Abidin Usulkan UMKM Sekitar Sekolah Jadi Mitra Pengadaan Seragam",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeHFmWGJ4LUZYaVhhSkVnVnBfRFQ3UVM0MFVTZktJeXI1R2V5RGd2ZXJRNmxYaFR5eGl2NlZOaUVvS3FTTy1jZTlpdERNQUY5U2h3WHBBLVhhaXJGdjRsTC1xNFFmaHFiWE1DYU9GMmNDWnB3amlLZHhRdlAtbTVMbUo4aDVpZ21UUi1YakNBUkkyZXlRemhNQnBXNlF4QlZ5eXpCbUQ1LVlvWWtQYWEzeXdjN2ZDakRWV2pUbA?oc=5",
-      "sumber": "google_news_rss (Riau Online)",
-      "published": "2026-11-24T04:18:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam",
       "judul": "Sukseskan HGN & HUT PGRI, Guru Pegawai MTsN 6 Bantul Pengadaan Seragam",
       "instansi_terdeteksi": null,
@@ -193,13 +202,22 @@
       "published": "2026-11-23T04:38:52+00:00"
     },
     {
+      "keyword": "tender seragam",
+      "judul": "PengadaanSeragamMuridBarudiSalahSatuSMPSaratDugaanKejanggalan",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb2g5UW5sYXhxTm9tMWctRXctMHFURGx0bTRGellsNzV4djZXUngyYUhySjVlWVprZFhHcFZSMzh2Tllmc2JLcmVaeVVPVHAxb3BCRVlibVlvMDVyTi1sSnVhbUx5NXFaa1k4LVN4SXRIVjdOOUJLS1haRHVuRS1pcHJrWGtPUHlPNGpOOW82eXRncWthR3BqdFVIUFBqdkRWckE0YlhFN3ZPVTVDNUhreG1aNWdLWF940gG3AUFVX3lxTFB3d2dISHVIdHVxNjdIQWEyeC1Ja01UTS12UnppT1RPVmE5WThEcXJnMDFwTHFGQmxDbzNEYXo3enlzcnYySTU2czJkc0UxeWJFQ2s3WDhLNGczLUp6amJLaVlwbzdiTENLUHI0QV9FS3ZWVlJ6UnAzQm9oQnB6WE5nMlFhbFNBTWY4a2NYZFpUOUtieDZYUjBITVNlOXJDVTgtX2dwYzBCM2FFSEdFT0pCcEJSYl9uaw?oc=5",
+      "sumber": "google_news_rss (Bacakoran)",
+      "published": "2026-11-21T15:47:00+00:00"
+    },
+    {
       "keyword": "pengadaan seragam",
       "judul": "Program Unggulan Provinsi Kalimantan Timur “Gratispol Seragam Sekolah”: Ketika Belanja Pendidikan Belum Menjadi Mesin Penggerak Ekonomi Lokal",
       "instansi_terdeteksi": "Provinsi Kalimantan Timur",
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMFJTTEN5WnRxZlh4dGhfbVR0azNkVEt3VmpUQ1ZGaldRQURjSnhWZGxoVlNET093ZVVOekduUnVfZFFJWWZDbmZGaS1pODkxM3VDOW5sUG5leE1DNFpsLURVeS1ZQWRmTFBzdlY3OWkxRGtyczNfMmdhQkxXTE51dlo3Rnd2aUpPaldzdDNIaXhyNEpOS094S043QzExcWV4VWcydUEwNHhubkQwdW10SVNFOGRNcUtiNHdNRlp1SHZwR3MyNHM4Qk4xSmc0QzRqZzNKdmt5Xzc1d0dBQmNna3F0YjMwaEhuZkstczJUbmRuY3RsT0xyWA?oc=5",
       "sumber": "google_news_rss (Vivaborneo.com)",
-      "published": "2026-11-19T14:08:50+00:00"
+      "published": "2026-11-19T08:00:00+00:00"
     },
     {
       "keyword": "pengadaan seragam",
@@ -221,24 +239,6 @@
     },
     {
       "keyword": "pengadaan seragam sekolah",
-      "judul": "Puluhan Ribu Siswa SD-SMP di Pekanbaru Sudah Terima Seragam Gratis",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSjU5U0t2RnJWVDlOV0NBQmZlaWZKSjY1OTU3MXFtUlVqelpQTlZhalVMUHprT3hSTXFKczItNjhESVZObTNobTJYaEJTTDM1NzNMNG5XQVY5VTJDYkt1VjZBOWFUcnhjNnFXM3VrQ2xpVU9nLWxtRjdvYkhQbkdfV1ZwQ1FweWNDMEJnaUhjcEh5eTFrOE0wdHNQcEIwaFZVUUpEWjZPUnF0X25Mdk1JYzloMC1Dcm1xRHhz0gG6AUFVX3lxTE94bGw4OHVqbXhlb2M4VHlHMW15QmRyMm1jU1IyRkhrTGVDenBpNXkyUXRQaHZnWEIzalBNNnl3YTQ0WGlPQ3EyaVJfdDF0SXUtc1VsT3FJeG1CekdkY2dhdnBmWTBNX1RlZnVMOE1OMXpDYmpfZXVtR1liM09HLWhtQmpkd0ZlX0NSbnFxU0t5NF9KU054R3hLNEdKUVBBbmpCQ2oyanRfZTM3NWpOZWEzZUQ4RnMtX1psZw?oc=5",
-      "sumber": "google_news_rss (LiputanOke.Com)",
-      "published": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Hampir 21 Ribu Siswa di Pekanbaru Terima Seragam Gratis, Baju Melayu Menyusul",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmM2bjl6Z3ZzaU9tVEI3bTJ6ZnJucFJUclJJQUttT2ZNVzRycnB3aHB5VnktZVExLUdUazd4TGJ2bWZpN1hlNnEyQmU3TUs3d2JFdDZzQUo5U0xvQXJ5NUlBS0pjWklhcjMtemhWUkFHTWNLXzRxaW1wcXFpZTlrVkk2VkV5YzktY0Z1UlFxUlRjMngzbUx6UnhYQTFiQUJhdjRrX09FaVVhbDJ6c2xudENxaV9wSFRLamhpVEw4Ym5iWkpC?oc=5",
-      "sumber": "google_news_rss (Riau Online)",
-      "published": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
       "judul": "Kunker Perdana di Gerokgak, Sutjidra Serahkan 5.600 Seragam Sekolah Gratis",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -256,11 +256,11 @@
       "published": "2026-11-13T08:00:00+00:00"
     },
     {
-      "keyword": "pengadaan kain seragam",
+      "keyword": "tender seragam",
       "judul": "Pemkab Jombang Siapkan Rp 23,5 Miliar untuk Seragam Gratis 2027, Ini Rincian Penerimanya",
       "instansi_terdeteksi": "Pemkab Jombang",
       "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSEVTV251TWNhbTFKb01ldUtrYUJfcDNwbE5VeHdyeERLY255ZzJYY3lYQlFSLWJzSm5jdHQwUlRDLVZWLW5Tdm5oQ1BxVFRoVkVyQVRTY0o3QWd1dVdKVk01ZE54WjNGZ2lwZUtqRFl4WDNTMTRyT3drN0lScFVhOEJ0cnYycXFybXBtaGVxblF3X0ZFM1NNVmlCUmwzeVU1c0FRelZLQ1VfaDQwUk42Q3NwVGJOU2UyWkhjVmdYSWJRcUl2RGNZek1IbDdqNG9GU0hvRGZXUDJrTklBNWprWFNnTk9udw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSEVTV251TWNhbTFKb01ldUtrYUJfcDNwbE5VeHdyeERLY255ZzJYY3lYQlFSLWJzSm5jdHQwUlRDLVZWLW5Tdm5oQ1BxVFRoVkVyQVRTY0o3QWd1dVdKVk01ZE54WjNGZ2lwZUtqRFl4WDNTMTRyT3drN0lScFVhOEJ0cnYycXFybXBtaGVxblF3X0ZFM1NNVmlCUmwzeVU1c0FRelZLQ1VfaDQwUk42Q3NwVGJOU2UyWkhjVmdYSWJRcUl2RGNZek1IbDdqNG9GU0hvRGZXUDJrTklBNWprWFNnTk9ud9IB6wFBVV95cUxNYktlTW1kSXFZdUdCa0psdHJoQ3BDcWZ4NVRITDRsUldtRUpEaERncmxLcENpVHkwcm1hbC1ZeF9QMFdpeGdaSEpwU05XSVBpamxLQUZfU2pyX3VkZUlpSGl4d0NvcXVMcVpSaGljTGx4eHY1UERlN2E1NUNUREpzY2Y0YnB0bXFwSHloVlEwbE9fN2NRTndTdV83dTVkRVU0WkpXNks5Q21tMFBEakxvTmV6eVpXbVdJZGF6Zm9WT1VDSEMzaVBoUzJVRXI0U29tdFhCUDhsTEJPMlp6M3lmb2owZW94WkNEdWdB?oc=5",
       "sumber": "google_news_rss (Radar Jombang)",
       "published": "2026-11-13T08:00:00+00:00"
     },
@@ -328,7 +328,7 @@
       "published": "2026-11-06T08:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam sekolah",
+      "keyword": "pengadaan seragam",
       "judul": "Kabar Baik! Bantuan Seragam Sekolah Gratis Pemko Pekanbaru Berlanjut pada 2027",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -355,12 +355,21 @@
       "published": "2026-11-03T08:00:00+00:00"
     },
     {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Komisi A DPRD Surabaya Perjuangkan Anggaran Seragam Petugas Lapangan di APBD 2027",
-      "instansi_terdeteksi": "DPRD Surabaya Perjuangkan",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWTBIcVl3MUh5MDc0X2xHUWpJNG0yWjZ3cUVIa2RtTzdfamlmZWU2SHdoMmJzOFo1TFI0RjhfRS10YzFSQ3VuNG9jSS1iUEJ2NlU3ZGF5WjczVGxkY3lTeDNLLUFfdHJlMnB5eTNzN3EzQ3NrXzZidklUeXZ6dnlycXktOWtzS1RZWnA5WDBTOGdOeE9xTUQ0SVRMN0xOb3dVbms2NUF6cGtqZDVTT0FnMkRHRjQ?oc=5",
-      "sumber": "google_news_rss (cakrawalanews.co)",
+      "keyword": "tender seragam",
+      "judul": "Pengadaan Seragam Gratis SMPN Se-Rohul Dikawal Kejari dan Inspektorat, Ini Penjelasan Kadisdikpora",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcnhhcGM0bnk0SFlJd2VkTlZrUFFTWU1UeV82VFhIbHVyc25qd1ZOR3hBa1pHcTJJZTk2RFRad2tnT29aVW41TWtBb3NGZ0VtcGNQM3JJN2RiVVNIQTY4ZThnU3NSclRxNEdpSnY4RUtwVlJCVEtXSzUtNEFpRmhJQl9acS1QTElRTDljakl4M3l3VkU4NTE3R1p3bU00U24xRERYc0tBcHNpQkY4WXBvTUZUdmJTUzd3ajRZNFlfeXRLTFFZRklldUVUTWxudHBraktlb1dwbEM0b2xOV3laONIB5gFBVV95cUxNVXFoSHBUaGVhaHRRNVJMSkJnUFdKY2hManRhZXVDT3ZZa3d1RXYzMldFc0ZXZDhKZjRhUnpmNGYtNU1zU0xXTmZRTG1QamsyZUdMdGloMHJOamg2NnF1aVFkVWNuS18yQmg4RG1ZQ1gyZFNBOEkxZE9mTFhHZ2dPQUVkcnhZU3JkQnVscEhvdy10MnNnUFgxbDNMV3p6OUtKLTNPdVVEVWpOb3FFX0RubVk3YlJyMDR1WnZLaDNRVEY0U1VRUGphNkUxR1pQT1RFUHFfRUFKbjFzUEFfbjZKLWhDeW94dw?oc=5",
+      "sumber": "google_news_rss (Riau Pos)",
+      "published": "2026-11-03T08:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
+      "judul": "Sempat Terkendala Lelang, 5.368 Setelan Seragam Sekolah Gratis Akhirnya Disalurkan",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBDUU5SOTZGWkNZOEI0NmRUSlpRQ05UM0RFZm45RU1JT21vY1dUSFhOd0ZrOHNqd2twRmxuajhFVjVkUkRa?oc=5",
+      "sumber": "google_news_rss (JTV Madiun)",
       "published": "2026-11-03T08:00:00+00:00"
     },
     {
@@ -370,15 +379,6 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUNaX3RRTDB4X0FvWXZza3ppWW56TWd3SDlBY3g5V1RaVTl1RURiYVkwbzRpSlZrUFJBRWhCVzhIQUlyaHEzaVR5RzE1bkJTU1o2TTZSSjY0SWc0ZWV4Z2NoSEVlSXV0dDRxWlNBM3lFa01hdEFJcXI1MmZPcm5GdS1IZXI5Qjk1VUhaVldmeGxVMmZvR2ZQTnk4LUdsMFE0RC1B?oc=5",
       "sumber": "google_news_rss (pekanbaru.go.id)",
-      "published": "2026-11-03T08:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Program Seragam Sekolah Gratis Dilanjutkan, Tahun Depan Ditambah Pakaian Melayu",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVjdjaG80a2J4V0U1WDZlUmZkYU5XVkI3V3VJMlBQYng2T19EX1gxa21GUTF5SE11a1dxbGRaZHg3SmtxQWt5ZE50RzJGd1h5eS10cGN3OEcxX0o5TDQxM0NNR1ZKRzRYa0Yxemc3RDAxaW5kd21FTWZCZmpxVmxSeFM1VEZxTWR6bnJ4d1lZcUlnTjlrWmFMNTJWWmFvZDVZOVd1bjVQTzlmTEFnb0VILV9xVWZ3T181Y2xkZVM2UHRLQXlyQjdpRVd3U3JvaF9LNktWSQ?oc=5",
-      "sumber": "google_news_rss (Riau Online)",
       "published": "2026-11-03T08:00:00+00:00"
     },
     {
@@ -491,20 +491,20 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
-      "judul": "APBD Samarinda 2027 Diprioritaskan untuk Bayar Pihak Ketiga dan Layanan Dasar",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mN3A2ZHRtWm1NcVVRYWk3REhSZnEzTTVYRVNuWldid3ZOcFltTnpEcUJhcWx3dlo4V3ZnTGdWQVotdWJKLVJyR3VIQW9wUXFlX3RnNjZ3?oc=5",
-      "sumber": "google_news_rss (KutaiRaya.com)",
-      "published": "2026-10-30T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
       "judul": "Korupsi Baju Dinas PBD Jilid II, Polisi Tetapkan 2 Tersangka Baru",
       "instansi_terdeteksi": "Dinas PBD Jilid",
       "jenis_klien_tebakan": "pemerintah",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWNXbnJ2Z1hud3lzY1lrWDh0R18tQlh3aS1rb0J1TWd0MjNaNEI5Z1BDdlU4dnRCUXJpaTBOdmVHUS1tSWxhR2FGVUdnRlpzbi00QkNCa3gtSVhYZFJCbXI0MUpaLXE3dFdtTENhZk1IRURUN01KNDlWTVZsc1dxQ1JGRFhnU2xFRjlwb3hiYmJjSDFhbEc3UkZTcw?oc=5",
       "sumber": "google_news_rss (Koreri)",
+      "published": "2026-10-30T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "APBD Samarinda 2027 Diprioritaskan untuk Bayar Pihak Ketiga dan Layanan Dasar",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mN3A2ZHRtWm1NcVVRYWk3REhSZnEzTTVYRVNuWldid3ZOcFltTnpEcUJhcWx3dlo4V3ZnTGdWQVotdWJKLVJyR3VIQW9wUXFlX3RnNjZ3?oc=5",
+      "sumber": "google_news_rss (KutaiRaya.com)",
       "published": "2026-10-30T07:00:00+00:00"
     },
     {
@@ -544,21 +544,21 @@
       "published": "2026-10-28T07:00:00+00:00"
     },
     {
+      "keyword": "pengadaan seragam",
+      "judul": "Kejari Aceh Singkil Tangani Kasus Seragam Sekolah, Rp1,77 Miliar Siapa Harus Tanggung atas Dau Rp, 742,9 Juta?",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWk0xbEFrWTFJcVBrRXF2dUhSVzJBQjVjWGdZNkNHU0ZXNThlQ0FDWXFXY3V0TVlsWE5JZWxYNFNhc3h1ZDVseXRPM0o1VWphTldvMkFRaUFWQ2xwd0pzc2JTRnBFeTRBWVEyamM4MER6Y1ZsSEJrN193c0VkQUtRNVFna0JxNWZzNktsZnZtNlZ5VWhrcFNLdjF3Qk13eU9VMVRHRUk2NDJ5VW9vRGRqbUhVOGtFc3I3TVA1TWlwcnEyZWtvSXZaMFdPQi1mUQ?oc=5",
+      "sumber": "google_news_rss (jatim expost)",
+      "published": "2026-10-28T07:00:00+00:00"
+    },
+    {
       "keyword": "tender seragam",
       "judul": "Pengadaan Seragam Gratis SD-SMP Pekanbaru Capai 99 Persen",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "tidak_diketahui",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcDVuUUtMb19mbFNVazNlRG1NXzRUZWRTR3V4SzdUZWd4QXc0WlVJb1NIMjVKVXdTTVVYa2RkNEZfbUtVRG1WRUJDWmcwXzAxTHZGMGhaMDZnc2c2c25jWWtIa2R6a1BmQzd4YkxuUFFHemVwZE9wQnNzN3hRTUI5TTdiMVlEV0pFcUFOVWdSSWo0UUlvTTAtUnpXMHU4dm1sMGJ6SW9QdU5yT0llRnNjZGoteVRod3Bn?oc=5",
       "sumber": "google_news_rss (Riau Online)",
-      "published": "2026-10-28T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Pengadaan Capai 99 Persen, Pemko Pekanbaru Segera Salurkan Seragam Sekolah Gratis",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDF3TXZFMXNsRFlNRVF5Z3Y2UlRlMk0xYnpMSE5aYkVRQkJYQmw5YW4wVlFqMnptb29NT3JhUWx2RTZLWW02MUhWMGVCR0Z5a2s5dUZDcmhZWDZfMGwwSFZKZlNlUmF4R3diNU5qUGl0LU9XZXBCQ2lqU2VvZkVFMUJuUHdSYXZDd3YtYnRITlpsZkZCV3EzcDRxbXF5YVV1N1hPSmF1YVlwbHc0ZGtpZ2FhNDNMeXNldnk0bUpJQmEyMzFuNnVfTjNuWEp5RWRqWUlTNlpn?oc=5",
-      "sumber": "google_news_rss (riaupos.co)",
       "published": "2026-10-28T07:00:00+00:00"
     },
     {
@@ -617,20 +617,20 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
-      "judul": "Jilid II Kasus Pakaian Dinas DPR PBD, Kerugian Negara Tembus Rp415 Juta, Calon Tersangka Dikantongi!",
-      "instansi_terdeteksi": "Dinas DPR",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkQxSjEyaENZQTVMWDdiSGd3aXRzMllhZTBPN1UzcWRsWnZUYXN0cktYY1BQeTVtYk9IQ1RCakhIU3dzV3R3SFdDYUpSa2d0eHJaUGFLRXhYSk9XblQ5MHdpaHpFcmZSNVlIV09BcFV2aE5HVDVFSDFCVm9KRy1ZTWxtdmw5cE82bVNlNDNSTGZnTTEzY2E3TWpHNTZUc0NMQUZHM203VTE4a0NIMU1GYWhQWk9pYnVxX01r?oc=5",
-      "sumber": "google_news_rss (MataPapua)",
-      "published": "2026-10-22T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
       "judul": "Diduga Fiktif, Korupsi Pakaian Dinas DPR PBD Jilid II Seret Tersangka Baru",
       "instansi_terdeteksi": "Dinas DPR",
       "jenis_klien_tebakan": "pemerintah",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc0J2N3N4UElaRUViNi1NWXN3eDBTbThyVlBFYnhmaXJkc0pLaGVuM3NodHp4SGdLY1NOc05BMEVDcDZxS1JCR0hOcV8wYjRlUUpnNWZBX3A5S2JvUG41cmk0bVpVQ2kyOUJBaE04QWpBRG1wcXlCd2dSRE83ZjFod0YtMzZiaWJjNFl2OFdXaE5JUmZTUU11WkYxdnNYUDN5SFU1bQ?oc=5",
       "sumber": "google_news_rss (Sorongraya.co)",
+      "published": "2026-10-22T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Jilid II Kasus Pakaian Dinas DPR PBD, Kerugian Negara Tembus Rp415 Juta, Calon Tersangka Dikantongi!",
+      "instansi_terdeteksi": "Dinas DPR",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkQxSjEyaENZQTVMWDdiSGd3aXRzMllhZTBPN1UzcWRsWnZUYXN0cktYY1BQeTVtYk9IQ1RCakhIU3dzV3R3SFdDYUpSa2d0eHJaUGFLRXhYSk9XblQ5MHdpaHpFcmZSNVlIV09BcFV2aE5HVDVFSDFCVm9KRy1ZTWxtdmw5cE82bVNlNDNSTGZnTTEzY2E3TWpHNTZUc0NMQUZHM203VTE4a0NIMU1GYWhQWk9pYnVxX01r?oc=5",
+      "sumber": "google_news_rss (MataPapua)",
       "published": "2026-10-22T07:00:00+00:00"
     },
     {
@@ -712,15 +712,6 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakdiMHdNN3hMbDFfTHQ1ZnctSkZZVDNudndQcUNOZ3gyV1JwdzJuVWRvN1VQcXdQblhRV3cxd05UZ2pxV2lsSEtaTHFObVBhSDFaekZ2VXNxUGRPRE5BMVlsTG95VzNhaVFPZ3ZmMHkwVGZ2ZlIxVG8xWUt4MmNlbjBwczFfMXpNSUJvRTByclo5TVROdzZad0x2amIyX2ZvcnhiM05FbTNQLU1seWJTUW5jeWx0emN6UDg0Q0tCd0Rvdw?oc=5",
       "sumber": "google_news_rss (BPK RI Perwakilan Provinsi Daerah Istimewa Yogyakarta)",
-      "published": "2026-10-14T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan batik dinas",
-      "judul": "Polisi Usut Pengadaan Batik ASN Luwu Timur, 18 Orang Sudah Diperiksa",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZThvSTd4M2JISUVyMzUtRF83Y0Vxem5KRUticE1MQjZSRHl4dlpBVlhiZUtoVUxMT19BX255UGc5dEpacmREOEhsckxFclk0dFNwZmdic2dZRW80Vm1pV0JMRGh0X21Hdi1namdXbFpIdGJzdUE2S1RqXzQxQXlMODlNNGg5bGRrckYtem41bWdMSGgtdlo5aG9wY25sd2FwanNFUHZHM1lGcnRBY1hlT0RKYw?oc=5",
-      "sumber": "google_news_rss (Tribun-timur.com)",
       "published": "2026-10-14T07:00:00+00:00"
     },
     {
@@ -868,15 +859,6 @@
       "published": "2026-10-01T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Telan Anggaran Rp4 Miliar,15 Ribu Seragam Sekolah Gratis dibagikan Pemkab Maros untuk SD dan SMP",
-      "instansi_terdeteksi": "Pemkab Maros",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVlBXRmhYajFpQmZZdXNQYXpoT0lyYzY0UVp3cjZldGRSanIxZnlfTXpKLWtLNGdtY2JZQkFTRU5vdExPdWZGZlh3T096ZXFvODB6YWNGcTh6Z0o5dHFmbVdVV1c0bzduLS1QU3pfZ3JnWXg1YUdTT0dOaHJocjZuYWRhU1FQT0gwWXJxcjEtTFdJcmpTRjl2YV9qZWR2OXlLdEN0RlZnQ3ktaWhFb0xzLVhPYk5rUzFxbmdkeUVwMUdoT0tCNlhxU0p4MlE0bk0?oc=5",
-      "sumber": "google_news_rss (Menit Indonesia)",
-      "published": "2026-10-01T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam PDL",
       "judul": "GP Ansor Gamping Perkuat Profesionalitas Banser, 42 Anggota Terima Seragam PDL",
       "instansi_terdeteksi": null,
@@ -913,30 +895,12 @@
       "published": "2026-09-29T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Kejari Aceh Singkil Geledah Disdikbud Terkait Dugaan Korupsi Dana Pengadaan Seragam Rp1,77 Miliar",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeHAzU2o5Y2VkbV9DTEE4Zk1LR2VFQUI5b2dnVlVCc0Q3SFR1a1l6V0d2elh5STY2MGFQVVpjTzFVQkoxa0xqN1hZdlNRMmtGLW9za3BfUnd5bTBDZy1aSnR0QW5wZFg5ZzFPTEJGTkdjOGF6ZWJzQTRNTy1QUjZ3N0pNancxVExiLU1NOThjZ2RmbEcycU1NX2h5QVVKTmxWUmFMNmsyYkM2YjY1XzcwanJ1V2E4SG9WSXZlUkY0cGNPTmlWWkZUWVpKNzdhdE9leXhISl9MT2VMUQ?oc=5",
-      "sumber": "google_news_rss (Prohaba.co)",
-      "published": "2026-09-29T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan kain seragam",
       "judul": "5.500 Siswa di Kota Blitar Bakal Terima Dua Stel Kain Seragam Gratis, Pembagian Ditargetkan Akhir No",
       "instansi_terdeteksi": "Kota Blitar",
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNblB4WkJzd3ZCQjZLUkowcThuaVFxSU5Zd3ZaZE5IcTlSNUJWUUZmYzI5Z2pXTDdRd0o3ZlFQbFZfeVV1RGFVUktjWTdqUVY0QTBPRVVBVlA5Nkp5Y21uaGNCdXdib2FWeTN6TVVhVDAtbkxacGstRi01cHBpTVF4VHZVMnB3X3hiZkRLbkdHNlFzVUZlQmhhRlNKSFpZTzZlbVdXazNQWlVSdUppRTE4c29iVnZ0cmc0X3MxSmZYUm40dEhlaHlpODJMUndQVllQUmhJREJEdEtLTzBRNEh2bWx5aFJvS3dtUmpB0gHwAUFVX3lxTE1IZXdLR1hRREptY2hnX2pkMU1Tb0M0VVhoYkh4cFYyR3JsR1lZSFNucHNlLTJFaktNdFNzb0piX1c2TF96SS1KaWNIRE5pVkFwMFJhdTd3djJJOHk4UXp3ZXM5cDZlYklpM2E5dWprX3JKZFFlVDIxY1ZpeWNBRlVTZ3hHTVdYZFRaUEdickdOYXZMVWVLMTR6OHIxSWdiSHNnbjd5QVRBeUFxMXBzcEw2NWZKYmwxVUpLR1Z2a3ZqT250MGtnQ05tbThmbUlOUUdzTkJRODJmbmMzdjlHLUZIa1Zyb1BySmlsZEJtdzJVZA?oc=5",
       "sumber": "google_news_rss (Blitar Kawentar)",
-      "published": "2026-09-29T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan batik dinas",
-      "judul": "DPRD Surabaya Usul BOPDA untuk Ringankan Biaya Seragam Batik",
-      "instansi_terdeteksi": "DPRD Surabaya",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbEhIeEdDTUFJUWk2b3JhNUJrWTlzUG40dndHd0hOemtuMnl0a2NiX21kM0gzZzNRSTdJbHVWSXBZM2JtV1hnN2s4YVYxMnpPMWNKcWV4WTRDdWlNU2hCSUxpRWlyQ05BZ25sWnE1TTBJclBGQURtN0VUcm1kUUdJMDk1RjM2NE1OTUQ0OURObmh2eUQxWWF4X0UxcWM1MXdiWS1mZjM2aw?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
       "published": "2026-09-29T07:00:00+00:00"
     },
     {
@@ -964,6 +928,15 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNENka2wtV2k4ZGU3cGFRNzdJVlh1d21zbjVoSmVrOTF6alQ1dEp2bTlOLVNmdHZnOXY1OTh0VFR3a0hrOE9DRFVjbzlXOEFJQzllU0d4d0wyV2dnUVR6czZrYnBCYVNPc05NYnRoV0dJSDdMcGZSemdLNllSVjZ4TWtn?oc=5",
       "sumber": "google_news_rss (https://www.jambarpost.com/)",
+      "published": "2026-09-28T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Dalami Kasus Pengadaan Seragam Sekolah, Kejari Singkil Geledah Kantor Disdik",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc2tuRVdOLUpsaWNSSUNGRWNRaEtaOXVFRWdRcWVrMEM1YkZyRXJNY1VacnZvZExqTkExNW5vTFRsdE11aGZuLU9UaHJyajRXUktFaENMMkUwc2VjMVJqNDZwc1RvcGdobW8weFRHWWgzLXdoQnBNTmg0c3NUNUNCSmxEc2I5ZkhoM3M4MkVuVGVIcXcxZ0plSXVMc19DcDdtOTZOZVNOM3JFc01nZFV6U3VSZUg0TEU4Sk1Cdw?oc=5",
+      "sumber": "google_news_rss (Serambinews.com)",
       "published": "2026-09-28T07:00:00+00:00"
     },
     {
@@ -1048,24 +1021,6 @@
       "published": "2026-09-25T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Polisi Dalami Dugaan Korupsi Pengadaan Seragam Sekolah di Gowa",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHJyYjB1QmozSmdmZkZIcC1UR3dwOEYyeUc4NDFkMGdhN0g5VnY1bktIWmI1eWdNSl9LWC15dEowTXE5ODNQTkpla3NhTXA0RG5oZVU2SzlzamF3Nk1NczVFa3RhLUh5M3FNQk8tMGZXOXRJWlN6MXZsVTE1dHdxVnY3XzVOWko0M3F0Wk1WZ2xaZUdONldOUDZBTzBOck11YTh2bnlncmTSAaABQVVfeXFMTmNrRzJ6YklPbFdtUkVPMDhGdkYtd3g2alY5ZGJwcWQzdER6ODdWcGI3M0JYalBDVnVlQnZQSUVmSkRUZHpXeU5OMHVyOXNMcW9GWEoteExtRDlkQjlwUEY3Q09heFZMMVpfNzFscEQ3d01QNmR6MjdDU1BkRllORFlELTFTbXVxc1lGbF9oVHZ4a0V5TVFJSWZxTFdmOXlCRQ?oc=5",
-      "sumber": "google_news_rss (Liputan6.com)",
-      "published": "2026-09-25T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Penetapan Tersangka Korupsi Pengadaan Seragam Bank Maluku Tunggu Audit Kerugian Negara",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajdmVWV0YWVOemttMXNNdk84NXVlMjhqa1FnXzNjMGV2WG9XR0xjV196eGxYMWdMS2RJUktSMEJTaUlUZkRJcFpOOXUyYjA4VjhwX1A3VklQY0tOWjRocjV6dXBncmlSWGdZY09UVDg2eG5uQ1JQdU14NGVaVXRxZzlWN1RrWGxJMng0dVlWc3BtZ3J1RndLVS1IVjd5ZGNaQ0p0VVFUU2V6UW16UVQwRzF3?oc=5",
-      "sumber": "google_news_rss (Sentraltimur.com)",
-      "published": "2026-09-24T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan batik dinas",
       "judul": "Seragam Olahraga dan Batik untuk SD dan SMP Negeri Disamakan, Pemkot Surabaya Bahas Detailnya",
       "instansi_terdeteksi": "Pemkot Surabaya Bahas",
@@ -1090,15 +1045,6 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1FKNTBXS0IzY05fWDZjcS16TEo5cjJqU0ZkaUtHUlNiOWsyc3BhbE5pbThldE9nRjUtX0I1VXh0OFcyeE5vS1RuM0hXTy1MYTJkRDlYU2xNeG5tc1I0R0ZvT25FRTVwQ1dVbTc1M25NREF5UmhiYmFldVJ1cHZXTlJpUUluTTF6TVJXbURsOEpBMWs4V2R6MGY2dDFtYXlXd0tBeVpXWFpKNmkxTjJudWhVaGc1Y3YxN0JNaTRFcHNjaWFORGRsbEUzN3Ewa3FKLU9iTNIB2gFBVV95cUxPU2dOLXdLLS1weHh0Vk1DcVc5MDVseU9TN0NuRzNpNkdZeWFXLThZYXNQSGgwa1dvT2pQb05yWGd5Y1hYRGxoZVRQNG9IZXVBWUdlMElRSXplX1RUZzNaakdiUUU4TjU4UkFRc0F4WFcxamE3RXNkdUFJUTNZZ1ZRaFp3amhnbGtYZ2w3Yms4WlpXRVhtUnd2TjJRS2lXb1JWMnMxNmlGRjB4YzI2dUdISzhudklLdk0wTzVLVmE1RFN2YmtKQlZGMTF4OU8wTnYwVnNYeVNTNDhGdw?oc=5",
       "sumber": "google_news_rss (Kr Jogja)",
-      "published": "2026-09-22T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Wali Kota Surabaya Minta Seragam Sekolah Negeri Diseragamkan dan Tak Mahal",
-      "instansi_terdeteksi": "Kota Surabaya",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTFzaVhqZWlkbEVyVVRxal9YOVNCSWdTQVBpUmJ5aDBBNkpGX0FKNUhaQm1jOTlveWEzdWgxZEpoazNISG5wTk9vYWdITTNaTDZaTXI1Qnpfc2RXb2tiSEhfMzhkMHZ5SHBVZ0FNTUNERnpHTXJHemQ5dHBDNEx4c29oaGdmcUlheUdqSExDSHNvWW82dElNRWZzUGd6QkdrY0dxdEJ3?oc=5",
-      "sumber": "google_news_rss (Harian Bhirawa)",
       "published": "2026-09-22T07:00:00+00:00"
     },
     {
@@ -1129,7 +1075,7 @@
       "published": "2026-09-19T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam",
+      "keyword": "pengadaan pakaian dinas",
       "judul": "Diduga Tempat dan Biaya Seragam Ditentukan, BASMI Riau Minta Disdik segera Evaluasi Komite SMAN 3 Siak Hulu",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "tidak_diketahui",
@@ -1139,20 +1085,11 @@
     },
     {
       "keyword": "tender seragam",
-      "judul": "Pengadaan Seragam Rp5 M di Takalar Jadi Sorotan",
-      "instansi_terdeteksi": null,
+      "judul": "Tender Seragam Gratis Kota Madiun Masuk Putaran Ketiga, Dindik Target Oktober Dibagikan",
+      "instansi_terdeteksi": "Kota Madiun Masuk",
       "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVhucUQxYXZ0ZnduSFNiSkV4Tk9TNHNaRHRIYVowVVBON2QyalFDc0hKWE9mWnRrQjVEb09IcGRDRjhUU3A1NWRvQUtmS0tORFBLVHlOMUR4T0prVE00X3FuZ2VKVEpFV1Rpam5ycW9LMnpPbTZtbHotQk9IOFNPZjl1MFZ4aUowR0tVek930gGWAUFVX3lxTE5lNmRvYk5zQ09NeEFyZlBRaHJHOGg4bFdpY2lqZjQzM2w5TzBXaWFNQnRzUlIxMVVoZWVRVFpsSDFQendyS2hoNGx4NE0yTzZFRWZLTHBtVWg2OUVoLXROcW82ZHpwM1UyekJsTlZCRE9LUzZUODZzTG41b3dPQzAxaDF5QnVHR0tQTFBhS3UwZHpZeVV4UQ?oc=5",
-      "sumber": "google_news_rss (Ujung Jari)",
-      "published": "2026-09-13T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Dibanderol Rp1,9 Juta, Pengadaan Seragam lewat Kopsis SMKN 11 Malang Disorot",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGFPVE0xRS1rNmxZS0QzX012RGpjQjA0QkpPZWFyelByVlNGai1Bb2hNc3ZQYjhLenBoeTY0ZEJiNXdGRzF3TGJESExZa3p3VHdUaS1USkFXTXJyLXhsNjMyamg5ekZ2ZkxYaG4zYjdmT3gySW5tOXBOUjVRZ1JDTnE2elQ0SFFwakp6NEthNF95ZnJvMW9ITnZBTnpMLU9lR0VRa3paeWw5NHl1WjktMkd2SFBOUnY5cE92bkxyT1BKSmhkRXdqLWNn?oc=5",
-      "sumber": "google_news_rss (MalangTIMES)",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZndQS1djQVFnaVYtWXZYZHI2dG1QeVBxSnd4Q1VxREFXMC1XOUJ5clpJdExlZWk0WnpZbDkyYUNfLXBaYjE5R09QUmFkanpLS3JnVE1zeGpTb3cxX1VBZDkxeGRYdjE4bjV4YVB2ekVoZ2NjTkJvWWpucFhQU2U2YkM2SGJtZDdheGZsa2dlTUlwTHlBUmlVay1QWmZELVNFZXB4ZlQ0YmJBWVFOeWdNeFc1eEdpME9kREFRbS16TkxBY2JTWWozY2N6UHQ1eGQzNXlCZEdwX1bSAd4BQVVfeXFMTVZlSkJuVlBNbnZBYUE1VXRLNTVWM2NOc2J0Rm0xWTRDUTJ3OVVTRUoyY25BZW1sTjI3ZnhKbjlxVHhwM09kc2VWLTFDdnBmX2FxaThFSVFHN19vZFhqanNmeDhUeDJjLWJwVE83enFuLWxqeVBMUmF3eEE2ODdiZ0ZybnhqNU83QjhpNVpVZ042RTNIV0trenZFM2NYTXgwZXJTN2Y4d09SQy1qREgwaE9MQlZ5ZmZ5ZkE4RDcxMjJSc1BxdmRmanJwMTEwTmZxRUNKRDZBVnlTcU1NREN3?oc=5",
+      "sumber": "google_news_rss (Radar Madiun)",
       "published": "2026-09-13T07:00:00+00:00"
     },
     {
@@ -1165,12 +1102,21 @@
       "published": "2026-09-11T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam",
+      "keyword": "pengadaan pakaian dinas",
       "judul": "DPRD Makassar Bahas Polemik Anggaran Seragam Gratis",
       "instansi_terdeteksi": "DPRD Makassar Bahas",
       "jenis_klien_tebakan": "pemerintah",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUtqV3VxR2dMSEdWb0k2RDE4c3F3Q3RZSWRndlg3bjF3RkFkQmVyMk5Sa2owZ3d5TzRWWHo3NzV2cFNqTTN6b2hTbzR6bUgyTmRwYnpSeGpqaUZJMjVOTXdUWkpmVlByMG5VN2tidHhDLWJpOVJRSkktcXQ5RVM0UmxVSm5QaTJJcEZxSnpBRThfRzh6YTZKdzlMbmR4OWNTTnNFOWdFRlhpc1cwTXVSUFY3a9IBugFBVV95cUxOQWZjOUo0OGQwdlFYRUVTTW8wZTcxaVIzQU1ILVJLcnJpd0ZRLVlyb1lremhTRE9DNDJTUXF4dTJKSDlRR2V0dGRIamZaMm1xWUxDSk9qdjFzWk1HMEs2QXQtOVJYT2xNMEh4MV9yS3VKNjhTVFRUZUJBZlJub01sYURqOThIODhuY194UklOS0Q2TVItbnJEMmlrbEl1RURzaEg5VndXOTFfWGc2YWRpU0N6ekpKZFlEUlE?oc=5",
       "sumber": "google_news_rss (SINDOmakassar)",
+      "published": "2026-09-10T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Usai SF Hariyanto Murka, Bagaimana Modus Baru Bisnis Pengadaan Seragam Siswa SMA",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjBwdjB1X0lKT213YkhKa2x5SkJCSEdVSUM3cVFqTFNWLVRPTnVxN1dhb0NKLTdFekVPcVpIYjVPNzZTN3FLTlR0NzkzRU84Z2xwSGpvLTRZUmktbVAwSGRWMkJzMW5mQzl2dmctcXVtQXNDS0ZYS3hRaXdCc0poZ0ltWmJWb0hNdVBoLUMzLUpGVV9hTmNsMmVfZVVFbHlKb0ZFSXVKVmg2V043UkZxWGxGUG8tNUxyODdFQjZxb3UzNkxUWV9WNjM1WE5sa3pISzYxMnA1WQ?oc=5",
+      "sumber": "google_news_rss (SabangMeraukeNEWS)",
       "published": "2026-09-10T07:00:00+00:00"
     },
     {
@@ -1183,21 +1129,21 @@
       "published": "2026-09-09T07:00:00+00:00"
     },
     {
+      "keyword": "tender seragam",
+      "judul": "Tender Seragam SD-SMP Kota Madiun Diulang, Kenapa?",
+      "instansi_terdeteksi": "Kota Madiun Diulang",
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlRsdGY3bzc2R3VQaTFDSnBMMTA4MF9mcXIxeEpCbUdwWnRYcFU3blhIblNZVjJRbEg4cnBJTzFYdDBhQWhzOEN4UlJUb2J1NkpSOXVSNmhOTV85TDAtN0VZZkhSUFdsODNPdjZpYzBpMlZmSGpnM3Z5VHdkdVpJSWtKWEducncySzNxbnZYbzRWUQ?oc=5",
+      "sumber": "google_news_rss (Garda Jatim)",
+      "published": "2026-09-08T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan kain seragam",
       "judul": "Hanya 10 Penyedia Kuasai 64,5 Persen Nilai Pengadaan Pakaian Bojonegoro",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "tidak_diketahui",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40T1N0azVzMDFVWDJHYXQwU05sQlROVUxYUDB5T1FOMGZzVkZFWHdyd0xnNjhNY1lPRWxNbGUyOUEzYXE1eGktVVpZSHZTOWlRelp3eXlReU9qNFVzc3BSNg?oc=5",
       "sumber": "google_news_rss (damarinfo.com)",
-      "published": "2026-09-08T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan kain seragam",
-      "judul": "Tender Seragam SD-SMP Kota Madiun Diulang, Kenapa?",
-      "instansi_terdeteksi": "Kota Madiun Diulang",
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlRsdGY3bzc2R3VQaTFDSnBMMTA4MF9mcXIxeEpCbUdwWnRYcFU3blhIblNZVjJRbEg4cnBJTzFYdDBhQWhzOEN4UlJUb2J1NkpSOXVSNmhOTV85TDAtN0VZZkhSUFdsODNPdjZpYzBpMlZmSGpnM3Z5VHdkdVpJSWtKWEducncySzNxbnZYbzRWUQ?oc=5",
-      "sumber": "google_news_rss (Garda Jatim)",
       "published": "2026-09-08T07:00:00+00:00"
     },
     {
@@ -1208,6 +1154,15 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2MwTVlNbjVpc0VYMk9CLTMxWS01dDlhOFZWeTVtTFRqU0c1VzFzQ0tfTXVYRVk4UUpZeUM3eGJnUHRvSW5HU3E4dnFFZDlwaGdDOGhrSzZNUzZZX05WOGFEeGRSQ194Z0kwclpINVVXSTd2TnlqV1pwSUhuNkZua1hvMm8zZXB6eWRSNXFkdDY4MzFFT3YwdzIwdlR6TDNud1duZkNSN2J2Ukk3NDVDMnl3?oc=5",
       "sumber": "google_news_rss (New Indonesia)",
       "published": "2026-09-07T07:41:57+00:00"
+    },
+    {
+      "keyword": "pengadaan seragam sekolah",
+      "judul": "Kajari Luwu Timur Kembali Tegaskan, Perkara Ambulans dan Seragam Sekolah Pasti Ada Tersangka",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjZRXy1HY2lWa0xzVV9LTUJVc0NtVFNZTWVLekZvRV9pZjdubDNWQWNBRXBkaW1TU29UM2tsbkxEdnR4OEdEcHhqQWNWSHhJYzVUZnlNcENRWThjcHNKblpyNXF2WWhGRG02ZC1hSXpkaWJNYTR0aF9DNHZCUnhNckdISndkT3BIRk1zY1hsM1BZSGJzdnJyOTFqNTFtempTRDhlMVNuX3ZfMzFOR3dMSm90WHk?oc=5",
+      "sumber": "google_news_rss (Batara Pos)",
+      "published": "2026-09-07T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan seragam",
@@ -1255,7 +1210,7 @@
       "published": "2026-09-02T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan kain seragam",
+      "keyword": "tender seragam",
       "judul": "Dua Kali Tender Seragam Gratis Gagal, DPRD Kota Madiun Didorong Alihkan Rp2,13 Miliar Jadi Bantuan Tunai",
       "instansi_terdeteksi": "Kota Madiun Didorong",
       "jenis_klien_tebakan": "pemerintah",
@@ -1282,21 +1237,21 @@
       "published": "2026-08-28T07:00:00+00:00"
     },
     {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Tipidkor Polres Luwu Timur Datangi Kantor Disdikbud, Lidik TPP ASN dan PPPK Dipangkas untuk Bayar Kain Batik ?",
+      "instansi_terdeteksi": "Polres Luwu Timur",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb1FHVHp0TEo0VTRMbmNqalp5LWdvUHM2RjRub1lYY2swMkhBeUpBQ0s5NnhrYUZyWGpUZmpHamZqQmdZaF9ONVIwVHZ5Wm5jZUtmTUxVbWRTT2lMZXlObkYtUjl4bm5kQnM0X3FHNHNrQ19yaVNDSWt6aWJUSXpFck93RXdRVWVSRkp4Rkp5aUhBQ2FDRTItMTJrYldjN3MzLS1jcVFIcGYzazFXYUxMLURHU200dVduWW1IcE5ELUcxNld3RE9hVENR?oc=5",
+      "sumber": "google_news_rss (Batara Pos)",
+      "published": "2026-08-28T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan kain seragam",
       "judul": "Kain Seragam Gratis Kota Kediri Segera Meluncur, Beberapa Sekolah Swasta Tolak Seragam Olahraga",
       "instansi_terdeteksi": "Kota Kediri",
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0Q2MXRhUmJlV1hPcklrWVhDVU40NnhhTlFIV1dGNU50eE1KRkFQd1Q1V2g3dkI3S3FJN01ISkRjcTRaWGZqWk1iQ1lEZ1hXR3gwd2R2RjEzM1JiLThzWFBrMFd3RVo4b2t0Y0h2S1NFOU92SWU3RndRTTRRY2IwOHM1TGRTSEN2a2VRWkZqMW9pWEk0eTZPMlh0WEVTdUFRVmNPODNxYkFaU1c3d2dwUkZ3Wlo5eUprM09rZWFMTVBPbmJUWkFvb0dHRy1BSTRfQy1WZWxsQWxrbU50eEFHcEJR0gHnAUFVX3lxTE1IYUwwYTRxM1c4SnhUWHduc1BtRFhISlZFTUoxUVc0bXZCOEgyUmNVZlYxVWRnU0phR2REcFcyZHBKZm1WbkoyanZsS1d3YnJWazljV3Z6VC1kUWhDd2hyRVk4SnFrVHM3MFRaMXRkUGs1ZUtVZ0E0d1JGa2F0WmJuVURvX0Foa0dOMFRnTUpoNEJ5VTJHOHlTc3I5Q05obmx3dm1Fb0lmZ3ZZNjlPbWNNNkFLRy1aSEF2RUo3VUJLR0RJV2ttQ1JhcG9hRWh5NWg0MGJBTjhKRllxMzJzNWJERG1vWThudw?oc=5",
       "sumber": "google_news_rss (Radar Kediri)",
-      "published": "2026-08-28T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan batik dinas",
-      "judul": "Tipidkor Polres Luwu Timur Datangi Kantor Disdikbud, Lidik TPP ASN dan PPPK Dipangkas untuk Bayar Kain Batik ?",
-      "instansi_terdeteksi": "Polres Luwu Timur",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb1FHVHp0TEo0VTRMbmNqalp5LWdvUHM2RjRub1lYY2swMkhBeUpBQ0s5NnhrYUZyWGpUZmpHamZqQmdZaF9ONVIwVHZ5Wm5jZUtmTUxVbWRTT2lMZXlObkYtUjl4bm5kQnM0X3FHNHNrQ19yaVNDSWt6aWJUSXpFck93RXdRVWVSRkp4Rkp5aUhBQ2FDRTItMTJrYldjN3MzLS1jcVFIcGYzazFXYUxMLURHU200dVduWW1IcE5ELUcxNld3RE9hVENR?oc=5",
-      "sumber": "google_news_rss (Batara Pos)",
       "published": "2026-08-28T07:00:00+00:00"
     },
     {
@@ -1336,6 +1291,15 @@
       "published": "2026-08-24T07:00:00+00:00"
     },
     {
+      "keyword": "tender seragam",
+      "judul": "PKMB Minta Transparansi Pengadaan Seragam Gratis di Bone",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdW14X1dXdlg0RTRudHdUTDkzSjNYMk1GVHBkSk53ckNvMktUQlVrOXJGb19LU2hVNlRMX2xSRHVqTENGdUU4dkhmQlc4S1FobUtXQ0h0RXRFalFBYjhQYS0wdHVtVkNHWmtNdHJrcEx5UmxuTTF5c29rUVJWZnFQdkszS0o4UzY5aVVnU2VB?oc=5",
+      "sumber": "google_news_rss (Mediasulsel.com)",
+      "published": "2026-08-21T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan seragam",
       "judul": "Tanpa Kuitansi, Pengadaan Seragam Dan Atribut SMKN 1 Gemarang Perlu Dipertanyakan",
       "instansi_terdeteksi": null,
@@ -1343,15 +1307,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHEzUW5DTGVDNnVCZl84UjhTYUFBbXQxTXdqSGtMNXdUZFNzTjVzTFpXUDlQeXVVRzEya3lDVGZBZGFQZUoza21fLWlKUTF3anZkTWMza1BCRTNNMlZTVkR0aHk0MDVGWGZIRXVlaFZMVmNVSk1OTHFtNTdlQnkzWXRRMHh4R0xPbk1xREp5anJPTG1WYUdlTzYxU3ctWFRReS0xNlYxNGlQQ0s3OWdjYWZJZ2RmYW1B0gG-AUFVX3lxTE8ySVUyWE1RU1lRbmtpQTYtMG5uZFVMSEpBT2xLYWlwQzBJZTdvTnZFcTZiemtLc1dRdWtDSXdER0ZyTUFLbHZ1SGhHTWdPTFhYTEFCU050TUlONG9JeTR2U194Y2xmcHpkUGFyT1lndU5BaV9obTFFTGJlQnFtdmt2M1hYVzVnRlhDU3RhZ3V2NWRWUGVTRTJicV9ZU2ZIcHRQOFFzSHpXMnNINUhPVC05UzgxbjlFd2xCN2NoOHc?oc=5",
       "sumber": "google_news_rss (Surya Nenggala)",
       "published": "2026-08-20T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Anggaran Pengadaan Seragam Anggota DPRD Gorontalo Ditiadakan pada APBD Perubahan 2026",
-      "instansi_terdeteksi": "DPRD Gorontalo Ditiadakan",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVJPdnNhZmVYY2lERnU4RFh5R0hBeUM5cUZublJTdktwUzY2aGNwaU9qek9uLXg4eTBFYzE4ZG4yelA4blo0MG9zeG93U1Nxa05TU0xUaE5MbmNIa09OQXI0UEh5TkVXYmpjRFJlajVoYlY4SEZEMmpLVTdBX2JOLUExZjlILUFJQzc1Q1JSY3F3X0JoNVRMeEpQOUlkQnBNSzRISjBXU1pBMDVB?oc=5",
-      "sumber": "google_news_rss (Prosesnews.id)",
-      "published": "2026-08-18T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan seragam sekolah",
@@ -1399,6 +1354,15 @@
       "published": "2026-08-12T02:16:35+00:00"
     },
     {
+      "keyword": "pengadaan kain seragam",
+      "judul": "Pemkab Blitar Siapkan Rp 6 Miliar, Sekolah Dilarang Jual Seragam Khas Sekolah",
+      "instansi_terdeteksi": "Pemkab Blitar",
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFRiU2dUckhkanktZThDbExlV3d1TDk3Q2xhNTVOaDQ2MmwyUG85VW5ORjVzYVcydzlPeXVLZW9wMzdOQW5tX3dGd29QbDUyTmVYdDE5VmtJdmlma0JDT3JlT1RZVV8xWmZWVExKT1NOLWFOLV9sY3ZWaHZqNHduMmk3OW5TclFnaWdXRXBDXzFqY3F3UExVMDRkRXdHMEZ3b25KdUtocEF1eEk1SlE?oc=5",
+      "sumber": "google_news_rss (kabarbaik.co)",
+      "published": "2026-08-11T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan pakaian dinas",
       "judul": "Seragam Rp565 Ribu di SMA Negeri 2 Siborongborong Dipersoalkan, Keterangan Siswa dan Sekolah Berbeda",
       "instansi_terdeteksi": null,
@@ -1415,6 +1379,15 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNmI4VUZGRlZXMUZwck5ieVkxU3A5c3FtbWhrWlg4TjQtdFJUc2YxZjZTdFhIc2JaNXpSeWd0NVRqZnkzQWZWQjNaWUxLY3ZxbWZPVXFCOEhsUmdRYkc3Y2ZsQWtpRGhsR21MRXd5bFJSRHpWdU5xOTRPaWpoRWlGeHdJUnlUamkyczl5WUpzdUgxTWZCNGZFeHFDdTR4d19QSDJCbFBCWHcxT1ZwSFV3NjZjLVc0cmU4R211QXJLamJtU3VMNWd2SExDVXdVUdIB0wFBVV95cUxOeXhOekRiS2tPSmJ4c2VTQXNyQmhtRG9mNnd3NWwyOWVZVDhQZHB1MU9tSUVLTUNvYXRpU0lIVkY4NWFucjVVYk1oeFk4SUZjVzdLYlNkNkpFWGl1bng5WnlCVlp3UW1CMnVDS2tLdC1lRTAwWWVaa1g4M3BXRXA0amcwUlpZTURiTWVnUy03QzhfdWllaG8yc0NHOTRaTnVLNV84OGZOaUZGQ2IzVklfM2tudkdHU1F4TVJPeUZiaWUzSEJRd19kTmxHeFJ3RFVIQmZZ?oc=5",
       "sumber": "google_news_rss (detikcom)",
       "published": "2026-08-07T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan seragam sekolah",
+      "judul": "Targetkan Distribusi Seragam Gratis September 2026, Disdikbud Kutim Larang Sekolah Jual Buku dan Seragam",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOUZaZG1zX2h0TUh1Znl2aG5XNDhGMEcwQXE0enFpQWo1U2hGRENqMkZyZ3VfaERBdFJENXd4NlU0YS0wR01QelNSaXpCQlMwWFVyeFNieGUzZkwzTmVLT3plVkM4eDA1RW5QVE5HMk5lWDRpWHpXY0FrMzA1Z3hYRnN3cXZqbFJ5QjYtQl9mLUN0QThfNE5zSXNJTHQ1d0tOMkhERzF2QjJSRjlDOWU0QTFxOXNNYlhtRi1QRW5HRGktYjlXZWJoalhWUzFCeDdPZkNwbVl5UGFiLURTdnZUM0lubmM?oc=5",
+      "sumber": "google_news_rss (Korankaltim.com)",
+      "published": "2026-08-06T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan kain seragam",
@@ -1436,15 +1409,6 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
-      "judul": "Kejari Lutim Pastikan Kasus Ambulans Desa CSR PT Vale dan Seragam Gratis akan Ada Tersangka, Dery: Tunggu Penetapannya!",
-      "instansi_terdeteksi": "PT Vale",
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTVsUV9zYmd3dlVGU3lyVGphd0hEMWp6aWdvc09wWlJnWmVGMGo0LTYyRUxscUJOYWNrZzBpRmFaTVhPSnBReTNnWmMyRFFtSHVtVGFfcHplUVFta2pXX2JmUnN2ZGpGVGRNNnhKRE1NS3plVTJPOFlEX0RwNXVvZ0R1NDBnZVlkRG9UU3JHOG9uVnZwVktycGpMUk9vOGRqdjZJLW9tLV9wSzFWZDg1Mi1MSVFCZXp4cWpkYnZpcWdoaGdGamRxMTFxUlN5bmtCVHI4UXVfRk0xUldKNGc?oc=5",
-      "sumber": "google_news_rss (Koran SeruYA)",
-      "published": "2026-08-04T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
       "judul": "Benarkah Gubernur Gorontalo Menghamburkan Rp339 Juta untuk Baju Dinas? Mari Kita Luruskan",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "pemerintah",
@@ -1459,15 +1423,6 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdDZJdmV3WjU4Y0o5YkRxVXdJay1LendIeENvZXpVMVQ5TEpnNnE3X0xrOUctZUppdWtXeHpoYVF0YkRqWWEzZVFEQW5Tbkt4QkRTdXczMFJHQXFZM0h5UkN5TnBqaDlVeHhITkpOZkh6RWtWX2tMR1pBZlF5Njl0Sy16SUd3cW9FLTZ0NDc1WXltMUp0cHdBSA?oc=5",
       "sumber": "google_news_rss (NUSABALI.com)",
-      "published": "2026-08-03T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Pemkab Badung Matangkan Pengadaan Seragam Gratis Siswa Baru 2026/2027",
-      "instansi_terdeteksi": "Pemkab Badung Matangkan",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlR6NkxoTTJrTDhCZjJMOUZYbGdyNDk5WWFYREFoRXNKazhZdGNvVWVBcVZlRnc5RjRnQkFHSXEyQlkwSDVBVVNCRVo5TFJrZlVON1Q0Nl9JOVNaTVhOUUtZQTdDdTlPcE1ZM1FtTEVvdWt6ZUxfb0d0emhhZ25jNWhjSG9jV25hR25vRkItbDZxWUdTUHdnN250Nmc?oc=5",
-      "sumber": "google_news_rss (BALIPOST.com)",
       "published": "2026-08-03T07:00:00+00:00"
     },
     {
@@ -1543,15 +1498,6 @@
       "published": "2026-07-31T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam",
-      "judul": "Polda Sulsel geledah lima kantor OPD Gowa soal dugaan korupsi seragam",
-      "instansi_terdeteksi": "Polda Sulsel",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWk5JbUxQYXRGV193a0cwNEF2Zlk4Y08wYy1jRUxBby1qOEpDcWRJYlJHMTJRQXd5V2tCNW1XTU1CR1lzaWhfY0UtV2p2LU4yUmliZFE1Y042aTY2Mlo0TC00ZHc4aEtIeW5qclYxYTl4LW93MURIVXFxVUY1TXhKTDV2UHFMMkpiZjd0VDRNdDhiQlhrM0RtTDdjOWswYjlOZzV2NmZiQndJLVVMNnJxV3pSZk1FQQ?oc=5",
-      "sumber": "google_news_rss (ANTARA News Makassar)",
-      "published": "2026-07-31T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan pakaian dinas",
       "judul": "Diduga Ada Pemahalan Harga Pengadaan Baju Linmas TA 2024 di Satpol PP dan Damkar Buru, Nama Djalaludin Salampessy Ikut Terseret",
       "instansi_terdeteksi": null,
@@ -1561,12 +1507,12 @@
       "published": "2026-07-31T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Babak Baru Kasus Korupsi Seragam Sekolah Gowa, Polisi Geledah 5 Kantor Pemkab dan Sita Dokumen",
+      "keyword": "tender seragam",
+      "judul": "Kasus Korupsi Seragam Sekolah Rp16 Miliar Naik Penyidikan, Kantor Bupati Gowa Digeledah",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVHZibmpNSndibE0ydW5VUVRrUzBFS2pkNVRRWWs5cDZsUHJpdXl3NG1tS3dUMkdfVjhsNTd2bl8tLUpna3BxWDN0S2F3aHdsMmlZM1JKbTZud1hpNmVERi1pMm1xUVFZZGZsbjBIUmdSNHg3RkRLamx6dnV1QXN5cEtoNTE1anlZWkI3a1pmUkx1aEctWF9KNjhITXgwUlVvdDBUTlljYW9hWHJMUWh0QXBpM0wwcjZGamdLaDl2ZUI?oc=5",
-      "sumber": "google_news_rss (Kompas.com)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQV9pMHZvaWt2aTRNUy03VnFOME4zWU01aVRPb19kNjlaOW56OV9sUGI3Q0NIUnpHdkUza3cxSDJtX2pPQlJMV25ULXNGNFRNUHpSWTBianZaZEtiZ2dNTjU3UldPWEhXTjMxSVlJeVROVWtFakVBckFrYlBUZHg2Yk8yUVNHUTZWZDdYaTB2LUd4a09RdHFfWmZCWmZvNXRrOTBqOU5KVF9DdDZIZ1NoVmVB0gG3AUFVX3lxTFB1a0FxZHVMMHExSnNtb3hwTmdpdjdZdE82QXU3R0xOb04wNUhtV3JaaGphM3NIeHJ5NlJ0UHhybFZOcUlvWWkxRUZJcHQxRUFtTm1KUEN4dlo2bW9qemw0ckg5TktuOUVybkhwUkVxM3pTRVBvSjZHOFNlMDh3ckNmZml0bjZEcHY0M0pkeWo4c19HMmowVUtDcXpFZ0huenppWjgzMU1sN2ZuSVk0Y2xnaExnMG4zOA?oc=5",
+      "sumber": "google_news_rss (Indopolitika.com)",
       "published": "2026-07-31T07:00:00+00:00"
     },
     {
@@ -1606,15 +1552,6 @@
       "published": "2026-07-30T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Kejati Kepri Dalami Dugaan Korupsi Pengadaan Seragam BKAD",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0d4VzZMRVp1VWNFRjRuZWJmZWVUOUZxa0w1SW1HbGVZWDRMNXp2Q0JqYUFkSF8wNXVpME1LQXJOb0VxT2sweDQ3X3NnLVZqUWV6RExMbUpGWEJkblRJTjhieGd5WEpSREdES3pyeTFnWnRja2pCSUloTGdTSmpzM1h1Tzd3SVRLV2t3VlBBT0xyRk9SUmRITTkyalV4ZFI1VDdaTWRXR25IMHU4dUHSAbMBQVVfeXFMUE5NSUEtTzFxd0JzeVBFRXhuRHZ6T0hwajZSbm84LXBsaXRuT0RucTZDMTdsUmZhT2ppcWF4a3pBUTE5dlJaOHBQQmVoZUN1c0xzNDlzQ3BZbmRJeDd6Z3EtUE4yUFZobTFxc0pYQUkwQWcxM2NWdk9rZlA5dnpoVjlSd0tJWktNb2psSEdjdjlQb1BfcWtnRVpYNnh2M1NnYWktaDhQbmI1ME5sTFR4TUlwc2M?oc=5",
-      "sumber": "google_news_rss (Jawa Pos)",
-      "published": "2026-07-30T07:00:00+00:00"
-    },
-    {
       "keyword": "tender seragam",
       "judul": "Bupati Gowa Dicecar 18 Pertanyaan soal Seragam Sekolah Rp16 Miliar",
       "instansi_terdeteksi": null,
@@ -1630,6 +1567,15 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT29BZ1h4U09nUDZ6dWlram91ZlVCbkxOVnJsN1RiMUxtUng1bWpqVnVFQ0dVcEw1QXBNVXQxWXpfenQ5QV96RGxjZDFrQzctNjVfV2xfOE9pS0dWOXNGTUE0UzROUHM2SGwya2dac0YxRGJHTmdzeThFQ2ZLdnNiV1BVVHVvTUFSQ1hSMVBVS1d5RGEybEotbG9tVHViS2FFN3N6QktyOTBZZ1c4dGw3ZG9yelA5SkM1c1FKRlhtb21sbHA1dTFOUkVhd1XSAdIBQVVfeXFMTzRPNmFHbVFvS2Y3VWdOMWRYbVlQUlgtUWpuTThWcXpacEhoTm15MFYtM3hHRUJBWm9hdWpvTmhicU9Hd25Mb2J0ZUxTTk9za0NlOHBJb3lOUGN2aDlVX3E1UGlNaGw1SkpoeW1UT3ZwUkU3d05JdE93XzRUbXZpcU5IZG5fdENsVGRwaUx4N1Qxb2M2Z2dTU0F0WFBVVnBoLTNKYWNKSW1sOHBkTVlJNDdSZ2VKU0lmVWVjSDhTSlYxZmRRVHBsLXhESF82RlFnX0V3?oc=5",
       "sumber": "google_news_rss (Sulselsatu)",
+      "published": "2026-07-30T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Kejati Kepri Dalami Dugaan Korupsi Pengadaan Seragam BKAD",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0d4VzZMRVp1VWNFRjRuZWJmZWVUOUZxa0w1SW1HbGVZWDRMNXp2Q0JqYUFkSF8wNXVpME1LQXJOb0VxT2sweDQ3X3NnLVZqUWV6RExMbUpGWEJkblRJTjhieGd5WEpSREdES3pyeTFnWnRja2pCSUloTGdTSmpzM1h1Tzd3SVRLV2t3VlBBT0xyRk9SUmRITTkyalV4ZFI1VDdaTWRXR25IMHU4dUHSAbMBQVVfeXFMUE5NSUEtTzFxd0JzeVBFRXhuRHZ6T0hwajZSbm84LXBsaXRuT0RucTZDMTdsUmZhT2ppcWF4a3pBUTE5dlJaOHBQQmVoZUN1c0xzNDlzQ3BZbmRJeDd6Z3EtUE4yUFZobTFxc0pYQUkwQWcxM2NWdk9rZlA5dnpoVjlSd0tJWktNb2psSEdjdjlQb1BfcWtnRVpYNnh2M1NnYWktaDhQbmI1ME5sTFR4TUlwc2M?oc=5",
+      "sumber": "google_news_rss (Jawa Pos)",
       "published": "2026-07-30T07:00:00+00:00"
     },
     {
@@ -1687,6 +1633,15 @@
       "published": "2026-07-28T07:00:00+00:00"
     },
     {
+      "keyword": "tender seragam",
+      "judul": "Pengadaan Seragam Sekolah Kaimana Masuk Tahap Tender",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdmNxaTRPWG4wSHprRy1IMmZjT1ZWcjZQX3hYc3hKcV83emZBSGhpS1g0b0JHR1pxQnhyS0w0Vnd2a3oxaUJLVTJrdlZraU1ISVpFX1FxQjBkU2lvd0JDMm9zWE5JbmVOaFl0OVFiX2hQUzM5c2JGdDdfcG5jdFpaa1RzRHcwRTB2bU1TeEJjeDYyaXRNNkM4U19UQ0hNZw?oc=5",
+      "sumber": "google_news_rss (RRI.co.id)",
+      "published": "2026-07-28T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan seragam",
       "judul": "Sederet Kisruh Seragam Gratispol: Distribusi Lambat, Temuan BPK Bertumpuk",
       "instansi_terdeteksi": null,
@@ -1741,24 +1696,6 @@
       "published": "2026-07-24T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Diduga Pungutan Liar di SMPN untuk Pembelian Seragam Sekolah semakin Marak, Orang Tua Resah",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTHRPV0IyMjZiV1h1SDdFc2RDQnpyajJEZVlsLXVwb0hLMDNBYUp4b0NQTjdEVUxEa2Ftc2xDMUxnVlN2U01GMWg1QkE5MzdJQzVQVmd1TmdSTV9VOFBSb2t5YnhwOUR1Q2ZZNGE1VTNzZFRLNV9hM3lmZnNsT0RScGF2aFRqalRvbS00RGxZWEJLNmF2U0Vhc0pKY1k4STh1bUxVbzBGMThtN0dIUjlwZzlZQ1RVY1VKRVVaUlM5ZHZreU9PcFpOYWlIVXRJczQ?oc=5",
-      "sumber": "google_news_rss (Cyber88)",
-      "published": "2026-07-24T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Abaikan Aturan, Pihak SDN 01 Sukapura Diduga Jual Seragam di Sekolah",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWdBZ2NtRmVEQzRLYnRLZTRUeWoyYndhc3JXZFBEUTIxSVUxSy1QbFR6ZU4tR2lLX3QyYUpsYkw3VGhxcGNBYkNsZkRDZzVzNU9jejBCUzhzR3FOUkJfbktCd0puVzBNYzVpcTNjMUh4dnd2RkMwZVdQdF9GQWUwMEN0ZERqXzFYdDJKVg?oc=5",
-      "sumber": "google_news_rss (https://www.trawlmediaindonesia.id/)",
-      "published": "2026-07-23T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam",
       "judul": "Ketua MKKS Toba Bantah Arahkan Pengadaan Seragam ke Konveksi Tertentu",
       "instansi_terdeteksi": null,
@@ -1796,15 +1733,6 @@
     },
     {
       "keyword": "pengadaan kain seragam",
-      "judul": "Seragam Siswa Baru di Kota Pasuruan Tunggu Bulan Depan, DPRD Minta Tidak Molor Lagi",
-      "instansi_terdeteksi": "Kota Pasuruan Tunggu",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXl6YURWcDBHdUVRampuYVBFMEJ2LVl1cC1FQVEzdXhMQVlHN3ZCcWFXV2FaSDRPWGJDbWFlQmpIQlVIeHdyb1JxcW90em1jSFpQRGp6SmdjQ0ttX290OVVyREM5MHV5cXJyWlpyN1VDdkU3RV9MRWJaaW5ZVEs4ZGJPQVB1MFlEZ3JqTmRucDlXYlNaeDdUczVoeFNnNXdjR25UcTdnUURYbnVJaklWeEZYMUpPbjNNX09WdWQwOE5GbTVhR1Npa25Nbm9IUdIB0wFBVV95cUxPZjBjV1F2MkVvN0xCd21YbDJ0VEtnTVdPQUFWeDJJVV85MVNleE83Z29DZ0JaLVZKR2dZdFZEaE5wdTJIQ3lTNEFzR0o0OVFiRTRJQzlXbU5RTjhIdi0zVV9jck81VFpJMzBvR3hfUlpwUXVqeG5UN2kzNzZ6bjl6NlhXRmVRaXhRSjFISUhuU3BnSzBybk1vWnBzT3FYelR4aTR6cUZhNkM5Q2N6eTdfLWd6ci1FQXlrQ09nVzlLWDFEbDRUX0p2N1N3Q054YzNmYjIw?oc=5",
-      "sumber": "google_news_rss (Radar Bromo)",
-      "published": "2026-07-20T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan kain seragam",
       "judul": "Pengadaan Seragam Sekolah Gratis SD dan SMP di Lumajang Telan Anggaran Rp4,9 M, Masih Survei Harga",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -1813,12 +1741,12 @@
       "published": "2026-07-20T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam sekolah",
-      "judul": "Sekolah di DIY Tak Boleh Wajibkan Pembelian Seragam Siswa",
-      "instansi_terdeteksi": null,
+      "keyword": "pengadaan kain seragam",
+      "judul": "Seragam Siswa Baru di Kota Pasuruan Tunggu Bulan Depan, DPRD Minta Tidak Molor Lagi",
+      "instansi_terdeteksi": "Kota Pasuruan Tunggu",
       "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGhOcjQ0MVVCY21CdUlVNUpuYnA5ZWsyOEpLeGNlN25DTjVGLXBreFhPQndpV2RjQWxhZWVPalRSUUd6aXZfU05NZDRFN0pqZlZDVnBqU3oyNFd4amRwcVBiVGtYSTVMd2pHc3ZUT0N5N1RQZmV4ZWE2c2VDYnBNMUhlLVBkZmt2bzQzM3ZtTHdpOHdVMjNJOWlLWWs1QTZt?oc=5",
-      "sumber": "google_news_rss (MetroTVNews.com)",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXl6YURWcDBHdUVRampuYVBFMEJ2LVl1cC1FQVEzdXhMQVlHN3ZCcWFXV2FaSDRPWGJDbWFlQmpIQlVIeHdyb1JxcW90em1jSFpQRGp6SmdjQ0ttX290OVVyREM5MHV5cXJyWlpyN1VDdkU3RV9MRWJaaW5ZVEs4ZGJPQVB1MFlEZ3JqTmRucDlXYlNaeDdUczVoeFNnNXdjR25UcTdnUURYbnVJaklWeEZYMUpPbjNNX09WdWQwOE5GbTVhR1Npa25Nbm9IUdIB0wFBVV95cUxPZjBjV1F2MkVvN0xCd21YbDJ0VEtnTVdPQUFWeDJJVV85MVNleE83Z29DZ0JaLVZKR2dZdFZEaE5wdTJIQ3lTNEFzR0o0OVFiRTRJQzlXbU5RTjhIdi0zVV9jck81VFpJMzBvR3hfUlpwUXVqeG5UN2kzNzZ6bjl6NlhXRmVRaXhRSjFISUhuU3BnSzBybk1vWnBzT3FYelR4aTR6cUZhNkM5Q2N6eTdfLWd6ci1FQXlrQ09nVzlLWDFEbDRUX0p2N1N3Q054YzNmYjIw?oc=5",
+      "sumber": "google_news_rss (Radar Bromo)",
       "published": "2026-07-20T07:00:00+00:00"
     },
     {
@@ -1828,15 +1756,6 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkZnTkVrRTlsajhidW8xMW1wbTNfLW5FOGJCcXJoaWlWcmJzN3h3N3R0c1k5bWttTzZLWHhnZ2hNbkxkU0lfeHdrQU1VbWhvalZ0ZElGcnl4YkhoQWVsbVNWazItYV81dXhPeXJJWlBmcTJxTzdPNUFwY21ISmstR2c2UTBkWC1LTmVETDRGNnpZeUUyU2w2WWlscklvUDBlQmZWUG04cm12WlJlYUZvdWtnbXoySUtmeHpaUldkc045RFhKMzRsYlJJX2tOZw?oc=5",
       "sumber": "google_news_rss (sorot.co)",
-      "published": "2026-07-18T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Polemik Seragam SMAN 4 Medan, DPRD Sumut Desak Kadisdik Evaluasi Kacabdis David Eltom",
-      "instansi_terdeteksi": "DPRD Sumut Desak",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTFZZZG5neGNpTkRRU3JGWWItSE9VbElFSGtKR0t0SWNvNFBRMzdKRThBM1pYQXRnV2xEZ0w1cVBMUDJkRVJsZ0lNOEQ3cE4wZVFYekdKaFptd2Z2Y2JWVXdldi0zSGIzMVIxQ1dyaEpOV3F2QTl6OXVhb291cGd0b3F0NnhpX1BpY1BTY1lScDh6TC1CWjBuYmozYk9odjRGNHNfWVMwTnlhZEowNFhfMmJNM3ZFT1k?oc=5",
-      "sumber": "google_news_rss (Orbitdigitaldaily)",
       "published": "2026-07-18T07:00:00+00:00"
     },
     {
@@ -1859,15 +1778,6 @@
     },
     {
       "keyword": "tender seragam",
-      "judul": "Beredar Kabar Ombas Ditangkap Soal Dugaan Korupsi Seragam Sekolah Gratis, Polda Sulsel: Belum",
-      "instansi_terdeteksi": "Polda Sulsel",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEpqWG4xbGNCcGxiTzQ5OFlaU1Vhbm5DZW1NNUF3N0p4XzFjdDNaQ3RZeVhZeVhVS3VYcHNiY0wtSWdDUnlRNldOR2FTZUIxSFJjNU5xMS1JQXM4bnRpU3hjUmxsZXJ2d3hFWU52QXlqTS1ETkNUWDVLYzJqbHJxTjdtTEtlcXpYWnJsb21YbkxCUTZ3Uy0yODZmMng4ZzdjU1VmN3pPalE2MVVCbjBNMDNfTmdROC1nRUFBR29yYllNaFVQSHcxM2tRS3pZZG5PdGZQNTBLTdIB3AFBVV95cUxNczBOMXFHSVRaeHBoZVI4TmNUOFFWczlZWFhrSE5oX2d4bXVrM2FUbEhSYkJySmloZlR3TjNfUElsWU4tQ3RlaXBYOFRtYWpwS043UGNOUXl6X3RkRWZfeVpoTnNUcldnWmo1Sko1SVluNGhucktTM0Z0ak4xWXREUW8zZ3NmSGRydTM4OW9fcjVVVHM2djlaMjh0TE1LbFRLeTgxNlZkam1xVGNnd3NVMnlZT0F4RzNoZUVab1l4VjFudUtUZGNBRVFwZFZ4Zm5fN3pHaWVVeHR5UGZq?oc=5",
-      "sumber": "google_news_rss (Sulselsatu)",
-      "published": "2026-07-17T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
       "judul": "Kejari Bandar Lampung Selidiki Dugaan Korupsi Pengadaan Seragam Rp 13,8 Miliar di Disdikbud",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "tidak_diketahui",
@@ -1876,13 +1786,13 @@
       "published": "2026-07-16T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Kejaksaan selidiki dugaan korupsi pengadaan pakaian pada Disdikbud Kota Bandarlampung",
-      "instansi_terdeteksi": "Kota Bandarlampung",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZkJmbDQyLTQyVXp1YnNmYktjSGNIZjZlTF9sOWgwTnpuRDNZV1RaWUt1STNueHUzWmVrNk9RRUFOTGdPdDFvWkdvMUlfTUxCaVhUTjVLbzVvWEFlQlhPWURBMWwzbm03WDVWdFI5bXd0b0tiOXJlaGFzVTFKRzA0OTJKLW5qY3NHZDNpcDV4UW9NNUVUWExOVXkwZ2tIeF9qdmRRVDBETXU3RmpxM0RYdXBkUElZT09lOTF1TlVZNnJ4RUs4QWdNRWt3?oc=5",
-      "sumber": "google_news_rss (ANTARA News Lampung)",
-      "published": "2026-07-15T07:00:00+00:00"
+      "keyword": "pengadaan seragam sekolah",
+      "judul": "Bupati Tabalong Kenalkan Program Beasiswa dan Seragam Sekolah Gratis di Hari Pertama Masuk Sekolah",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQelFpR2dyRkRrY1FmOHA2QkhkRkxEVUxjTmNpS3dGNDN0cTJzdU8wRERBdE9RU1YzeU1Ud3QxMGkxbmJKZHdUVGNIMDVZVEd0c1RHdTM0WmJDWmVueFlKV3NTRDBlci1LcmswUDFzRlViTlN2T1ljS0pwWkRIRDNXamh0dkFXUHhIdFA1bkg0R1AzRFJ0T1dzVllNODJFcWJBa1BWbDZLQjRsMmZfV1dPMVozcXViUVA3SDVWYV9IZGlVSGpkNEZRSHA2bjFfcmpMYjcxbnR1UmtUT21R?oc=5",
+      "sumber": "google_news_rss (Portal-Tabalong)",
+      "published": "2026-07-16T07:00:00+00:00"
     },
     {
       "keyword": "tender seragam",
@@ -1903,15 +1813,6 @@
       "published": "2026-07-15T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Keluhan Biaya Seragam Mencuat, Dinas Pendidikan Kota Kediri Minta Publik Bersabar hingga September",
-      "instansi_terdeteksi": "Dinas Pendidikan Kota Kediri",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclBjQjUxSkNDZWN4dkZzQ0FTemRSaGZyUUo2akV0Vld5elBBcGZSS1F2cjFwUWVIQy1jME1vcGVCZERsTFRsdUo0UmVOcC1ucERVbl9hRi1CUktnS2NteWxlY3N4WW1pY29tVFZkdWl3Smt3aUNPMW96d1NQbFJ6QTdBTE44QlRYYVFsNE04VVlBNENUNXNab2JIRzhtSHFOb2hKbFdPeVVJN1YxZVJvWXJ1TTVWc0NBM19YWQ?oc=5",
-      "sumber": "google_news_rss (Radar Jatim)",
-      "published": "2026-07-14T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam",
       "judul": "Ombudsman Telusuri Polemik Seragam Gratis",
       "instansi_terdeteksi": null,
@@ -1928,6 +1829,33 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1ZPdVRhRXh5NW44ay0yUGRnTkROd1U5WGQ3NU9LLWhzY2R0czR2UG9NWkREQkN0S1ZxQW54eHJweHlSNjd4VER2bkdIeVlmV0QyNUN4UE8wYzRPSU5TcnV3Z0Z1dmhlY3BGVUNjM0dfc0tCcGlrbm84Z1RERUZabTM4VXJ6UXhMUGtOOHhPNmQ1OGRZRk1nTmt0ZEpTM0pWWWFJcHZzWV95eW9G0gGyAUFVX3lxTE9aRzZ1TWxkaEZvNHlwUk9MSUwzYVhnckdsQzFHdlJxTjBSeGJtNURIVS00N0toYlVFSkhRT0doZmRNN2xsaHplSjJoeE1fXzhoWC00S3NQOW1fcTF4OEItaWsyOXBlajVmcC1YRjBWcmNIYVNocXlYdWdoNnV1c19oZVVKLVUxVVV6N1o3VVQxU0xGT0UxOXN1X0hFcXFidWZSbGVhajJtNU1QNWtKdXdlSkE?oc=5",
       "sumber": "google_news_rss (Espos.id)",
       "published": "2026-07-13T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Soal Pengadaan Seragam Sekolah, DPRD Riau: Tidak Boleh Ada Paksaan kepada Orang Tua",
+      "instansi_terdeteksi": "DPRD Riau",
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS09GNHczSkpQaVRIemxxTWx3LVdiT0tIdkY0czFlaEh6Y2VXZGtGcXViRElNTWhlejYtRGFvQlBfdkNkYjNGd0N0NC1hN1ZrRFQ1NHRYTklHTlF3YXE2cU9aNzFCMlY0MVozMkVRWkZ0LVBSN1VyNEhZcndGU2dROGpLWnZLTlM1bWN5Rlo0Q2RDckJGdWxLcldHdmhGM1BZSy1DcHZUR2w5SmdjZFl2RDRzMWZ0M0x6dHlLancyQjVwTE4xWTdEbjcyRdIBygFBVV95cUxOaE5mWmpsc1pqN2RSbGVqcWUzR2xoUzF0NnpUdDcwdm9MNGhQM2QwUXZKM2lGTmhha05LYkNNeXU4d0loZ3pjcXh2TTFXVUtNWnBtV21mcUZWN2lYaWhLZ0NSQmhpelRaazFGbm13VWt5QlItcjJrRU1mTG5PR1RYbWUtZXUxR2NmNmFpeEY2NnlOTmo3RXVqSGhlVV9DVGY3VGFNcXRmc3h4Sl9VUVZ2cC1DVHdnb3kwcks1M3ZjS3l2NFFWVzczWWxR?oc=5",
+      "sumber": "google_news_rss (LiputanOke.Com)",
+      "published": "2026-07-13T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Abdul Kasim Minta Disdik Riau Tak Lagi Lakukan Pengadaan Seragam Melalui Sekolah",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUV80VnZNNmdaaFdGeWpiZ3RCajI3MDNnckdkcXNzaHdkVzVfeGZTV0VIZmt4bUNSd1dhYUdWSE1aQnc2blhPRTVnTy11cFA2UmtkdXdvMVZvaFZYMi0xODFsaTUyVFJPSmNtNXl2UGQ0eU9FUEt5a0lIZ1ZoMV94UmJuQnF0TEZpOXJ0NEVwZjc0bVRQd3o3SS1tVjZSYko3eGZ3TkdsbjBncndTazlkRXFVZ2E4NFMtdUxObWhMOHpoNXd2VzZJQnBzQm9DVEZFeHc?oc=5",
+      "sumber": "google_news_rss (CAKAPLAH.com)",
+      "published": "2026-07-12T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Mayoritas Sekolah Tunggu Pengadaan Seragam",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNkhSQjhhTTd5a0l5dXNhbl9rcVJoUW9jTm9PaUkwYTJZZ0VYSjdRNDk2MHZqLWZ5Ml83dTNOaGk2MC02SWZpSUFVSkdLNHJHTFRWNzdGcVFKUDRhOFdoU2tCRG5ieHdNcTFhSWo0eS03Nkp2dXhaUnlfZi1Xa1d3YURwNkExQ3dS?oc=5",
+      "sumber": "google_news_rss (NUSABALI.com)",
+      "published": "2026-07-11T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan seragam",
@@ -1975,33 +1903,6 @@
       "published": "2026-07-08T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Pedagang di Pasar Raya Padang Menjerit, DPRD Minta Pemko Evaluasi Pengadaan Seragam Gratis",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjRNelhmTHprdXBnQ3VKekMtaHpMTFpEOXNua3doZXF0SWFMOGZVNXRKM1U5NWNvcm5zU0tDSnZrOUo3UmJvTXM0Rk94R3lYWlNMcE5kempleHl3ZjVaVlYzZDZlTnVLcFZGX3lwVXdkcXkxcTZoWldqMWk1VS1aOTVBc1lwckwwQTdROE1UdjRpWGdzcUZmQ1NQcjBLSGEyM1NpSjdTU0hWQVBRSGc?oc=5",
-      "sumber": "google_news_rss (Langgam.id)",
-      "published": "2026-07-08T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Seragam Gratis Siswa Jombang Mulai Dibagikan Pertengahan Juli, Ini Jadwalnya",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0FCVHR4czNlOThyc0NWZm9hazhva3pMd2FLNkdBX2Z2aUVYZ0pQVHh5UEx6RTFRM3F1YVM0aEpydUpuWjZVWWIzdy1pX1FKZjlNQk5aYW0yQlhLNXk4c3R5ZDY2OGd6TkkyZGZzWUpGLXpxak51SHVxeGNfRTdPN2JPbVFOZHNUcXlVWVgza1BGTGV3aXVlSl84ZkJOUF8zNnJ0UTFwMzMtbXgxNW83UDMzd04weUdhaUtmeXkyaXVqRlc0cXkxNWZn0gHPAUFVX3lxTE00c2FfXzNaVE1fSVJ0YzdaM0JNYzdEWUlPNGZjSXVFa2R6R2w1Ym5xb05qdEp6cWg2VUhmY0UxNE5ZbzkxWmg3WlV4WDdaZVJ2cGcxYU5CbV91bnpOUWJwc09UYjNPVzNlWS13M3FoYXh5UmRhRjBfMXBNUVFGZDk2MUR2MlN0Y21PdWJtN1pGZk13a0VSYmRqNERSRl9TMnp5T3BCd1RKSnNpczh1ZWRKeENKYnVaSkFFZU1FRlJvOUZTSTEzZk9mcWEtQmZPVQ?oc=5",
-      "sumber": "google_news_rss (Radar Jombang)",
-      "published": "2026-07-08T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan kain seragam",
-      "judul": "SPMB 2026: Aturan Larang Jual Seragam, Sejumlah SMAN/SMKN di Lumajang Diduga Masih Siapkan Penjualan",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQVJTbjZRVndVZW9GeFYtVk95Y0tEaUgtUU5naU9TRzAtUVJKU0U5NjhMeHJlcGl2OTQxNHEyZ1U2T1BKYWJmQ1paTzFEZTZla3ZZTENZWXlkV0x1TUc0ZExxYXVDZzBVcWtxemVZNmZiV0l3R29ubjlfc0h3ZGlISXQtalpkUUNQLUkwZDVJN2c3ZWQ4MFVSTUZ1TlhmZXBWUlZSUTZkWEhQMjR2RkNjbFNqZ3o0bmZ5c29LaTFKQTQ1VE0?oc=5",
-      "sumber": "google_news_rss (BeritaNasional.ID)",
-      "published": "2026-07-08T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam",
       "judul": "Wabup Yapen Tinjau Langsung SMK YPK TIK Serui, Minta Pembelian Seragam Tidak Dijadikan Syarat Penerimaan Siswa",
       "instansi_terdeteksi": null,
@@ -2009,24 +1910,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSFduSUVGUmZlUVlaSnlqSVhHd2Z0RDd5RkY2bUlDVUVrMzh6TC03RWw1cmZNeGVKR3BzVUhnYzJzVjYzQnA1RTZoRXFtMlFvZ0N2UllrMUN6N1FhbTdlOUhGT3dnM0pQWExHa2FhcHJMRl82TThLdjk3cXR2X1VKdTZEcC1fZmVuSHEwQk5kREhXcW81VC1KakF5Rm82VkRZNDZJMG15YXRwdkRrVE42MFhSLUVDMFl4TTR0TGFpSVdLNHNuY2xsUjJDUFJsS2N1Nmc?oc=5",
       "sumber": "google_news_rss (KEPULAUAN YAPEN)",
       "published": "2026-07-08T00:18:42+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Dispendik Banyuwangi Perketat Pengadaan Seragam, Bebaskan Wali Murid Membeli di Luar Sekolah",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0JZWFhUc3RuSkgtMVA0R3VUS1hTQUd4aUpzQTdFaFM3M1c5N2lPLU96ZWtrUkd0WGM1d2NWUjFHazRINktRVi1xOER6UnpyZ0Zudloxd3dPd0U4SEdHWGdra05SMU9veXY2UE43RWVLZE1GWWlRc0dMTXBFMEY2cXNPSTBTWVFKdFJveU5oeXRpU0Q5b0p4Q1BWUHRNNWJGclN5VUc5b2tzektuWXpuSllqWlpLc2poNVVTM3dR?oc=5",
-      "sumber": "google_news_rss (Kabar Banyuwangi)",
-      "published": "2026-07-07T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "DPRD Padang Menyorot Seragam Sekolah Gratis Bertentangan dengan Program UMKM Naik Kelas",
-      "instansi_terdeteksi": "DPRD Padang Menyorot",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXZPT3lHZFl0eVhJaTlFbXJFX3hGbkNxdG9SMkdjWGdiZktwVVc4bFFTb1ZoRE1OMkxBZmVxLUxsdTkyTElPUW56SXd2SjdyTXdoMGpKUUV2cmE5REZuVWVzSnVrYU9tREZDNGVtUzN2Yy0ycEdtOUZSS1VOWXp5WVRybDZNdw?oc=5",
-      "sumber": "google_news_rss (BentengSumbar.com)",
-      "published": "2026-07-07T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan kain seragam",
@@ -2044,6 +1927,15 @@
       "jenis_klien_tebakan": "pemerintah",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzJQZzg2QkcwcWtiVmpSS1ltUHhYSFhMVm1MSktYTTRqY1ZtSXZDbzU0U2x5Z3k2YjFITmZxSjRLbDAzVTZBY2lZWjhaZFZkUWFsbGxSeW5yZmIzR0hMNUUzTm94cU54aHpIbG96RC1VVDk5NENJU093ZTBlczRncURYM3NaQWxjTHhMeXZaa2EtMk1kak5zVVlTVVQwNXR4cGVPZzJIRjVKZjE5ZVYxRUtjMlJZaml2MmlKczI0OEVtU2FPSGdpa2llaHFLZDN3MzVHYWUtWWFNVllBVXctUnFTcWE?oc=5",
       "sumber": "google_news_rss (Garda Jatim)",
+      "published": "2026-07-07T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan seragam sekolah",
+      "judul": "Anggota DPR Miris Bupati Langkat Jadikan Seragam Sekolah Lahan Gratifikasi",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGptN0FYTzNBdWhPZG5URUNDNzRrQjNmM19lRkxiUXNXOGhKdEtpbVZrYmIxMGl1bnlFdUdUZW5hS3BJRGExU3hmZGhfQkZXXzByZFFTVjlKRC1MekduOHpySlBGR3ItdEtGLVJiU3NOUllkNV9ZdGpGcDRrZF9Sdm1STHFaUkFHUWJJZVk1REp4Q2ZFbERkbDF3TVVKN3pwbWFGQzZlblprWWVpQXRjXzJoZjHSAboBQVVfeXFMTWNpajZEZEJvbEVUOV9uN3k3YmF6QjlWMlVpcEVrRFpsaHRTQklBMWFZbDIxaktkalM0SW05Ri1td1BfcWM0UGdicXk5WlFGclQwMlIzMnFHUXY0dnZzWHNwQ2xCWHQ4R2hzcFlJcFVrVk1POWxmWkYySmpPYWpUMXpjTmRQcjNaRFNrVXZuQ3ZTQ01Zei10RG04WGd6M1QzU3Q4TWlSX0xuVmI4Z1FnOHRNemlTc1BUaGNB?oc=5",
+      "sumber": "google_news_rss (detikNews)",
       "published": "2026-07-07T07:00:00+00:00"
     },
     {
@@ -2083,30 +1975,12 @@
       "published": "2026-07-06T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan batik dinas",
-      "judul": "Dispendik Banyuwangi Hanya Ijinkan Sekolah Jual Seragam Olahraga dan Batik",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1BwUFhMRHdqdDZ6aEwzUllyVVVUS1JySWNwc1dKd1V4Q3RxM3BQbllPZzZKSXZ3c3NuYmtVUGVUaEFpQ2RzWk10V2ZjT2d5bXRPWndFLVdSTmtJNGFmOWY5dFpkUVlsWm81VUxDenlNWkwzMVotc2NtekwyWkd2OFJuOXlTSkZWaVBhQVlyLUZlSkpyaXA0OHNJR2lMdGh1SGFqcWlsRG9obWNjaG51VzdrWVJSR25aUUJBRA?oc=5",
-      "sumber": "google_news_rss (TIMES Indonesia)",
-      "published": "2026-07-06T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan pakaian dinas",
       "judul": "P2G Kecam Korupsi Seragam Sekolah yang Seret Bupati Langkat",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOW5jbUg0RkVZTTFSUXdIMXAzX2VOdktwMzQzbXYyQkd5ZW1rMVpmd3dGRjNpNXpaN25LREZZZFhyUEpnS2NTLVgtNEcxWmQ2R1RTRXhDRnlaTE80SU9ra0tnSUFCdW1CclFjMGhBUDk0TjlYZ29IMmhNMUxsb0lmZW1GdDVXTUJDMG1jbFFmOHRvQWNQWUVLVEpnQWtmUU9ER3RYeGVkWXEwOHJUWU9SSW9QOGR5bTUtM2xqTFFONVDSAcYBQVVfeXFMT1g5eDFjS05sZjl0Y3NkdDZqSENUR2FJRXpscTVLaWFiVFNuYUppOFlqUTkySDg2cXZBS3g3QUVLV0haT3FxVnJYLUYyeU0yTUFpOWxiZ1V2RWRTNjd4NjNVT1Uwek9xU2lvd2NFX0ZtdDAxa0JMT1RWRFdOTzhiSXhxdUhKUU5kVG5UeDh1dE5CVnFEVVFfaUVSQ2VtRTJqYi04cTlULUNMS2JTR1pwdi0zQWZkYk5PUXZXNktPdHJwd3RxQ09n?oc=5",
       "sumber": "google_news_rss (CNN Indonesia)",
-      "published": "2026-07-05T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Diduga Jadi Ajang Bisnis Seragam, Kepala Sekolah dan Humas SMKN 1 Banyuwangi Bungkam",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2hQYm9tNjBBdExrTFh5Yl9QTk5RQ0E1TTNVVVpQeVJSR0wyZ2o3Rmh3V0Q0dmViNGh3Q1IzNmNBQV8ycjZCd1pxWUlVLUNNbllNa3d6Q3FoUWVwMDI1SEUzWU1xX3VuWTF4U3hQLXVJcTlrbUxVUFZkdGQ5WDlkdm5pOV9NWS1ZMC12OFV3bU5tSi1SMnZkWmZ2YVpiaVhZUUtfYlR2a1BwN0pjMlE?oc=5",
-      "sumber": "google_news_rss (KPK-Sigap.com)",
       "published": "2026-07-05T07:00:00+00:00"
     },
     {
@@ -2128,15 +2002,6 @@
       "published": "2026-07-04T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Pengadaan Seragam SD Juga Jadi Ceruk Korupsi Bupati Langkat",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmk2UEM4d3ZZVVZkNXYza3lTTVA4OHRoVTh0SWxaVURjVllUTWxWX3FWcXRtTzhIOVVId1BwbmJxQmVaR0NwZ1lGZDNTS0s2bTg4cTRvNWJfMUZwNjJVbl9fZmV6Vm44bHBHNUlnd0lWVE9vbkpyMm53Tk1kcFllYTRrOEI2RlZPd1VBOThJMkV6NjZPMzRrU1RjWTNFUlUxT0xMT9IBnAFBVV95cUxPMGxIM0REbk9ucVp5U0hJNGVtN0dWVnprVDE0RGFzeWJvRXRUTHFNTWp1dGdEVW9BYnhRNlU1VU43RTlOZWdhOFhSSnhPVEY5cG40N1hZSHB3cXl5RTVackkydjVQOS0ycW92aW05cmh2cFFVUnk0LV9OVks3QXV6eVJlQ01BMUxIY3BieTVST3UtVWpHZUowYTMxNUg?oc=5",
-      "sumber": "google_news_rss (Liputan6.com)",
-      "published": "2026-07-04T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam",
       "judul": "Peringatan Keras! Ombudsman Larang Sekolah Jual Seragam atau Arahkan Pembelian",
       "instansi_terdeteksi": null,
@@ -2147,47 +2012,11 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
-      "judul": "Diduga Jual Seragam, Kepala Sekolah dan Humas SMKN 1 Banyuwangi Bungkam Saat Dikonfirmasi",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1RJY3Z2cl9WYVVEeFd0d21lSG1teVR0R3pEWThNdU1wZFhYMUlwVm5uVy1vRk1xUkZLSUhqcEVDc3d6ekNWV3lzWERaX29USDR1QU5iVFpfWHB1MExMVldkYXUxRmwwdWs5aktCbUxwclpBN1c0YXB4ZXNobFVBVmdLVlp0RVhnRllXLV9YWWp5N1VfMDhLWnU5eUhvcFhlRFNiYVl4MlZJUXZycnBBekRzSUI?oc=5",
-      "sumber": "google_news_rss (KPK-Sigap.com)",
-      "published": "2026-07-03T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Dugaan Kongkalikong Pengadaan Seragam Sekolah Rp 742 Juta di Disdikbud Aceh Singkil",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1VvWlF6WlhuQTJ4YmRfWmtWYm8wRzVtRG9ZQnQwc3FKV2s0U29YUzJuMG5WREpZLUhINnRXX3lXcjNUT1V4OEd5TnY1c0lHakRmbkhUZkR2TWgzZHZxeS1rLTBZVFJBZTlDbTRyc0s5SE9ocUEwLXBrSzBPOEg5T194WTlsLW1JcGdCSlRHekVRQjdBakU5YUd4ZG1CVXdMeFpSWWdHNVJIMFFzaTVrc2F5Q25EVGxTRVBLcDRB?oc=5",
-      "sumber": "google_news_rss (beritakini.co)",
-      "published": "2026-07-03T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
       "judul": "Disdikbud Kaltim larang jual-beli seragam di sekolah negeri",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2Y1OTlHejBPYkZYNEF0SEt0b29IUWo4MUR6UjR4MDRjTndmVjBNUXRtZ0JkcWJyalRhNGMwUTE1LVhkMWRoMkRpZFJCZUpOcms0YVEtNzlkSVBKaHdiUHgxeU00aUVxdTdEc2Q3dVYtZDNsUHJvSEhEV0xpMnZodXFrbWhZMlExXzM5TWFfOFhKNTVaOUVySW9BZXNJTG9LZzFCTldB0gGrAUFVX3lxTE5Oc0xDT2FaVldTQ2o3Z3NnWWJPQWxKaTZtMzRXZXFHS2I3ZHh6enFJVTUxSmpGMWo1Tjk0U1BTMHlUQjNfZHZFRHo0VVdCWUV6T1YzbW4xTFMydmExTmtPY3VyZVBoeUFPTWx0dTRfR1VyV2JTUnI4eXVuVXpEUExTX3JhZWFOY2FWQWFEbVdacjVvUUU4N2J5aE5SOHM5Szg5by1VWndUbW5RYw?oc=5",
       "sumber": "google_news_rss (ANTARA News)",
-      "published": "2026-07-02T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Pemkot Bengkulu larang pihak sekolah jual seragam dan buku",
-      "instansi_terdeteksi": "Pemkot Bengkulu",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmxBZGlPU3N6cXRWRExiZnRmM1hjLWMzdXlCTHNTZ2tiNm5IRkdjc2hVaS1CdmNSbDRMaEhBSFdxUVBiLWpxRVlnT0MwTVNlY2MyMEJ2cHo1dWU3N0ZlODkzZXZKSHJ3WGthMFNoTGZVMjVtblZDa0luQ3VyX2h6S2NuZW9iZlhoVWh3ZTZjbWF5R1NHamNDMm42X1lQT1M1SnB4WnJMWdIBrAFBVV95cUxNaU1ndE9vN3RuMWxNODZSOElVM3hneTJraGE3ODRfYjlJY1VObGxoTXRyVENkTk1uRDBkRkNaRlhkeEJYNVI5ZXZTX01pSjFxclVHaFVBTC1OU0RaTFBLWlFMYmI1TTdxYW0xRHl5TjczUV9wM0tFTjNtUFZiRHhFT3BjamNpZVR6d0JQN0RTRWs0SlpraGVsc1JGZVktZm9naGs3VVQ1QVQyQUt2?oc=5",
-      "sumber": "google_news_rss (ANTARA News Bengkulu)",
-      "published": "2026-07-02T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "LSM PENJARA Indonesia Desak Audit SMAN 1 Asembagus Terkait Paket Seragam Jutaan Rupiah",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEVrVkxQalNNazRJcjVYUVVJWDcwYVMtQU5JT3ItQWI2UzZBTi1mSlFlelJBaTRzemJoaTJIekZHRlVKMVE3YndHQkxvendMckh6Qjc0RUN4RGpjZHBzTGZ6aUg0QkNsRXV3UUN1cVZJRmg3QUhHRENfMk1IU3pST3UxV3JWZUZ4eDVTdDVUS0JQMzFLNVBORG9sVV9xb21GR1FOYmVyRDRoNGJ2LU5zUzRlbDZQWmtYQWI0QkhPVU9Sb2lMZERxcnRzZ29qRVJlTEE?oc=5",
-      "sumber": "google_news_rss (Teropong Indonesia News)",
       "published": "2026-07-02T07:00:00+00:00"
     },
     {
@@ -2246,15 +2075,6 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
-      "judul": "Ini Aturan Seragam Sekolah SD-SMA Berlaku Tahun Ajaran 2026/2027",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWFZZNF9HRHI2bW02LWljOUxKbjkyckhTS2Zaejd5ODNPUXp1TDg5VDFISEVwb2J6QThweXdfM0gyYzZlUFZUNVNsUEVma3V6SVhaV3IzaGlQeTI1blI3NE5Gd0xMRVVoeGVLS1piMFZCTUdLR2RjOW84RTA4dUNCa2VzNFVXRm5BUHlaWFM5b2M5ZmFLdTlEbTZ4NWtTRTc5ZHpWV0swS3BUaEdW0gGyAUFVX3lxTE1sS2thNXY3ZWhUTkxkcjRuZXQzdGhaX19LMUNldm5tWDRNTHhobVZ6SjZGX2ZyeUtUZWRXRjNHNXU4Qm1lN05NWVViY2I0WlpLWWdBNzl4eWcyZFJFMXRNem9jOVNkaV9Va2h5NHROczFMSk9WSW43V2VicVRjVFU2Z0YtYWkyaXJLeEdvZ0ZwX01ZWE5ZWFFLNUhQNjJjT292RTBfTzE5enFwMEtRZENtZlE?oc=5",
-      "sumber": "google_news_rss (detikcom)",
-      "published": "2026-06-30T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
       "judul": "Pemkab Batang pastikan pengadaan seragam sekolah siswa gunakan BOSDa",
       "instansi_terdeteksi": "Pemkab Batang",
       "jenis_klien_tebakan": "sekolah",
@@ -2264,38 +2084,11 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
-      "judul": "Cek Aturan Ketentuan tentang Seragam Sekolah, Acuan Tahun Ajaran Baru",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXJpUll1NUNvaEZBTmdDTWJ4WXA1OWhfbHA5VUtDOUh2c2ZsbWtJSFdxQW4weDZQcFdFN0l5VE5nSS1VckQzNnRRT3dGbzcwM1VQd096Umt2UVVQZHh0bmotN01ob3lEY0hqRDJTSEFNdkpqQVNLTXVZZDhXWGZzLUxHRmZiQ1NtSXZVWC1DeUYtVFBGNXUtOHBodVdKSDRIWWlXRTJIb1ZPUXhzajdWaE5BaHRZT3FKVVl5Yy13?oc=5",
-      "sumber": "google_news_rss (Kompas.com)",
-      "published": "2026-06-28T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Anggaran Pakaian Dinas Setengah Miliar Kasatpol PP Kota Tangerang Enggan Komentar",
-      "instansi_terdeteksi": "Dinas Setengah Miliar Kasatpol",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1kzd2xuQjQ4WHZ6SldkRVIySGl3ZGF5dWlGN3g1SG9sUkJMZmlpaFJha1FHOGJyT0VkTE1raDhPdXhrM0MyZVIwUldqdzBCdmhWdlJaeXpoRzRwRTkwd2k1Y2tCcHV5ZG5qWTZlS3NqTDNsclJNazQzWjVDWERMdjFTQjNpRXhE?oc=5",
-      "sumber": "google_news_rss (Lampumerahnews.Id)",
-      "published": "2026-06-26T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
       "judul": "Disdik Riau Keluarkan Surat Edaran Larangan Sekolah Jual Seragam Siswa",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQk4zOG9zUDV2RHJsa3ZmT2xfUWlMOVkzTXBuVnpnZnNReVBIMFRxc0xVWXV6ZTBIaUxicVlXT1l2OTBfa2RkR25rTlVqTnhqQzJlZ2VhMmFZV1ZPeGRMenVIc19GRDJmR0cxY3VQZXd4cFQ0YlZVc1dnU0pKbmNZbThJbDY0TmNFVmJMZW5kUVk1UEJVT3M4OFZvcGRhYmg1SkRvWXNPREttQ1lWQmhuejlEcHRocUU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZzd5cWFvOUlINEFsMUFBb2ZYT0VGSGhpbHdhalhWSHNjVm43dHZGaGFRblVXNEhMMmFBY0NUaU1yWHU3RG5jNThGRlNWMDd2U0dySU1rdWlIYlkyckRaTVdlVGpXamtjWlVMWVRsWXc1OTBnOG1TaGdUZUtaSk50ZVZ6SlhMTmNMdnZWaUo3dTk3VGhCTTlKNk9zWF9GQ2RTX0x1enA0TjJDQQ?oc=5",
       "sumber": "google_news_rss (Media Center Riau)",
-      "published": "2026-06-26T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Sekda Kabupaten Semarang Tegaskan Sekolah Dilarang Jual Seragam, Pengadaan Dikembalikan ke Komite",
-      "instansi_terdeteksi": "Kabupaten Semarang",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemhpX2FIa1I0MUZReHlqY2o5cUpsNk5TQUZ0MERPTF9vajJtcEVKa3BieXZxaVlfQUdZVHpOUW9JQjlycnlKTDg4UnRXZWd4WlBwTlRDS2lDRnJPQ0cydmRUOXdVTGNkaE9INWV4OERjVEVMSmJlazExbDBra2JGNW1rOGxZNVVOcENFOG44cUlFREU5c0c2c3AzY2I5eXBidkFjTGh2REZiMjVXY0duUFdmMGEzd0J2YWc?oc=5",
-      "sumber": "google_news_rss (rasika 105.6 fm)",
       "published": "2026-06-26T07:00:00+00:00"
     },
     {
@@ -2308,16 +2101,25 @@
       "published": "2026-06-26T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Dugaan Pungutan Komite dan Penjualan Seragam di SMK Kristen Seriti Disorot, Kepala Sekolah Buka Suara soal Dana Puluhan Juta per Bulan",
-      "instansi_terdeteksi": null,
+      "keyword": "tender seragam",
+      "judul": "Sekda Kabupaten Semarang Tegaskan Sekolah Dilarang Jual Seragam, Pengadaan Dikembalikan ke Komite",
+      "instansi_terdeteksi": "Kabupaten Semarang",
       "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYUdLc1R6ejNGQXRzd2sxcHg3VmhXQTBvTFM1LVFtSC1LWFRKMnl6NjY2TC1VODIyX2FsVGx2VUdDM1BLY0xqZ2pWT0RXQTl5T1R5MjFSZDl2ZEY5ODNhUm01dGdtdkdiOEdPWkRmZlZVbGEtUWtWTkN0Rk1UeDFtcDVqZGJTNlZmRGs4SGFERHA0enN6NEpxRUZnS3Rjc2VKNjBlNDBteDFBdGtYXzZqWGxOQzJUVlpFVGZUZFc0OHhzejIxcUN3V1N1X09nU2ZQY0xuNFFWWXByMURIQy1NUjFuQ01UbzhsYnlWU196VFBOdw?oc=5",
-      "sumber": "google_news_rss (berandasulsel.com)",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemhpX2FIa1I0MUZReHlqY2o5cUpsNk5TQUZ0MERPTF9vajJtcEVKa3BieXZxaVlfQUdZVHpOUW9JQjlycnlKTDg4UnRXZWd4WlBwTlRDS2lDRnJPQ0cydmRUOXdVTGNkaE9INWV4OERjVEVMSmJlazExbDBra2JGNW1rOGxZNVVOcENFOG44cUlFREU5c0c2c3AzY2I5eXBidkFjTGh2REZiMjVXY0duUFdmMGEzd0J2YWc?oc=5",
+      "sumber": "google_news_rss (rasika 105.6 fm)",
       "published": "2026-06-26T07:00:00+00:00"
     },
     {
       "keyword": "tender seragam",
+      "judul": "Demo di Kejati Sulsel, Mahasiswa Lutim Desak Ambilalih Kasus Korupsi Pengadaan Seragam Gratis",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmhZcWUyNGt4a2p2dkxteW5LUGtiQ1RPN2JjWDU2TElNTHg0S0Q5aWFYTGNXWXU1ZWlRVXB5Q1ZRUDZqZzQ1S0Z3Sm1mUk5la19KcFZZbGY4Rll4QndNOVpZT20yMFdrOWtLX0xldzhzUTU3NGtnTk45NWhYbUlIaExCYldtdmllWTU5RVd0VTF0RXdDMDhoaEF1XzBsT0o2RjZlNlNvajBwbnBGTWtyZU5NM0V0YjJXa0xXZmVR?oc=5",
+      "sumber": "google_news_rss (Koran SeruYA)",
+      "published": "2026-06-26T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
       "judul": "Skandal Bisnis Seragam Siswa Terkuak, Inspektorat: Pengadaannya Tak Wajib, Jangan Arahkan Vendor Tertentu!",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -2335,22 +2137,13 @@
       "published": "2026-06-26T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Gadjah Puteh Laporkan Dugaan Penyimpangan Pengadaan Seragam Sekolah Gratis 5,2 Miliar ke Kejati Aceh",
+      "keyword": "pengadaan seragam sekolah",
+      "judul": "Mengabarkan dengan Cepat dan Akurat",
       "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DeFNMYmtUb3hYS0RBS1pSczFzeU84QlBGekhzZTBfVEhiZWZBbVFqaFM5c2JDYmpyZkVCWGN0VnpLbkR4RTlVeWFKd2s5N0xwQlVBYWZWNjlpTzRaN2lsRzd1bXVZZnhYaVc3WGVUbW9YcWI0RUE?oc=5",
-      "sumber": "google_news_rss (Lentera24.com)",
-      "published": "2026-06-25T13:41:27+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Polemik Seragam Sekolah Rp1,4 Juta, Wali Murid di Kabupaten Semarang Pertanyakan Transparansi Biaya",
-      "instansi_terdeteksi": "Kabupaten Semarang Pertanyakan",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcV9QUlVIN19HVUFOaWppd1FVajZmR0VYU3hsTUtnbEt4eF84LW9pTjk3bnN3WnRabXZsSUI4bGhOelRvSFRlbzYyaVFZNTBkTGIyTnhHT0pHYWM4aHFhVmtBN243eDllZTZyYXRBUGVHNXJZeFBIT2FmelJ4NnNtYQ?oc=5",
-      "sumber": "google_news_rss (Lingkar TV)",
-      "published": "2026-06-25T07:00:00+00:00"
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLVBXeTZfODJRVlFNLVdPR3RXbWxaZVJDSGVnZXJSckhoZEFuQUhqX2lhZlFUOGtNMG45Rm52VV96SVBRc2dBVzA4dFZSNEM5SnA0QzloRTBTaDEwZ3FNdDNVUC1GalZWOFNVN0NDdUFNS3pMUkpWMmFRQXQwSkdnZHNvNW00dlAwSmhRZFZqYU5YS3VrajhYckY3aw?oc=5",
+      "sumber": "google_news_rss (Riau Mandiri)",
+      "published": "2026-06-26T01:48:30+00:00"
     },
     {
       "keyword": "pengadaan pakaian dinas",
@@ -2359,6 +2152,15 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnNjdWIyeUZjMXdjVGE5dzNVY1BxSmV1WmRQMEZ5ZmVudS1XNzZob0ZXQURKY0NkejFQVFlZM045NVdtOE9HZ1NGOU5QWDY4dHdQa3NIM0pTRjM4VURBSTFFTnhNQmdlZXphMmRsQ2QyRWN3bUJIYjZaMURKUWt0SDJyUldNRncwSmYxbnJsWm5SSHc?oc=5",
       "sumber": "google_news_rss (rasika 105.6 fm)",
+      "published": "2026-06-25T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Polemik Seragam Sekolah Rp1,4 Juta, Wali Murid di Kabupaten Semarang Pertanyakan Transparansi Biaya",
+      "instansi_terdeteksi": "Kabupaten Semarang Pertanyakan",
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcV9QUlVIN19HVUFOaWppd1FVajZmR0VYU3hsTUtnbEt4eF84LW9pTjk3bnN3WnRabXZsSUI4bGhOelRvSFRlbzYyaVFZNTBkTGIyTnhHT0pHYWM4aHFhVmtBN243eDllZTZyYXRBUGVHNXJZeFBIT2FmelJ4NnNtYQ?oc=5",
+      "sumber": "google_news_rss (Lingkar TV)",
       "published": "2026-06-25T07:00:00+00:00"
     },
     {
@@ -2380,6 +2182,15 @@
       "published": "2026-06-24T07:00:00+00:00"
     },
     {
+      "keyword": "tender seragam",
+      "judul": "GAMPAS Soroti Temuan BPK RI Terkait Dugaan Kerugian Negara Rp600 Juta Pada Pengadaan Seragam Sekolah Di Aceh Singkil",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0JmRF92TlEtY3ZHcUhXWFBuZkVZQndHcjFxdk5Fb0pBbmVuUnRqMFQwX1ZKMEg2cHQ1ckNZbVl2Tndtc05qVVc1cC1hQTdwbVB0QWR4eUhqcFkxbVFaTl9BQXphWW1KQnNoWkxTWDQ3cm10SU5TYlI4TnJidGpRVmpSakJ4dw?oc=5",
+      "sumber": "google_news_rss (BIDIKKASUSNEWS.COM)",
+      "published": "2026-06-21T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan pakaian dinas",
       "judul": "Tender Pengadaan Seragam BKPPD Gunungkidul Rp 3,7 Miliar Batal di Hari Keempat Masa Sanggah, Penyedia Nilai Keputusan Terlalu Mendadak",
       "instansi_terdeteksi": null,
@@ -2389,7 +2200,7 @@
       "published": "2026-06-20T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan pakaian dinas",
+      "keyword": "tender seragam",
       "judul": "DPRD Gowa Dalami Dugaan Penyimpangan Seragam Gratis, Nama Basri Kajang Kembali Disebut",
       "instansi_terdeteksi": "DPRD Gowa Dalami",
       "jenis_klien_tebakan": "pemerintah",
@@ -2398,30 +2209,12 @@
       "published": "2026-06-20T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Saksi PPK Beber Peran Dua Orang Kepercayaan Bupati Gowa di Proyek Pengadaan Seragam Sekolah Gratis",
-      "instansi_terdeteksi": null,
+      "keyword": "pengadaan seragam sekolah",
+      "judul": "Janji Seragam Sekolah Gratis Wali Kota Palopo Tak Kunjung Terealisasi",
+      "instansi_terdeteksi": "Kota Palopo Tak",
       "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRkpNakFIVk03TUhxcC1QZDRtY1FrTTlLM095d1JwZVhJM1VlVmdIWEJEaDFxaTlnTFByeUFPSF9wYjNJNGNDNXEybThOcjEzNDA2STRaOVFzdG4tMWdTeUEzOHdLZXdaUkhOVWNkdWo4aTBQd0YtUzJFbURJZEJWOXdLMGtnTUVsM3l3TzhJRlFzNjZzYjNJay1GTHRnMFRlc28wN09qaXJnN2gxdkZuRUJTQi1Ld2Z6QVZLY0MzNW55MkF6dFdKNWZzNFFseFBxYl9fekVnRUUtZXNMbHdkS252QQ?oc=5",
-      "sumber": "google_news_rss (FAJAR)",
-      "published": "2026-06-20T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Rapat Pansus Terkait Dugaan Penyelewengan Pelaksanaan Pengadaan Seragam Sekolah Gratis SD/SMP Tahun Anggaran 2025",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObVRpTEtSckVjWFJxTXNrLTZKcURla2VremdiemI5bVlDM1A2UnVmX0toUW1jMlZqcmNEblhrcVk5elVIUFZvcUxrdVF1UUxsX1BQb1Q0bjZQVWNocVRZX2FWWmZUSi1NWnY3NmR4eTI5M1hhcDdrNGFOVEpoMXcwdzR4UFpSaks4N1pTSWpPc2IwN194QWMyMkIzN2tXRThiNGVGelloLXdzdV9RMm16VWpRZHJ5MXFTWk96d19pV2JIWFI5SENyRU0tbEZ0QlXSAdQBQVVfeXFMTU1GRWRvSG9RVjZXRkxNWnZhZ0hjYkZaVms2cDBrR1BLaVVwSjBvbUpzUnRNTjk3eXBxbmpPemRRaHozcnJpT3pYOHQwNEJNbTBhTmtZeEhfV3BleVlyRUhhanZDaU01LUJJRC1zSzhmNEMxZ1pNZHB0Q1hsdzdTUGNTcG1tek5RQXdRRTA5LVN6dkhreFBNaGFmaXl6bFVHNEJ5eGdha1BFdnh2RkJKZGVxX2EwODRWTlNSTWMyc3Y2bVRieXozM0ZkWGpsOWtuRHdoZWU?oc=5",
-      "sumber": "google_news_rss (FaktualNET)",
-      "published": "2026-06-20T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Rekanan Proyek Baju Seragam Gratis di Gowa Mengaku Transfer Rp600 Juta ke Rekening Pribadi Basri Kajang",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZEhNMFJoZjhOVmliX1VCY0R4bV81djZ0TnhSSWlGTjRBemZubTVTMUw1NGJiTHR1bXFpc205VGpOTWZtNm9OVXI1bm1TUFVLNTd4WlJHMnFheDRCVnpaWG1NbEJHYlFQYVhBdTdEaDJZOFdEZkk5aERDbktpd3BoYnJUVEdTQzFGbkZIdmF2Mkt0Q0Y4Nk4tZk52MUdFTTNhWXJzSHJnNGhrR2J4alpqeE9FZE9Hd1Bqelc0bEVOWVY2SU5Nd0xoMjUzZG5rY3JvMEYxTGdkdHhXMUY2d1A0Zi1tTHhaVkE2Z0NBRA?oc=5",
-      "sumber": "google_news_rss (FAJAR)",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkx0UmVIZEczdTFvbmw4N1lXOUc5WkpnelpRdC1qRHNIbERLOGh6X2dpSndDczBaeldjRU5wQjVveGY0MEpSUTRQUzFDZlYzRFNTbGxxVGprcFk1OG9jUnV4VkJpRmVhb2hnLW5wTnVscjFGdEtldjR6eENVUk40b04wYnJmZHdHNGNpWWJXZE5wWENMU2tsZEtOcnJ6b2p2YzhuTmZoZVJKX3VLcVY5d3RsdFNQZ9IBuwFBVV95cUxPX3dXdEpqVUZKMHFRYmRVaFNlMG11UnBDejhFQUtxMVpFVW5sNXZzb1JJcWNFSUlZRUpBZkxWay1RcjRMcXh3bkRBcXlwMjUxa2hYQk5qTzBKNHM5c0VCVWMxbnJEVzcxdUpKelVWLXdJTUstS0dURkRQWC1pVHd6VW1yWVBpZUxqVWU1OUpfMllhRzMxdFBySXZMb2FZdXp1d085emZPNGlNZEpPb28xQ0h5bi10ZlFYSHNJ?oc=5",
+      "sumber": "google_news_rss (detikcom)",
       "published": "2026-06-20T07:00:00+00:00"
     },
     {
@@ -2479,15 +2272,6 @@
       "published": "2026-06-08T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Aturan Pengadaan Seragam dan Atribut Masih Banyak Tidak Dipahami Sekolah, Ini Penjelasan ORI Kaltara",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV2hVWmZ6aFFyQ1czcUJzWW12TlVTMHNtdnZJemkyeUVaVHJEa1MzUUFIU3MzXzhpUDFfdEFnajlDdTYxek0xWkhjWFh2d2NESHlybVVRcnpCS0RocDhzNEc3akdRLVlNZGNHejFnamNOVG1CMFFjUjNtZERtOVNzMVNYaVQ3NVRmbjNrTmRTNzE2a2IxX2pMdGpVUVAxamw3cUFzQkRsQjBSaWpDNlB3enV4WWJFSG94cUtlZTF2LXBLYjk1djRBOGwtb0tkdVh5UkZJaGJNd0lvaElGV0lHWXBXMWpVZ9IB6wFBVV95cUxOdlJzbnl5WG1wbm1Lck9XdXdvcjBjTzJtUW5zaDM0SmpjLUdQOE11cGJoTW9mb1BQU1NzSmhpaTMzQTZnRl9pZjBmMnVnX2hHN1U1d1ZpeVFvR2xTRE1Fd0ZzMmRBTnd0NHZXNVdGaWEwcENZTmxNTk45VkxqcWw4NklVM3N0R2l2SmVVNTRzQjF0RDNEMDlFQ1FjdXA1YkFHTHprUS1OcllXbnRodzhMWHB1ZmRyOUNFbktHWDJmSGk3Y2JFMkFxOE5kbWZkMTFMWU9FenRLNVgxYVhyR1Zjd3ByblRMQ1NlTFpv?oc=5",
-      "sumber": "google_news_rss (Radar Tarakan)",
-      "published": "2026-06-04T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan pakaian dinas",
       "judul": "Terkait Anggaran Seragam Dinas di Kab. Tangerang Rp 15,7 Miliar, CBA : Kejati Banten Harus Selidiki Dugaan Mark Up",
       "instansi_terdeteksi": null,
@@ -2516,12 +2300,48 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
+      "judul": "Anggaran Baju Dinas Gubernur Malut Rp990 Juta Disorot, CBA Minta Kejagung Turun Tangan",
+      "instansi_terdeteksi": "Dinas Gubernur Malut Rp",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdm5JM1M0ejU1MWdMYWVEUDNpdzc1c1hiZHBDaW15UjVVOGZBSldYanZWdld5OXU2WjZ4MHZoSGdXTjBPUGRvN0Y1SlhXNVoyNTdTYVB3d2w0eVVMS2pwV2gtMG04RnItQ25TZWVGWFctMW5DTnlrRUdNOW5KdWFxcDQzXzVOM1FzYl9rTmpWaXpyNDJ1VXk3VjlpOTVfelI2cnQ3XzdMbWxPWE9EVy1XSkozVy1YRm9mVVlLU0lCdjA?oc=5",
+      "sumber": "google_news_rss (Teras Media)",
+      "published": "2026-06-01T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Inspektorat Riau Temukan Penggelembungan Harga Seragam di 31 SMA Negeri",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPek1qaGJ0RG92TDROWms3bWFLcUxsZXh2WU04SktWQ2dFN2lYdnZBck5URUw1U3pLQTFXTE9vYTY5MzFWU2dzWDdydGp5Nkt4REI0ek1ReG0wU1FlNnJLNjNNblhZNVdzQ1NWbUdRQ3dpM0p4UkNzdF9leTUtRHlYUFpISGR3cGk3bWVKSkpsa2xac21EZmJuZ01Qbl93NHlMNlktVUJKQ0wtUFZk0gGoAUFVX3lxTE1Tb04zVTZ4M0x0MGx1eEFJVlYwUFJrN3VLZFNEY1ZOZ0hrNW9IdFlHR3BWOTI5QjdRLUtlTVV2M2VfUTFoWWZiR0RmelJ3Z0IzNHR0aVVPOGFtWXdFczV1MGMxLXNKTVlBU0hlakZjNHE5NlpybnIwRWxnX2hDTzVBQ2tteXdQTGV3UTFRVHd5aGsyd01YNjR0cXhsTG9MQ3RtYkVpVVlwZg?oc=5",
+      "sumber": "google_news_rss (INIRIAU.COM)",
+      "published": "2026-06-01T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
       "judul": "Anggaran Baju Dinas Gubernur Malut Hampir Rp1 Miliar, CBA Minta Atensi Kejagung",
       "instansi_terdeteksi": "Dinas Gubernur Malut Hampir Rp",
       "jenis_klien_tebakan": "pemerintah",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeExmTXBYR0dCVHBITC11b2ZDc1hQQ3JibVI0MFl2Y01qdnl1TGRnWkFRODV4LXdzNHh0TENCVzVOdzZtclUzSjVhbVVuZl90RXpuS3JiUklTTWN3WkV1c2R6dWJxMkxlcTJzdHo4dTEwMkw4dGZWVUduX1YyOFhFTElHdEpVY2J1LUpGTTBzc2NOVTlvdUJDOThGSDJaVllnQ3RFcA?oc=5",
       "sumber": "google_news_rss (Poskomalut.com)",
       "published": "2026-06-01T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Audit Seragam SMA Negeri Riau Bongkar Kelebihan Bayar Rp566 Juta, KNPI: Copot dan Proses Hukum yang Terlibat!",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSVlDOHdxMEZNWEZpV2l0UDhGQWlfSlRINHRpQm9XMGV6SEVlcTJGQTlndGItTlJnaGlGeGR3NndtaVZvZlRFV1VwMnV4Y3dZZmRHLU9XcW5XVGdEdkZvcHQyS200aFZRU0Q4WTdNaHBMdHppZ1l1R2h1LS1JS2kwWF9mTlN4M0lSRUlSTWlpQUM5aktKZXRIS1A0dHNzQU9aeFJlY1dxU1ZVY2pkUDVmcG1ZTEswR20yZ0NyRkxVNDEyS0IzYVduZGlQRWE3amtobzMxanctUkZOclF5Y1RsbWs3T25rWW1oSEE?oc=5",
+      "sumber": "google_news_rss (SuaraLira.com)",
+      "published": "2026-06-01T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "31 SMAN di Riau Terbukti Mark-Up Harga Seragam Sekolah, Jumlahnya Capai Rp566 Juta",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkhldklNRFowVU9IQXY3WkVWSld4VFJzbDN3NzNIN0ZTNHlXeVZHTVBZb2ZnQVJxOGxyZFdyQ05tTzF4aE5HRlczMWdOYlp0SGoxSENLb2g5cm1uY3lWYmYtdVNUc2owZFVySjRWVHNKV2hTT0FVMzFTMzRNZ0lnZjFfWHRSUmNYWVZpdUptSm9qRFJZN2tkU012d3RNT0Y4QmZvX3p2SjJOeHc1UmhqUzR2WDBSOGlpb1k3R2JB0gG8AUFVX3lxTFB3REdXSDlCZmRmWmNpM21XSnRGOEY5dE5iWGFqVnhFUjd4aXpZVlVXTkN0MWFwdXVTR3hXSHNUcDRHR1RaQThWVjloSnFjdF9QbVZZamltWGtOeV9fN2dXVFU2cldKenFIRGNaU3JBc01aY0o2N1dJbmtNUEpBQ0ZnbkNIQVVTeFVmZjVVNkNpNTVLMU9jbWNaRXhGMkFJWFBBekpVYUo3ckVIS1F3YldVeXVTa3N4cklOSFVC?oc=5",
+      "sumber": "google_news_rss (riaureview.com)",
+      "published": "2026-05-31T12:10:07+00:00"
     },
     {
       "keyword": "pengadaan pakaian dinas",
@@ -2542,7 +2362,7 @@
       "published": "2026-05-31T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
+      "keyword": "pengadaan pakaian dinas",
       "judul": "LPKKI Sebut, Kajati Riau Jangan TIDUR, Kejar Temuan Pengadaan Seragam Sekolah SMA di Riau",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -2552,20 +2372,20 @@
     },
     {
       "keyword": "tender seragam",
+      "judul": "Plt Gubri Lantik 77 Kepala Sekolah, Diminta tak Urus Pengadaan Seragam",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjY2amo1X1hPb21lNC0tTm5BZFdIQVV3czBwVXd4Unl0QmJmQmxLT2ZYaUdCamEwNUMxSHJtTGU3TlpXMGx2SWNuaWtTeGlHaTBDWVdkS0tNOEdCdlgzdFN1TjM3Z3VhZXcxcmNPZ3hQdzJKZVVrVU02YmxTdjFQdmF4eHlzR0xZcmg4RVA4WmJUT0ROaFhteW45c0ZlcVFtbGd4YklTY3hseDUtMWZTY9IBrwFBVV95cUxNY1NIVjV1YXFGbWtvSDdsUHMxY0ZES0FLNWgwdFdBOEdPRkpYNGVhQmdKR1MxeTdQMXFuOVM1OTlNelBMTzkyNV9XVFRDTWZJTXV4X2hqNHg4Um15VnFtMEM2SXVGSXp2LUpuZVpwZnFoR3lZOWhndXFmUUdCZ1BQYzMwMF9YS2E4WU1nSlIyR0RWVFpqWXlCVnd1OW1wS0M0TjJOaDkxWlRUbEJ6bk00?oc=5",
+      "sumber": "google_news_rss (RiauAktual.com)",
+      "published": "2026-05-26T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
       "judul": "Seragam Sekolah Gratis Tetap Jalan, DPRD Boyolali Usul Lewat BUMD",
       "instansi_terdeteksi": "DPRD Boyolali",
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlAtU1JhOTNsbXdHaThITFlXZzBsZi1mTmRIc2wzQ2xLTHNfVFpNQV9vTHBLNlVxd0ZOMTJlYkdUWVdHQlhVa3ppQWw0NGl2aXc0RV8wUkhOVUZtRjQ4eGFmU3pJQS0zMG82d0JESVRyTVFYWDBzZkkzUTdQRkZURDJiNk12dU01MjRIWnBmX0hEQ1kwNGtuTVBwNXNJUdIBowFBVV95cUxOekxhVWxsSS1uMlVfeUF1YmIzVC1wa0ZQYUhjWTZpUHFmazh0V2RKTFNaQmdnTDdRY1ZVOU1iT0JveHEtQTlNbC1kZjdxaDdpNzJMckRRTnhxQm9qS2ZZT0lpYXRONXk1eDJCb2taNGNLd0xiQ2pLSW5fTDNibDljUUhXQkhrSllmSUQ1UkJielpuemc3WDZPSHFQUkZFXzU2SEpz?oc=5",
-      "sumber": "google_news_rss (Espos Indonesia)",
-      "published": "2026-05-25T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Seragam Siswa Baru SD dan SMP Gratis. DPRD Boyolali Dorong Pengadaan lewat BUMD",
-      "instansi_terdeteksi": "DPRD Boyolali",
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWtzX09ybEctbllUdy1LaFhoNzY5ZjVNUk9IX3lXUTMzN0J0Vkt3aGxLazFtSGFiNmpBWURSMDA2QkVGWnlqVThKNFc2U1BTUjByelY2SVlENGY3SUNaZmdrYXZmVDdDSTRrZlJ0bHhxTV94MzdrWm5ZTWpadnVIUnYtQUN6Y1hENTBlLVYtRzNQU3A0alg3eVJOWUxWVzBzeU9YTVkxTjRHRm9hR0NIajFWRW1xcHczNnc?oc=5",
-      "sumber": "google_news_rss (Fokus Jateng)",
+      "sumber": "google_news_rss (Espos.id)",
       "published": "2026-05-25T07:00:00+00:00"
     },
     {
@@ -2587,22 +2407,13 @@
       "published": "2026-05-21T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
-      "judul": "Tak Lagi Dipotong Jadi, Kain Seragam Gratis Siswa Jombang Dikirim Gelondongan ke Dinas",
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Jaksa Usut Dugaan Korupsi Baju Kader Posyandu Rp 1,8 Miliar di Lombok Tengah",
       "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdi1UWE9DZGV4aENVRjE1WmRnWXAwcUtLOTFFcXhOY2JxQ3JQLXFuWndteUR5aTVuUDVTVXM0cHdjR1RTSVNGel9mc2lia3Rrdy1yV2ZzcEhIWHNGTDdDY3QtRlZmOENXUFNINVd3dXhXLUc3SC1UY1k1dWtSaTZVeWFNTlUyYzZka2FzeWM3ckhHLWlhUW5HWGppUWczbFV4ejR4MnZiQVdMWWFQVjNIYkVPUnZRV2Q3cmlSbENuY09lZGJFU1lvWnZSV2pZMlUwT21wbHFRUmbSAd4BQVVfeXFMT2ZqOUdkcWxPdUhlWWpCUjZEbGZERVBVWDJUVXM4ZmJReVRYR2dYVzdveVZvaE5kQVlselBrOHhoeXpzemVEMmRVb2MybEYyZ2ZyVU9qWXlqQWlPaUlTaklqdXJLck9kUHVHXzNYcmV6QkR1OEg5eWcxT25TTV85ZURCN2RzQldaLUJOU2k1bDBRTzhULWlDRmlCY2FobGJQQkF0SjJkQjdrSTJRZW5nRVFqc0Jyb1FMd0M4Zi1xUjFHWk1BbVhNTGJsWk5kamZLY0hOLUNzSmlrRmpwcWhB?oc=5",
-      "sumber": "google_news_rss (Jombang Banget)",
-      "published": "2026-05-15T07:00:00+00:00"
-    },
-    {
-      "keyword": "tender seragam",
-      "judul": "Pengadaan Seragam Gratis Siswa Jombang Masuk Tahap Telaah Hukum, Pemenang Tender Sudah Ditentukan",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeWxXYWt4LW53aEJiZ3dJMzB1X1JzWFpKUV9rZE4tRlNGMURZdURvRkVLLXJpd3E4eGhaREE2S1FvdDVtTkhYSkRZWFlkcnM5a3EyTHlSdTFSTi1pSjA4LXZ4MThEM0Zmc0RYSFh2akJHSVMzMjF2bkc0TnpHQnVIUVFFQk5VbHZXYUg5a1B0ZlZDOVl1YkNSbmxrTDlnRUlHUllwYnpxeU9JODA3Q0tObXFxTFY1dFM4UVdwYmd5d1RVemZQaEtDTi1oZ0Zjd2Q2SU5BUDJtbm1aTWdLdnRoQVVpazVYZ9IB6wFBVV95cUxNRDZnUGJhbzBqQ1hzeDBJd25QbnFnQ3ZrY01MZnVoTE5BRUM1d3dzZk96OEo4b0VQQTFEbU13ZURrZ1RsX1lFbVdkYTRRYkpEZm1kak1rN0ZtRm5kSUswM2lrbEt4cl9xMnltT1dQLUllb25ocjkxUGNNM2d0S3ZXU3ppdWJQQ21lNnZtNWRKZXVuYWpHalVlX1FRODd6Yk9BaC1yTGlsTHVKZl9nOUhoV2gtVDJQQ2JxcFFYWUctanpneHE3Q3VKRWo0TlA4LTJEUVVoU0hic2dkenQ5MDZlSnFBNUtsUGJiRzZN?oc=5",
-      "sumber": "google_news_rss (Radar Jombang)",
-      "published": "2026-05-14T07:00:00+00:00"
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2JaZ3V4SUhsdEthSC1FamdQaTM3OGUxQVhFV1hPSEpsZmFvSkNFbk1zNnVudG1Qek9EOTN2S3JMOGs1TnFhWGtGd3R3LWI3ZkFPYTdNWV9KVlZKYmJPV0ZOVDA5MTJPY0dva0lJeFRGWjlpTm1MMThGTEhVN3Z0YUZUc2MtUDRoQlJGNDhYMGpwZmtZUUl3VVkyaVNvc1pTZFpRZjVVbC1pY0ZlaWIyNzB3LXFNY1FrVjdLR09RSEJ4eVg2aHNxbVNnZ3nSAdIBQVVfeXFMUEhiMjd1TnpMQVo2NnppYVZueE1tVG1fcGs5R0pZUXhFeG1HZ1JIdFhyQXluNkVOVi0tUDdrZGRzdjVSWkc3QWUwOUxhWjItbFozMkxZeWJQVnRJMjAycHI4RlJsbmRyTm11cmRUa04wNWVNdl93N3VTcjR6dFZqQ2NMNU1QQXNSdUpMUGhxMU45QzdCS2VhWGZNa3Q0aXVZbWl5cUpQWjFtalVZR3cySVhRMkxOZ2tyM1o4OXBsMlp0cFhuaVg4ZnZrMWk3UFdwT1dn?oc=5",
+      "sumber": "google_news_rss (detikcom)",
+      "published": "2026-05-21T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan kain seragam",
@@ -2611,6 +2422,15 @@
       "jenis_klien_tebakan": "sekolah",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeTBCc2h1c1BjZG1DNS1UTVQyc3dUWEhpZTJoNW9mSE42Y29Tby10OGo2RGJzUUhmOXRMaG1ETGdCeThidHhmUFpQRVJpeHBsQkhSWEJJN0Nud09GY1ZBWHV4Y2J3Q3hXc1k5eDFTeEJjZVFYMkZJY21vcURHMkpMYll0T2I4WG93ZHdwNFhsSUVneERWdFFsOFM4d2lFckxXME5oaU5WWEx2TjlNSHFLcXlobGZsYnBzdjlSTmRDWjM2ODRhZHZwTnRYTjUxbFcwUTlDMlBIemhOeU3SAeABQVVfeXFMTmNvem43bDlxWmFRSWtJYUNHRHlha0drSXJ6VEdaZkF6amhVOTYtcUtBbE5Hbk5qRGRxM2FmRVFxSDd5Mlk5NXEzMFJKdEJRb3V5Zlg1dTN1bkZSTjk4NFIyX195bHRUZGJ1OXl5MndSQXZkVUNBNWJqNmlNUTY0cUJqUnhOXzNXeGdnbXVmaFNSOWtzVHVtd0x3NUNEWW1ibHh5V3hkZFI4WVJ4elJFSUIxUzdtOUh6eEhhZGZubEE0TzdkMXUwWnNGcFV3blJpUEZsWDNCcmlSME5pRGRqR1A?oc=5",
       "sumber": "google_news_rss (Jombang Banget)",
+      "published": "2026-05-14T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
+      "judul": "Pengadaan Seragam Gratis Siswa Jombang Masuk Tahap Telaah Hukum, Pemenang Tender Sudah Ditentukan",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeWxXYWt4LW53aEJiZ3dJMzB1X1JzWFpKUV9rZE4tRlNGMURZdURvRkVLLXJpd3E4eGhaREE2S1FvdDVtTkhYSkRZWFlkcnM5a3EyTHlSdTFSTi1pSjA4LXZ4MThEM0Zmc0RYSFh2akJHSVMzMjF2bkc0TnpHQnVIUVFFQk5VbHZXYUg5a1B0ZlZDOVl1YkNSbmxrTDlnRUlHUllwYnpxeU9JODA3Q0tObXFxTFY1dFM4UVdwYmd5d1RVemZQaEtDTi1oZ0Zjd2Q2SU5BUDJtbm1aTWdLdnRoQVVpazVYZ9IB6wFBVV95cUxNRDZnUGJhbzBqQ1hzeDBJd25QbnFnQ3ZrY01MZnVoTE5BRUM1d3dzZk96OEo4b0VQQTFEbU13ZURrZ1RsX1lFbVdkYTRRYkpEZm1kak1rN0ZtRm5kSUswM2lrbEt4cl9xMnltT1dQLUllb25ocjkxUGNNM2d0S3ZXU3ppdWJQQ21lNnZtNWRKZXVuYWpHalVlX1FRODd6Yk9BaC1yTGlsTHVKZl9nOUhoV2gtVDJQQ2JxcFFYWUctanpneHE3Q3VKRWo0TlA4LTJEUVVoU0hic2dkenQ5MDZlSnFBNUtsUGJiRzZN?oc=5",
+      "sumber": "google_news_rss (Radar Jombang)",
       "published": "2026-05-14T07:00:00+00:00"
     },
     {
@@ -2632,7 +2452,7 @@
       "published": "2026-05-08T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam PDH",
+      "keyword": "pengadaan pakaian dinas",
       "judul": "Mensos Bentuk Tim Khusus Dalami Isu Pengadaan Sekolah Rakyat",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -2660,6 +2480,15 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
+      "judul": "Dugaan Korupsi Pengadaan Baju Dinas Fiktif DPRP Papua Barat Daya, Negara Rugi Rp 715 Juta",
+      "instansi_terdeteksi": "Dinas Fiktif",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNE5Vamx1YndUY3I3QVlNekFubC05WXhyQnczMlBDYnY1aDFvOEdxWmttWkNNczd3bEh2OWVlM1Fhd1RHLVdQZ2c5QTExdzhQREdaQUIwYVdkajg2TmdfanVpX3dHR09oQmVRUkdZSnptcmFid0JFMkVvR0pibFRlbHFZS3Zia1FZb1FOMHlIOEhtTnB6TUpBZ1ZhNlgtMjBYWEllc1ExT0lJUmtPTXVCeUM0eV9wUFpWazR1bmF5VXpUWjA?oc=5",
+      "sumber": "google_news_rss (Kompas.com)",
+      "published": "2026-05-04T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
       "judul": "Kasus Korupsi Baju Dinas DPRP Papua Barat Daya, 6 Tersangka Dilimpahkan ke Kejari Sorong",
       "instansi_terdeteksi": "Dinas DPRP Papua Barat Daya",
       "jenis_klien_tebakan": "pemerintah",
@@ -2678,12 +2507,30 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
-      "judul": "Dugaan Korupsi Pengadaan Baju Dinas Fiktif DPRP Papua Barat Daya, Negara Rugi Rp 715 Juta",
-      "instansi_terdeteksi": "Dinas Fiktif",
+      "judul": "Kejari Sorong Terima Tahap II Kasus Korupsi Pakaian Dinas DPRD PBD, Enam Tersangka Ditahan",
+      "instansi_terdeteksi": "Dinas DPRD",
       "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNE5Vamx1YndUY3I3QVlNekFubC05WXhyQnczMlBDYnY1aDFvOEdxWmttWkNNczd3bEh2OWVlM1Fhd1RHLVdQZ2c5QTExdzhQREdaQUIwYVdkajg2TmdfanVpX3dHR09oQmVRUkdZSnptcmFid0JFMkVvR0pibFRlbHFZS3Zia1FZb1FOMHlIOEhtTnB6TUpBZ1ZhNlgtMjBYWEllc1ExT0lJUmtPTXVCeUM0eV9wUFpWazR1bmF5VXpUWjA?oc=5",
-      "sumber": "google_news_rss (Kompas.com)",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUpCZVdmRUpSMFZYUEZDOHRQSVhKdzRiSS1LNHNoQ2hkd3JXWU5JYmZqRmN5ZXJFa0ZpcEZPMVcwdUgxQXVLa0hvTmp0QWVlQ1Q2WDFEbWRPWFBlTUxfTU1BenJmZHh6MXVvV2ZGQmFxeVNBU29mNmlEbjZCc0ZILUF2UThkU01udDNENFRzeXBfUkNJS0YzM0pWZTZIQThwd0VoNlNsYkE0QjZhRnVIalhEclpnY0QtSmc?oc=5",
+      "sumber": "google_news_rss (Sorot News)",
       "published": "2026-05-04T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "HUT Luwu Timur ke-23 di Tengah Sorotan Kasus Dugaan Korupsi Seragam Gratis, Sarat Pungli dan Langgar Juknis",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLVc1OU9POXg4T1NtX0lKNzRPX0VxaV8zN0QxTTRJUG1qVklfUFFkZ2d1Ym9xRkRmQXdZeE5lS2hfc3ZfTWV6TkFoNlJsQk4wX1Rpa1JuaGVNbjFZSTRpZ1ZvQkg5MkZJLXhIZzdHQ3JpTkFiLV9HU2NJX3dyU1dqT1kxa3habkwtWFJQVmdCTFlyZGwwRU0wSGhmZzR0ZkM0SDFxSVFxWHhRLUtjUVkydE1HRVpwa29wWW15Vm01VlpZYXhoNVM3Qkh5dVcwU2Iw?oc=5",
+      "sumber": "google_news_rss (Koran SeruYA)",
+      "published": "2026-05-03T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Dugaan Pungli Seragam Sekolah Gratis di Luwu Timur, Jumlahnya Hampir Setengah Miliar",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlZXR2NaQkxnUTFyZWdYbTNXRnJRTTBpaGFfVjJ2bjhZdzFZWjBLbUVzYzVzMlJlVG9OTW5Uek1mdFJqWmlFZ1lzMEdsSVYzVUNrclBaOTJTZmcxOWJZVFNBSFpmMlF6NDkwNkxoRFp4RkpCM1JNOGZzdkt6bG43c0czUDZUSnV3TEhsckVxT190Y1dmWk1jZjg4eGMzYzYwNEQwWVpCelNIQQ?oc=5",
+      "sumber": "google_news_rss (Batara Pos)",
+      "published": "2026-05-01T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan pakaian dinas",
@@ -2695,7 +2542,16 @@
       "published": "2026-04-28T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Kejari Lutim Periksa PPTK Seragam Sekolah Gratis",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGJZdEhxenhpY3FZSndrNEV0N2JYR096Z2VNR0JaQmlaV0JhNlFJc2IwSGd3UkJOQW9ya0dvYWJGZXlSUm9YWEFWcTFaQXBEYXE2U3ByYXdwdE5hM1ZnSTRrQWZhdEpPZTl4QnJBS040NWJmcE8yTTlTbGNkbk8wdkFR0gGHAUFVX3lxTFBLRjBzWjBNUHFPVlJsa3ZNN2o3WkR6Sk55SkFwYlFvbHJ2M19aOXRnT09odFdjeFZoT0ZISm1vM2pOeXdCU2tCRV9IVkVWLTgyLXpRWEEteXU2X1JsWUVkNmh6R2cwY1FOQTZScDA0bkY2clVSNUtqZU9lOS1RR2kxUDJqSVMyUQ?oc=5",
+      "sumber": "google_news_rss (Pluz.id)",
+      "published": "2026-04-25T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
       "judul": "Pengadaan Seragam Gratis untuk Siswa Baru Terus Dikebut, Segini Anggaran Kain dan Ongkos Jahitnya",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -2704,13 +2560,22 @@
       "published": "2026-04-25T07:00:00+00:00"
     },
     {
-      "keyword": "tender seragam",
+      "keyword": "pengadaan kain seragam",
       "judul": "Akhir April Jadi Penentu! Pengadaan Seragam Gratis di Jombang Masuk Tahap Krusial",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "tidak_diketahui",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZUhwbXEybi00V0tXUUJNb195TlAwck5Zdm9fNEhnc29JOTBxZEx4UklOeWt0SkEybGNJZEFUaTMzQzlQNmxSQmNpdHhfV1pzU2JFR1VlQVRjSGp4Z2JvZFVWU1o5aHgzTXkxZ3pfQlFDa1dFWm9FV2xzdS1CeHNoMlItZjBWRlZXT21HUm9KUDhBbTJjdmV6ZWF2TzZfMzR4aGVtcldqMG5qRzBEcTlmRWpjZTh1MV9rbGZVU2ZwQjAyb2NnWkNSRFFyenhXZ0N3bEHSAdcBQVVfeXFMT3FEM2Q4YlI3V2hwWVZlRkk0ZC15V1V2OE9mWFVkWlhIMC1WenQ3U0QzdlFUNWwzYzRGNlgyaGFfbW82ejNVajNZd1VuU0VWVkFiWXV3MU5jMWd0UThOUS0yNjlvQVRXV2JQZkFTVjlzZVJ1elZWb1UyanBrdDgxeUdqNDhNY0U0WEdQQjctR2kxV1duNHY5R05hbmc2TUhJWC1uX1pQYWkzNWxrc1NBVkdRcW05TmJlakxVdWNtbWpZZ29INGhjM25XX1ZPRnVLMUdJSHVTQ1k?oc=5",
       "sumber": "google_news_rss (Jombang Banget)",
       "published": "2026-04-25T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Naik Status ke Penyidikan, Kejari Luwu Timur Sudah Periksa Tiga PPTK Soal Seragam Sekolah",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3dQNVF3QXJKOWlfVVlGeWxhS0tNV3hhb0tBV0haeFJyTmR6Y2dXUDRuUzhoT2NMR0lPUGN1Y0MweFVqeEU4NjZENmZyS3dhbkdpTVpHSmhkRElkd1hpWlVPNzJTMVhPajA5NHdSY1BTQkNMRF9tZ1Y1RWxVX00tNWpPdzdNNTdSbFNKcm1UMjJlMjctNmliMlRtSTZINjk1NFRSaEc5Ri1QX0RsUW5OeA?oc=5",
+      "sumber": "google_news_rss (Batara Pos)",
+      "published": "2026-04-22T07:00:00+00:00"
     },
     {
       "keyword": "tender seragam",
@@ -2740,7 +2605,16 @@
       "published": "2026-04-16T07:13:13+00:00"
     },
     {
-      "keyword": "tender seragam",
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "BGN anggarkan tablet hingga semir sepatu senilai miliaran rupiah",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3bmVoUi04MVpvbjlUYXF1OVpDNmt2WDVwejlheWFQd01rNkNFeXA1MlN2bTJSdDlqX1NEZy1tS0h1c3R1WFFoZHBBV2Q5S3FReU4ydEE5bzMza2lJcHNoOdIBZkFVX3lxTE1Ub2xvYTRNbFZiUDFxc0lMd2NieEZLLXlnMjlKX2s2MnN6ZzloZWhTTjJfN1p4OVVHLWdQeWZSTkMwNUs3OEt6QnRDSzJvSm5KWXB6YlByQlRGN3Rsa05wRDFCMGQydw?oc=5",
+      "sumber": "google_news_rss (BBC)",
+      "published": "2026-04-16T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
       "judul": "Pengadaan Seragam Sekolah di Jombang Capai Rp 8,8 Miliar, Penyedia Wajib Lolos Uji Lab",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -2758,6 +2632,24 @@
       "published": "2026-04-15T07:00:00+00:00"
     },
     {
+      "keyword": "pengadaan seragam PDH",
+      "judul": "Rp1,39 Triliun Dihabiskan untuk Kendaraan, Simak Daftar Belanja BGN Sepanjang 2025",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUG1MbGVGS2JUM1U2bVdsWE5ocDk3MUlmVHJGcEQ1SExwSXQ5RzMxOXFNSnNOd0NEN1lzaUVkQWJZckE1VzRzNk5jcjJBMzE4aFNqOEpYUWVtcU1sQVFkMHFjemZndDdVaV9CSGhTbzZHMXdtUEFFeTMxTU0xaVBwYU8xak9NVmZqZHE4SHpmYkZndl92VmtxOXZlbUxZR09hSzFnZ2lqNHBBY1M0aTlWWm9jZVVXa2c?oc=5",
+      "sumber": "google_news_rss (GoodStats)",
+      "published": "2026-04-09T07:00:00+00:00"
+    },
+    {
+      "keyword": "tender seragam",
+      "judul": "Wow! Anggaran Seragam TK di Batang Hari Capai Rp 4 M, Guru Honorer Harap Sabar",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXFDSGxvc0pRRzB1ZWJTT29mQ2VpZko5VkFXRUItV0dvMHRTVUwtOENDa0U4dEZLUkpCa1RYdXUwX0JlS1RJU1BHdzFwV0F5eG1OQ21XaUZCNFlkYXNXcVVPNnBRSWZLek1vQ09mVXU3MGYtZ3lmT3gySkFUUkhhZVRPdDZFRU5HRDZhc2xIRTF6Q2lxeU15WjFfempVenhkWXNNMkhLSldDNUk?oc=5",
+      "sumber": "google_news_rss (JambiLINK.id)",
+      "published": "2026-04-08T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan pakaian dinas",
       "judul": "Rapat Internal Rutin, Kepala Sekretariat Sampaikan Laporan dan Sosialisasi Penyesuaian Jam Kerja",
       "instansi_terdeteksi": null,
@@ -2767,7 +2659,7 @@
       "published": "2026-03-30T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan kain seragam",
+      "keyword": "pengadaan pakaian dinas",
       "judul": "Awas Mark-up Kualitas Kain, Disdikbud Bungo Siapkan Rp 6,3 Miliar Belanja Seragam Via E-Katalog, Begini Detilnya!",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "tidak_diketahui",
@@ -2792,6 +2684,15 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWstUjlXREM5T2ppYi1wWElJeE5sMU51MjRySFhuM0xwRld4UjQzUHhsR3AtUkJ1TjFZa2F3N0lZSzVtem52LWJPSzg2NnpPVHB4NjJncmlHVHFUbHFlNVFnTGVPakg3WFp4cWV6YUFNZFF2MjRYTFZqNEh6OVpuR3dGZEkyTmRhcFNhNmpLMWJzOXRTS09nMWxCSTREVkE?oc=5",
       "sumber": "google_news_rss (Project Multatuli)",
       "published": "2026-03-10T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
+      "judul": "ARIES Ancam Turunkan 2.000 Massa, Desak Bank Jatim Ditutup Sementara Terkait Tender Batik Haji 2026",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "tidak_diketahui",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbTRYaDFrWUhVQXJQaF9oNFV1UGNHaG9LaG40aWhCOENwNVctSDExSXFLLWZIMVNJNmJ3X1JPUDhkNjlFdy1qT1FrcmVhLU9MQW10WUkwdVZoUS14c0pKTktmNkdWbVF4MEZMX1JtTHBhOTJXcWh6UnBHRGlISlhmRHNtZklELUVYX2huOTZ1OFlDdUtSWk1PQVU0Q1Bsd2l4cExqc21aUlI3aENNVm53aDFvZ0tKVXhIRmJyMG5zQjdSWWN0NEpVTDNUU0k?oc=5",
+      "sumber": "google_news_rss (TargetNews.ID)",
+      "published": "2026-03-07T08:00:00+00:00"
     },
     {
       "keyword": "pengadaan pakaian dinas",
@@ -2831,6 +2732,24 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
+      "judul": "Praperadilan Ditolak, Andrew Warmasen: Penetapan Tersangka Baju Dinas DPR Sesuai Prosedur",
+      "instansi_terdeteksi": "Dinas DPR Sesuai Prosedur",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWNRbmp2dmVjWndVbXhPQjlPejBDdXFfX010aE1HaHM4bzhYZmwzd1BucTNaSV9FQWcyclQtd0liWTRKYThadUpuLTdzdXZ5UTZNRmFCWFhkaEFXTkdnbC03Uk1kdkhlNThBSXg0RGhOYTVFenIwY3VHX3lNSy13WUZ2aFM1eHlaOVRmYkk2emJLQ3d3a2lvV083Ukl0QlJsM1FZMElzS2UtT2x2ZEU3cHJrOWtCN0U?oc=5",
+      "sumber": "google_news_rss (Sorongraya.co)",
+      "published": "2026-02-27T08:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
+      "judul": "Miris! Rp320 Juta untuk Baju Dinas Bupati Lebak, Setara 16 Rumah Miskin",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkdCMms5cjZJNWlQU2lUSTU1SnBJMGhCeVcxQ2NpbWp6WVFianY4cmR2TmVsNjNfaVNFSW85Z0NXMzJhV01raWFXSlFJRVgzbFQ3LW1uZXFMMmMwd2t5OFFDZENwS2hDQ3RrQXNJMFJhbHVUZGtLNVE1YzI5VmlldUY1NG1FY1ZGbDBBbGJCTnZWYm4xUjZPWVpOUGMzMWlTTV9STlM4ONIBpgFBVV95cUxQZEhTUlY3U1hsZW8zUE5uaW5jcUhjTnZKUm5ZNVFXSWg5cnFGc1BoMDJ0VDI5dHQyQnlSR0pGWHVJNnRtWnZxMEhxRlNFX2FKeG9sQjZfTl9ZMjZudXl3VHJXRGQwbGs1VVA0MzlJTXZlMERCSWI2ejBkc1daUXpRX3ZBbUZ6OFJ2UzFOY3FPcFYxR3dyZWcySzV2RFNwM1FpZkpfNU5R?oc=5",
+      "sumber": "google_news_rss (iNews.ID)",
+      "published": "2026-02-26T08:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
       "judul": "Orang Tua Siswa di Luwu Timur Pertanyakan Pengadaan Seragam Sekolah Rp. 8,7 Miliar",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "sekolah",
@@ -2867,12 +2786,21 @@
     },
     {
       "keyword": "pengadaan seragam PDH",
-      "judul": "Bupati Endah Pastikan Kebijakan Seragam ASN Tetap Seperti yang Selama Ini Berlaku",
+      "judul": "Bupati Endah Tak Ingin Merahkan Gunungkidul lewat Seragam ASN, Warna PDH Tidak Diubah Jadi Merah atau Biru",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd19vT0V5akw5bjBmWXVuQ3Z6RW5nS1RDSlZRbGdVaTdyWVVKeURkR2Y3MHJLaENuc3h4UEttRXNCSk43bnVEbjZDNkV0MDR5cng3T1R2NU5lQmRnTWpVcVRFeldPazdpNUxzU0hDdjctaFVCZ0NlbTU3RC1xZEx5WTYxblUwQTZJS25fUjhZTC1rQ1NSME5xdzVsVXZSa0RBeUhxRmpXMEpKM2M3YnNNMnh1cFJFSm9rQkdEY09HTmp4MjFoQ2fSAcsBQVVfeXFMT2V4aDAza2R4SkQzOTltYWExU3UwN0tVcnlEUTFxaEEwSXUyYkFvaHUwczRkR2hkQjhaY0gxZnhwYm9iVmYwSVNtRENub01LS1JCTWpHQ0Njc2IwWnRXc0JFOG5kSzVuQkotY2xDbk5uejRLNG9VWDI4cGI3NlFxQ2xHN3IwMjQ4ZE1kcGNlS29idDdhY0VvZDlzRWtGWUJ6ZDcwM3BuQWZVX0JKdEpuYmlTWTFiT0V4MVoyeTluNWZXQ05lWWg5WW1EczA?oc=5",
-      "sumber": "google_news_rss (gesuri.id)",
-      "published": "2026-01-11T08:00:00+00:00"
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMXM3ODJubzQ3c0wxX0xSVk1BRmJuRTlWNFhCVWdBblB5Qk9kS0RkNGNKR1NyMjE3anBDZUt3Wm9MY0Znc1RxYXR2SXhPRTlMOXZ4N2lQLURkUlBTWEVpVGt6T1Y5ZFNjZXh5UVZYYXc2MFpidVp3bjBiSGN1VFgzNFpfLWF3YUNxUzlsZHlGM3AwSlduRmRPaXNzZ1JtMC1GZjNDdVptSDR5MGZTZ1dxYzdnOTY2eUcxaU55ai1ybEJLVy1vMlFib1hMRkZfdko2TVpSd2pfV2FNeTZFdEZTSTJvcEg5SXNFMUd5V1NPTEfSAfYBQVVfeXFMTmNwVFp5NzBELXVWOHNLZWFQWVl0aDY2OEJGMTJhQmNiU2tBOW85VDVQMzN2WmxCNi1vMEJpQVpadVpId0ZNSG0wVU00akI2OHdwWF92cFFnaVdjdmZvQXlGZjRfT0wxTGhHU0NvTksyNkMtaUhkNDVEczlYYlNLanl2T0doR1RPNHQ4Qk1oeDZKb0R2T3BkWEctMXFGR3c4djZYNV9TUE0wREtOdmpWRGNHVU5TUzRQMUVqQ2tCM3dBZTBoaGtwX1c4MVMtdUc3OGJFaE9tN3V3YUEtdEh1NHpPYmQ1SlJNbFF1VlNYWU5aQ3NjWWZB?oc=5",
+      "sumber": "google_news_rss (Radar Jogja)",
+      "published": "2026-01-09T08:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan seragam PDH",
+      "judul": "Bupati Agung Setyawan Sebut PDH Biru Jalankan Amanat Pergub, Tak Mau Memaksa, ASN Kulon Progo Boleh Pakai Seragam Merah dan Kuning",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeHg0ZERRVjExN2pyQ1F4b1g0NURZdktPRU12YnIxRGx1NTNLd1Itd2FiRndzY3NBREpRT3BJUFBxdTJTZWVDQ09PblRDaE5qbGRySG1lODNMaU1aNWVyb1ctWE83RU44N2stQWxwMkltYndoMWJtM0pWRkdsOFRrcnFQTU5jMVA3blNrWkozSVFWbVo0Y2owNFZYdzgwUnFPa3pHdG1aSjNENVVGaEpRQ2xjZzMxM2ZsSk9RXzFmRUp4V1ZWTmQ1YUlhbGkwck9UbG93NEhteTVsUkpoMGFJaHZQUUtoNHg1bnN5ZldiM0EzMkdsVWMydEhtN2E3UjhFMVZaZlNR0gGLAkFVX3lxTE1nZk93c3NkeXpHRnVzRE4yTVlVOUNmR3EtdVpfV0lBTnZjMExBN1FKd2FzMS1kNTB3UU5GU2IyaXJzX2xoV29ZTkd3ZTBxVHpZUEc2RVZYakVsQWQyVWhONHBvclVLQ2RvTkl0OTNtNXY0djZYc3NTbW9Rck0xXzBTaEZZcFlhamZDUWM4TXRDZi1hbE4tdDhBLXVkd0NfbUNXLVpkLVBWOHNXSEZUTG1Tc3BtQ1pUZE56R3k3OXMzclRNbEs0bktVWGppV3lkZ3M5dE03YmdJSktsUVdVZURzbVVLdzV6V1daYnlVQzFsTURDWkNMWkRPd0dIRkt0NzRYS2JqblBPX19OVQ?oc=5",
+      "sumber": "google_news_rss (Radar Jogja)",
+      "published": "2026-01-05T08:00:00+00:00"
     },
     {
       "keyword": "pengadaan batik dinas",
@@ -2912,6 +2840,15 @@
     },
     {
       "keyword": "pengadaan pakaian dinas",
+      "judul": "Polresta Sorong tetapkan lima tersangka pengadaan seragam DPRP PBD",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2FCRlZlMzk1WkVNMHlKWmcyQ09sR0F3Y1RwcVBhRW43ekVpMFhQMDdvSDkyYzc3aW5adXdJdlNRUWFMRnNVT2J2NnI1dk4xSk5wRXFTR0tQVkloWmd4NmJKdnJtbWhtRzVPQXBhRWxoWHVrUlFtODM2TUYyU25VWHVKdTlmbmNqVnk3MnJPcDJieDFOcHJFcVlqVTJLZnp1RUhzRFl3YkQ5UEgwOFA0Zk92NkjSAboBQVVfeXFMT01Na0l0eXpXQzluV25FS2lKMndFdVEyNmVjU19JM2JUNHBiOEE1WHl4b05aOVVNT18tZHJOa0hjQzh0T25GSjFMWDFZMFFWVHJWOHR2QjFtbG9pcmg4NzdxMk1Gb25HMkRaaG9La19VZ3phc1oyTk8zWGxWU3hsWnRVSXpHaElOMlI5YU1jNUx4bnZLNkUwMlZnNEIzOG85cXA3RHExdHJFRW5wMURjQUs1bncxeE9VbDh3?oc=5",
+      "sumber": "google_news_rss (ANTARA News Papua Tengah)",
+      "published": "2025-12-30T08:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan pakaian dinas",
       "judul": "3 Oknum ASN-2 Kontraktor Jadi Tersangka Korupsi Seragam DPRP PBD Rp 715 Juta",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "pemerintah",
@@ -2936,15 +2873,6 @@
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb3dQdF9uMVlSUE1DTDBRcU9FYXJYT0J0STNiQnE5MjNkQWFkR2NNLW90SzYzMGs2NUk5QUs1c3ZjbEFtR0tXQW13d0htMmxDV3Z3QktzTERuZkRoYW9GaE5jZ0FZWWZxZ3pFQ2dNZFQ0TzUzTjRUTHpacktCeXZpejRHaHNvTG1lMzM0dmI3ekk0UGp4T2l2a1ROanRKcjFhNGc4eXlDQmhrZWFVS1BGRE5ZOE82Nmh1NmxEd3ZLU085bzlRS2szMnRqQXVCZGZrQmRsblNSWDljS0p5R21HQm5MbFQ?oc=5",
       "sumber": "google_news_rss (Ombudsman Republik Indonesia)",
       "published": "2025-12-22T08:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Di Tengah Efisiensi Anggaran, Pengadaan Pakaian Dinas Wali Kota Bengkulu Sedot Rp 830 Juta APBD",
-      "instansi_terdeteksi": "Dinas Wali Kota Bengkulu Sedot Rp",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd3c2S1ZtbVU5Zzc2WU11cHhTWDZFTHJudmhidks0T0hXbDJRU3FzejNkQUNsYldUZUNMU1djMTRNLUpOWlo5Y1RqOXpXVWx1TFVmT1N2Rks3bzJTQkg5bGx6ckZWeVJrODZaelpTbmQ1TmxkZWxhZTAxTEFIbDhVZV95bmtXem1CeEdtN1FFeWdMbHlHd1dQZlBhZlJhR2tBQXFxZVJOdjVwMWhzTzlJSmcwMTR4amVlcWotdDV0MmhQSEpyZkhDdlh3?oc=5",
-      "sumber": "google_news_rss (Bengkulu Interaktif)",
-      "published": "2025-12-20T08:00:00+00:00"
     },
     {
       "keyword": "pengadaan seragam PDH",
@@ -3001,15 +2929,6 @@
       "published": "2025-12-03T08:00:00+00:00"
     },
     {
-      "keyword": "pengadaan pakaian dinas",
-      "judul": "Pakaian Dinas Dewan Dikorupsi, Sekwan dan Kabag Umum Bungkam",
-      "instansi_terdeteksi": "Dinas Dewan Dikorupsi",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHpfUzFnTFd5RXVXTjEyRmNjaENSQXFJdE5SR0pWU3NfbE4wYWs0SFZNU3dsU0ctOG1kVjVORzNNYXFQUXJNZGhpZGtqRWlheGp6bkhWMG5kUnZndFl4UlI1SnBSb1NRQjQycE91SExUSFBKaS1KN19teENZaUdIeUlDM1lKb2lQU3BTdjUwWThRcVMtdDFGb2Z6VWFtd2pRWHRwdGNLYmd1ekE?oc=5",
-      "sumber": "google_news_rss (media investigasi mabes)",
-      "published": "2025-11-28T08:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan kain seragam",
       "judul": "Pemkab Jombang Lanjutkan Program Seragam Gratis 2026, Begini Skema yang Disiapkan",
       "instansi_terdeteksi": "Pemkab Jombang Lanjutkan",
@@ -3064,29 +2983,20 @@
       "published": "2025-10-09T07:00:00+00:00"
     },
     {
+      "keyword": "pengadaan kain seragam",
+      "judul": "Kata Kemhan Terkait Pengadaan Seragam Sage Green TNI",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWk1N0RUYzdVdVh2MldELTk1MGRoYlBsNGpfSm5fcHZkMmxJRkZobThpejVTMDFNbTBqTGpOd3ZiVFlCSXBKQzdTamFILTR3TVdVejVDZDVMaUdidjdYM1FXN2hUZURoVkkyWVl0VzJwcHBuMXlFSHRmODRoaEhNRmJTYmMxSV84SFlEZ2gzQVdPRTQwMFh2TW1DMGh4NFZHODRqUnNuSkNmelps0gGyAUFVX3lxTE9sam9qczZ1Umc1cTBFRUFzeHBuZ0ZrSDd0NDk2al9iQl9IekVBenJxY05CakhkcWlfOHJHTE5sQUZhWHNwelhWNUNCOW5EN3hJZlZLQ25maEdoN3FGY2loWF96Y1dVeXZzRWUwbGRRQ3ZySDNEMHFsNVBGVVRzVUstTDhhUmM0LTZvSlhLRmVYcFI0aUdQRGVkTkZZVlRKeVZFbm9kVkZJeHM3eVlxMGFod1E?oc=5",
+      "sumber": "google_news_rss (IDN Times)",
+      "published": "2025-10-08T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan seragam PDH",
       "judul": "Profil PT Gajah Mitra Paragon, Pabrik Garmen yang Produksi Seragam TNI",
       "instansi_terdeteksi": "PT Gajah Mitra Paragon",
       "jenis_klien_tebakan": "pemerintah",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0VQYy1Rd1hhYlE0cUJCajRFMEV0c0dVekYtQTZtRE1NUGZoWE5pMUdvQXV6dmtLNElweTBndjZUZVRvQXR1dmZRU2lFZWE0QmQ0OWM5S0JDRmJsY0d3Vk8wUDNPcEV4bDlxb0xQb0hETVJfMVNuTTFta041VVY3R1NGTmtEcDF0cFExRlpRMTN3Ym9oMHVsSnpYbTRyc1cxN3ZjWmNXTWlhTGxCcnd1R21nSzJYUFlsQTBpZEkyWHRBZEXSAcgBQVVfeXFMTUdsZWhQckVVTUpwaUFWeTJhUXliUVZZWm5wMmd3Wm85RGc4U3RocW82dTlsN25meExlMV80SzBzRnJwR2k1QXo2UzBUSEpLUm9xcXcwR3htS1JLRDZOSEZpd2M2WE8teVNyS0g0enpXSE9vUjI5SDI0NWZOdzI3VjR4Wk1JNFNfSW5LaHd0MEpBV1QyQWpmVGdEQ3lkM1p5SkFiV203cnVGNFJic3RGNzdNbFhsTGlaVDZ2M1l4clJKV1NTdk5BcWM?oc=5",
-      "sumber": "google_news_rss (IDN Times)",
-      "published": "2025-10-08T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam PDL",
-      "judul": "PT Gajah Angkasa dan Gajah Paragon, Dua Perusahaan Penyuplai Baju TNI",
-      "instansi_terdeteksi": "PT Gajah Angkasa",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWS1fd1NsSUJVMHhiU01GTFZNcFBlamtqb3RUZmZPUXQtWU1LZmV6NWRUWG1NV3JjSzJFcWZWcWtDNEdOdUg4N25wYTVKZUUtQm5UanJreTRSQmt5Z3JwSkJjNHctaUY4V3cyODdEX0MyVDBRS2lGVEM3bmFaM3BxaTlmMmdoc1R4dU5QcjBFVm14YUNKM0hBQ0FrSERGdkNOOUF2NWJWWHpVb2c5Z2o5NnNsRkcxZzFyTkVhMnpOaWltOU9r0gHKAUFVX3lxTFBsdjBzUFlxUmxJeXhSNUF3ZnpwMzdqS3p6OHhMd2ExcEE2M1A5MXNqUEVYemk4ZXFFbE9wZEFOc2E1QTlwODF4UmJvUTlzVU4zLVhEcFdKQkhBQXY4XzdkYnJ5c0kyUkVDanBVeEpFNWZOd2s2bk1pOFFZcXc5di1oT21TSTZ6aTZ4ZnRHQ2FQMjE2WWxQQ2w0c09oYWwwSGs2bEFKcnI0R2VhbFliMWVDZzJSVnd1N3gyczBqSXFlZjhZdDBlUTlQTmc?oc=5",
-      "sumber": "google_news_rss (IDN Times Jabar)",
-      "published": "2025-10-08T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam PDL",
-      "judul": "Kata Kemhan Terkait Pengadaan Seragam Sage Green TNI",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWk1N0RUYzdVdVh2MldELTk1MGRoYlBsNGpfSm5fcHZkMmxJRkZobThpejVTMDFNbTBqTGpOd3ZiVFlCSXBKQzdTamFILTR3TVdVejVDZDVMaUdidjdYM1FXN2hUZURoVkkyWVl0VzJwcHBuMXlFSHRmODRoaEhNRmJTYmMxSV84SFlEZ2gzQVdPRTQwMFh2TW1DMGh4NFZHODRqUnNuSkNmelps0gGyAUFVX3lxTE9sam9qczZ1Umc1cTBFRUFzeHBuZ0ZrSDd0NDk2al9iQl9IekVBenJxY05CakhkcWlfOHJHTE5sQUZhWHNwelhWNUNCOW5EN3hJZlZLQ25maEdoN3FGY2loWF96Y1dVeXZzRWUwbGRRQ3ZySDNEMHFsNVBGVVRzVUstTDhhUmM0LTZvSlhLRmVYcFI0aUdQRGVkTkZZVlRKeVZFbm9kVkZJeHM3eVlxMGFod1E?oc=5",
       "sumber": "google_news_rss (IDN Times)",
       "published": "2025-10-08T07:00:00+00:00"
     },
@@ -3100,6 +3010,15 @@
       "published": "2025-10-08T07:00:00+00:00"
     },
     {
+      "keyword": "pengadaan seragam PDL",
+      "judul": "PT Gajah Angkasa dan Gajah Paragon, Dua Perusahaan Penyuplai Baju TNI",
+      "instansi_terdeteksi": "PT Gajah Angkasa",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWS1fd1NsSUJVMHhiU01GTFZNcFBlamtqb3RUZmZPUXQtWU1LZmV6NWRUWG1NV3JjSzJFcWZWcWtDNEdOdUg4N25wYTVKZUUtQm5UanJreTRSQmt5Z3JwSkJjNHctaUY4V3cyODdEX0MyVDBRS2lGVEM3bmFaM3BxaTlmMmdoc1R4dU5QcjBFVm14YUNKM0hBQ0FrSERGdkNOOUF2NWJWWHpVb2c5Z2o5NnNsRkcxZzFyTkVhMnpOaWltOU9r0gHKAUFVX3lxTFBsdjBzUFlxUmxJeXhSNUF3ZnpwMzdqS3p6OHhMd2ExcEE2M1A5MXNqUEVYemk4ZXFFbE9wZEFOc2E1QTlwODF4UmJvUTlzVU4zLVhEcFdKQkhBQXY4XzdkYnJ5c0kyUkVDanBVeEpFNWZOd2s2bk1pOFFZcXc5di1oT21TSTZ6aTZ4ZnRHQ2FQMjE2WWxQQ2w0c09oYWwwSGs2bEFKcnI0R2VhbFliMWVDZzJSVnd1N3gyczBqSXFlZjhZdDBlUTlQTmc?oc=5",
+      "sumber": "google_news_rss (IDN Times Jabar)",
+      "published": "2025-10-08T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan seragam PDH",
       "judul": "Seragam Loreng TNI Diganti, Prajurit Kodam XIV Hasanuddin Masih Menunggu",
       "instansi_terdeteksi": null,
@@ -3110,11 +3029,11 @@
     },
     {
       "keyword": "pengadaan seragam PDL",
-      "judul": "Komisi I DPR Nilai Seragam Baru TNI: Warnanya Cocok untuk Misi-Misi PBB",
+      "judul": "Anggota DPR Anggap Wajar Pengadaan Seragam Baru TNI: Harga Sama, Hanya Ganti Warna",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRm5RYndOSkVkNHlna3p6RmFHaWZ1T1lfY25aZlpfUS1zdzJ1aVpCczRGd0o5UWloSGpxTExWajdHeGg4RF9UbTRJYVFkdkdkRnV2c2JqUWZNSEJMNk41VmRuOGhvUmlfRmVVeS1IdW12QUR5ZWZuUWVjd0pxd2J0WUctSzZlUVliby1mb0R2SzJlVjBCbmJxbnBybVlvYWZrSkVuUzZmUkhELVBUX2VnNG1QSdIBqwFBVV95cUxPbmEyYjNxSnZxa2k1aE10WVRmaVhVdHRHS1FiYWI4R1JzTnRFUENUNVZIeDFBN3hrV1pibVctWVJUajNJWkFaNXRHNC0weXNZQTlYVktBSndvUnFsdmZ6dXRJX0lsbG1uYUs2aHoxTjMwYldYX2NzOUlaQXFUV2d6NlJrcUZnaExyWnE0aEFFS3J6aWNmUHlKeENobTd0d3pLS0ViaGprX0hQNmc?oc=5",
-      "sumber": "google_news_rss (Liputan6.com)",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX1RIeGhkVGtXMFRtTFBFbVlXbGJlVE5jelFZMkJTcFd5bUUxOEk3UmRhMDBiTWZySnFZOHVjU3NQTG9rVzZtZVd0UEdWMmJZN3JZbXdPX2xsUVM5RktPMzdYRk15SkpmUnRBc3VJT2VyUjlMX3U3WTcyajB1MGpLVUQzMVA5WEhjRjdLRE15anhLcEw2c080MWE2OFV0Tk5fY1EzR3lNMHl6Wkg2U2xzOTBLN2p3cEN5SFh0cXJHWlZfWFRjWEE?oc=5",
+      "sumber": "google_news_rss (Kompas.com)",
       "published": "2025-10-07T07:00:00+00:00"
     },
     {
@@ -3128,20 +3047,20 @@
     },
     {
       "keyword": "pengadaan seragam PDL",
-      "judul": "Seragam Baru TNI Paling Efektif untuk Kamuflase",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3VWUkdmcXNCQkMtbW1yTDlSZW1Bc2h1c1VxRUxKTXZqNXo5MVlELUFxd2NlYWIzcnRFV1FQTkw4dHlBUnQ5VDFpSGdrWGFlWHJlRDcwS1J0cTZQOVlRbVhCRHVGc1I5bEQ4dTIyZFlTT2JsTWZWalNfTmkyZ2ZvTlFuNUN3SzZ1dUoxTWhWUWw0UjhmM3g0bEZRU2FkcUZ1dEHSAaABQVVfeXFMUFNCWG02cnRVeXluazFYcFpkLWVCNkpvNXZTMFA3dFFsVEVkYUlFMzZUcHljSGRONmktOXh1cElwSDBLcUpJUi00RmJ6V09UX0dZVVY5dm1kRkw5bzFDZ25raGozRXpuaTAtWm1mdFpndnZ4eHd5Ulo4X3M2WmpMMnFtS1ExSmRqMHVLZ1ZWNlp6bkZmSF84TzR2TVRTZm5aQw?oc=5",
-      "sumber": "google_news_rss (news.okezone.com)",
-      "published": "2025-10-07T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam PDL",
       "judul": "Alasan TNI Ganti Seragam PDL Berwarna Sage Green, Harga Sama Hanya Ganti Warna - Halaman 2",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "pemerintah",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS3BKeE5qcnpvWHFrbmdFeGxmTThjcEpxbnZMVXphQldOZWFjZ3ZEZHhZS0pNanBzOGZfcXZLdGdXWTYwVGxLZlBGUVZGY0VnMlVDVnE4c2ltVmpMaFdPOVpGdFBkNThiVnI0c29EekxRckFMRGNuNTBySGRTZmszQ3NIckNFZFlqTklRVnpRaUZ3ZHNHeUJsNWczRTRnenF0UEhadkpmUmtxdGV5MTlSdEZ4QUlKNkk2cmFxUWcyaGVvdw?oc=5",
       "sumber": "google_news_rss (Serambinews.com)",
+      "published": "2025-10-07T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan seragam PDL",
+      "judul": "Komisi I DPR Nilai Seragam Baru TNI: Warnanya Cocok untuk Misi-Misi PBB",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRm5RYndOSkVkNHlna3p6RmFHaWZ1T1lfY25aZlpfUS1zdzJ1aVpCczRGd0o5UWloSGpxTExWajdHeGg4RF9UbTRJYVFkdkdkRnV2c2JqUWZNSEJMNk41VmRuOGhvUmlfRmVVeS1IdW12QUR5ZWZuUWVjd0pxd2J0WUctSzZlUVliby1mb0R2SzJlVjBCbmJxbnBybVlvYWZrSkVuUzZmUkhELVBUX2VnNG1QSdIBqwFBVV95cUxPbmEyYjNxSnZxa2k1aE10WVRmaVhVdHRHS1FiYWI4R1JzTnRFUENUNVZIeDFBN3hrV1pibVctWVJUajNJWkFaNXRHNC0weXNZQTlYVktBSndvUnFsdmZ6dXRJX0lsbG1uYUs2aHoxTjMwYldYX2NzOUlaQXFUV2d6NlJrcUZnaExyWnE0aEFFS3J6aWNmUHlKeENobTd0d3pLS0ViaGprX0hQNmc?oc=5",
+      "sumber": "google_news_rss (Liputan6.com)",
       "published": "2025-10-07T07:00:00+00:00"
     },
     {
@@ -3155,6 +3074,15 @@
     },
     {
       "keyword": "pengadaan seragam PDL",
+      "judul": "DPR: Seragam Baru TNI buat Keperluan Kamuflase, Cocok di Misi PBB",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmcwd3NHN2dNcUd6SnlTdS1rR0t6X2J6cTl1WnpCRVdaNC1FV1g4NHllN1BlUkNHeUR2LUpsdWtWek5lLTZsNTZ4QmtERlUwSVQ0R1F5WTJ2N2c5WExiNEd0VmxiY05GWHMxRzdxclB3UW9QOF9HS1ZmMzlPNF9xaHJBeW9SZDhweGJlUVEyNUxxSFZnUVNNSnItYnd2OWo4TF9FWkVlNVdQY0V4VjFTOTgwcUo5UW9FelRj0gHAAUFVX3lxTFBHOHNUMVVhYllkenhIOEkzT2lmR2wyMWpVNGxnVGthMTltSFcwOEJUZTM1UnJPSEMzOVRuUDNQeUdfTnFRWGRzUElNWF93N0QtSlFnUUVqM194RlNXYVN6UHlXblZrZE1vdHhVM1EwLUozb0I4OExERGxwWlpneU5VdFNHcjlhdENkdllNRkF1SXJvcnM4TXNZbWRKdmFGdkZWbTY3YU54Qk8ydGRvNC1HMkdtTHlEQ3pkU1pqMkJpTA?oc=5",
+      "sumber": "google_news_rss (IDN Times)",
+      "published": "2025-10-07T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan seragam PDL",
       "judul": "Seragam Motif Baru TNI Diproduksi Pabrik Garmen Asal Bandung",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "pemerintah",
@@ -3164,11 +3092,11 @@
     },
     {
       "keyword": "pengadaan seragam PDL",
-      "judul": "DPR: Seragam Baru TNI buat Keperluan Kamuflase, Cocok di Misi PBB",
+      "judul": "Seragam Baru TNI Paling Efektif untuk Kamuflase",
       "instansi_terdeteksi": null,
       "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmcwd3NHN2dNcUd6SnlTdS1rR0t6X2J6cTl1WnpCRVdaNC1FV1g4NHllN1BlUkNHeUR2LUpsdWtWek5lLTZsNTZ4QmtERlUwSVQ0R1F5WTJ2N2c5WExiNEd0VmxiY05GWHMxRzdxclB3UW9QOF9HS1ZmMzlPNF9xaHJBeW9SZDhweGJlUVEyNUxxSFZnUVNNSnItYnd2OWo4TF9FWkVlNVdQY0V4VjFTOTgwcUo5UW9FelRj0gHAAUFVX3lxTFBHOHNUMVVhYllkenhIOEkzT2lmR2wyMWpVNGxnVGthMTltSFcwOEJUZTM1UnJPSEMzOVRuUDNQeUdfTnFRWGRzUElNWF93N0QtSlFnUUVqM194RlNXYVN6UHlXblZrZE1vdHhVM1EwLUozb0I4OExERGxwWlpneU5VdFNHcjlhdENkdllNRkF1SXJvcnM4TXNZbWRKdmFGdkZWbTY3YU54Qk8ydGRvNC1HMkdtTHlEQ3pkU1pqMkJpTA?oc=5",
-      "sumber": "google_news_rss (IDN Times)",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3VWUkdmcXNCQkMtbW1yTDlSZW1Bc2h1c1VxRUxKTXZqNXo5MVlELUFxd2NlYWIzcnRFV1FQTkw4dHlBUnQ5VDFpSGdrWGFlWHJlRDcwS1J0cTZQOVlRbVhCRHVGc1I5bEQ4dTIyZFlTT2JsTWZWalNfTmkyZ2ZvTlFuNUN3SzZ1dUoxTWhWUWw0UjhmM3g0bEZRU2FkcUZ1dEHSAaABQVVfeXFMUFNCWG02cnRVeXluazFYcFpkLWVCNkpvNXZTMFA3dFFsVEVkYUlFMzZUcHljSGRONmktOXh1cElwSDBLcUpJUi00RmJ6V09UX0dZVVY5dm1kRkw5bzFDZ25raGozRXpuaTAtWm1mdFpndnZ4eHd5Ulo4X3M2WmpMMnFtS1ExSmRqMHVLZ1ZWNlp6bkZmSF84TzR2TVRTZm5aQw?oc=5",
+      "sumber": "google_news_rss (news.okezone.com)",
       "published": "2025-10-07T07:00:00+00:00"
     },
     {
@@ -3280,13 +3208,13 @@
       "published": "2025-07-15T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan kain seragam",
-      "judul": "Paket Kain Seragam di Kota Mojokerto Mulai Didistribusikan ke Lembaga",
-      "instansi_terdeteksi": "Kota Mojokerto",
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQWR0eWQteW5XLXlDZWRDd1VnWmVPSnZETVlqVTUtZDZjTDYweHROX21wTWFJVk12elpxTTV0MUoyUk9LLXhEdE1DcWVZTWd3RTNBbno2WW5DdkNMQjlmT3NRWE1PaFVVb1BBV0tVOXdwTmM4eE40eV9oUTRKS0ZiQS13QTJGb0xpY1VHUmgwMGZDdHpLZWY5MF81Tm1JTGhnVWRFU2F6VC1pV2xGaEdHWnc0TnNhcG1rQ20xNzh1TFdKX1lp0gHKAUFVX3lxTE5wNi13UEluZHpGSXN1eHByX2dpd0hmUlZ5TTdtVHNXY21US2I0WkZUN3lEcGJYZTBUZ3c5Um1WT1BFb0pjYjIwdDYyRFQyWjJXQ2txbHUtZ01fVk1zbzVobC1lTDNnbHI2NVl6WWlKSUJfSHdSVFZoTUlWTm1RME9tTTM3Y2N2aU5yZEpoZklTTGt5eGx2dzU0UGJSQ2xrMHJqZEhkQVBUZXNWcWVqRE53YlV6OGpCOHZ0MkNDSFFYbGNZUTlBSnhQQXc?oc=5",
-      "sumber": "google_news_rss (Radar Mojokerto)",
-      "published": "2025-07-11T07:00:00+00:00"
+      "keyword": "tender seragam",
+      "judul": "Pengadaan Seragam Gratis SD dan SMP, Pemkab Karimun Anggarkan Rp 2 Miliar",
+      "instansi_terdeteksi": "Pemkab Karimun",
+      "jenis_klien_tebakan": "sekolah",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa2t3ai1QRkhXLXg0bHZ1UnBqTTJIWFlEdFJKMTlLbEQzQ3BvX0k3ZUs4TVB4b291SEF3SVBTTF9icTVLYVhPb282TXhBRk5VcDhscmJtSkxqMmQ1djVQQnExZGE5S2U2OTY2MEdBZGY4NmFpZ1RxMzJja2kyRjBvZE1ORWkzcDcxWmVtUzJVdl94U0gxc1hsbWpPemVaMl9ScTgwLXBOT1E2SkR2eEQ2UGVtby1VSHk2d0JkXzRvN3ctTE92SllJTFZSbFVfQdIB0wFBVV95cUxQenRXdVRZeXJTU0doa3FWRXJQOVltbno5R0d6bmFkZ0VCQWpIbG1ROEd2ZnB2Y3piRUlyMnhnbEJUOVlQNUdjMk9zMnNUeEpZX0wzc1lHRHZBc0p1dkNPN2VPZWxldldhX3VrUV9oMXVEUFNiYlRrNDk0azZ5ckZoZlRWY0UwSkNfdnhCSFFDLXd4Z0dORTJaRGFkZEp3Qk94cDNCdUdkWGV5bVlQcGprdDZvbjgtSl9HQzI4XzFLSlktN0tJRmFEaThVcWxGX1Vub3dV?oc=5",
+      "sumber": "google_news_rss (Jawa Pos)",
+      "published": "2025-07-10T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan seragam PDL",
@@ -3332,6 +3260,15 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLU1lMjRqclQ0UjhkT3p0eEhkdVI2RnNUYUEtMHJBallPMU9ZTWxWSWNENDVJMWYwS3JUa2lYQXBEaldiMWctNU53MGJBSzl1aFdLUGNiWEdkN3htNTVPVnQzVDk3SEhQbDBrTEZnaWpiZ1NjaUI5LXNKendRNXphVVpMYUktZnhHbGZvMGd5Q3dmR2JOWDhJU2pBcTV4MnJRRDhUY1RsTlRKa1RaaXRFWVRTUFhTamJyUnk00gHAAUFVX3lxTE54S3dDZTBHMTJLNE9xOVF2RW5GdlJNNDY1LWVHZnJyQUpoV1pSRDIzOXZDNGozUUhHdTRNVzBvQm1zZFlvQTlzV1hLcHFlcHpvTWlnR0dxNnAxN3otRzZiTjJEcVJrYmNINWdBNmdVbVl6VVU2X3U0TldEU3ZKTmlHSndTSWtqNmdYZTJSLXg3S2lTLWFRYWw5NDhjSlpmMW8zZ2ZVTHVTbGxxUmdqU0F2X3UwakpFRWVvV3pFWnFOUQ?oc=5",
       "sumber": "google_news_rss (Radar Mojokerto)",
       "published": "2025-07-04T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
+      "judul": "Dugaan Mark-up Kain Seragam Disdikbud Mojokerto (5) Kepala Dinas Buka Suara, Belum Sentuh Permasalahan",
+      "instansi_terdeteksi": null,
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTTJPQnFDSUg5eVFzQ2VDZnY4WmYzamlOVjR3djVNQUlqam1fUjk5dWc3Q3k1TXNvcTdmdnNrRzhobnp1UlFkMXByRlctcV9wRjY1Nl9OcEVpVHl6bFk2ZDBJWkhNejlRZ1U2WE5Wb284LW5xTzA0enBaelJSbjlxc2VraGVMTkRHc0hBWDRwbHFuR2h0eERoYTlEV3R6NHFjMmlmdTdLRzFYZHQtMjJOblBlZVNRbjVOM183alNadm9YZDR2OHREb3V1Z1l5QjjSAdQBQVVfeXFMUGJwTnRhQ0xUbGNuWDVBd1ZRRDNfX1FMdzhzT1VjR0xPbVM1ZHZ3Xy1OYUR5TE5fMnEzYXB4VmZlYkxwamNpd1dHVHVQcHN3cHZjb1VJV3NuSWF5dUFzN1BkMWFPNVdWVG51Vl9MMjBEUEJpbjkwTWFGel9YZjVHdmVkZGNjMVRNMU9ZZ3NrMFhmX1FkZ1p0WlA4azFPZ2dwcmRJdGIyS0x5cGtoaGphYUJfcnVqMnl0bllqQXBXLTk4bXpqN1lLa1NyU3pwNjNUWk02MU0?oc=5",
+      "sumber": "google_news_rss (suara-publik.com)",
+      "published": "2025-06-26T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan kain seragam",
@@ -3461,15 +3398,6 @@
     },
     {
       "keyword": "pengadaan kain seragam",
-      "judul": "DPRD Jombang Panggil Pemkab, Evaluasi Pengadaan Kain Seragam Gratis",
-      "instansi_terdeteksi": "DPRD Jombang Panggil",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWnBqNjJBWkp2UlMyNUV1Qk44VTVrZmNMa1hiUEN1Qk9KNktrMlFpSzJCeXhWQ2JwOEptMkNnNEpBQnFjZ1IwVEVMVTNnYjJkbTJaRFhDZ0JXQTMxY2F5OXhBSncybnotbUw2UkhaUUZVd0c1bU5kbGxOaEpZZ1JKN3ZkdWFIVmU4U1VrWlBReTJmcFprUVBMOWpTSzBVdWFSQzhNWF9vek1kb05abzdkSGtRZVJ4VE5BdnB4cTRkT3FVUmpEaEo0NTczc9IB0AFBVV95cUxQUng3c2VnTXNaeDJPUXBFdVJiSWM1WEc4VHlOSjZUYUNfNUhqNlNZT1lrc2VEZWpTNGVmdTNJa3BNYTNSdlRBeWZYXzEtcUpmT1ZrM3JQWVBxZDZTNHgyMkFJTUR2b3U0Y19ld28tS3QxU2pvVTBqem8tUFpiX0UyQzVjMWUtbjNJRVI3VURpVm1fNGtuOG9VU3V3T18xSTRWZjRablFhVGVuTF9NaXhBU1dLQ3NTbjBLN3ZsUEJhVDRfQ19nT3d3QmdUMkdjVFcx?oc=5",
-      "sumber": "google_news_rss (Radar Jombang)",
-      "published": "2024-12-31T08:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan kain seragam",
       "judul": "Kawal Program Kain Seragam Gratis, Dinas P dan K Jombang Gandeng BBSPJI Tekstil Bandung",
       "instansi_terdeteksi": "Dinas P dan",
       "jenis_klien_tebakan": "pemerintah",
@@ -3503,15 +3431,6 @@
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZHVjVHRPZ1hCR1hTdHFpbHZCV2tFRW9wdnJfMEtZdFZYbDlYVE0xbnJMNjByWXZZUGhWTlR0SlZ4V1h0NWJsRVFDNTBhektFUTN1THNMckhqaFowcGJleGh2ajd6ZTlHLXRQVmU3MHdRY3BUU2FoRUZmVVN0ZE9aS2VuUlN1c1hMWnpEeC02TEZfZTloZUxZRUNlS283S3ptcm5wVW96a0hlOF9iMGdGU2M0MzdVaWpjcHd4WGVYMXNBRmhZUF9lRFY5dENVd19lZmc3M01ieEtORlIzN2NwaHBPTmVqeE5iTjk1UXlsbGRtd2dSS1BTRDRn?oc=5",
       "sumber": "google_news_rss (Pikiran Rakyat Jabar)",
       "published": "2024-09-13T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam PDL",
-      "judul": "Pembagian Seragam Linmas di Paramasan dan Aluhaluh Kurang dan Tak Sesuai Perencanaan",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWk5X2dYQnQ5NnVmTzRoM3RRXzA5NHY1QVl6UGE4RC1zaHNreDdEdVdzNkZRYWdSazV6VzJIVVY0WUhVTHVzU3d0WHVWSUlLbmlLZTU3enpfeTg0cGFTbkYtVGlrMXkxT3pBMTF2MndzbFNfU1Axa0JNQVRzZHI1YVVPcjhqNDlpSUJRNnl6d3c5TFl1TE1JS3Npd0NtNi1adFdXNGYwME5uanhvaTFFOXBwSQ?oc=5",
-      "sumber": "google_news_rss (Headline9.com)",
-      "published": "2024-09-07T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan batik dinas",
@@ -3604,6 +3523,15 @@
       "published": "2024-08-13T07:00:00+00:00"
     },
     {
+      "keyword": "pengadaan seragam PDL",
+      "judul": "Seragam Satlinmas Di Dua Kelurahan Di Kabupaten Banjar Untuk Pilkada 2024 Kurang",
+      "instansi_terdeteksi": "Kabupaten Banjar Untuk",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ3ZXMS1ncmMxWXFuaEFiRFZubnluRVNoMkNPQ0ZSVVI5QmJDUXZ2a3BvdE5xUmw5b253dUVodGlacDVORFRwZ3pKTEV2UThNS214ZHExT3NIeUkyRmNJTTVRMUlSRkZSN1kwWFRnVVZOd0JCVURrYWNUNFYzVHV4bWREWDBXRWhOMHZCNWJrQ00yeXl0Vk1vSzlEMFlKaEdSVnR2RmxOOWYwUjRVWmc?oc=5",
+      "sumber": "google_news_rss (Headline9.com)",
+      "published": "2024-08-13T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan kain seragam",
       "judul": "Proyek Kain Seragam Gratis di Jombang Molor Setengah Bulan, Dinas P dan K Belum Hitung Dendanya",
       "instansi_terdeteksi": "Dinas P dan",
@@ -3629,6 +3557,15 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNU5scmdXSnZLelBwTXVidk5RUWV2bkNCUk44RmF0cC1NWHNPWU5OM2dGUm9rd1h2WDZLY1pZRW1QTW4ydlZiX1NXZE9WS2Y1R1c3c3kteU5DYmVIblZBX1lhUWE0aUtXNDFxUjRiY2stMlV1TGlOaG9WRWl2cnhvaThQNXA0dS1FanZQdURPazFIbFFIU1FXOEd6QmRCZw?oc=5",
       "sumber": "google_news_rss (palopopos)",
       "published": "2024-07-10T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan kain seragam",
+      "judul": "Proyek Pengadaan Kain Seragam Gratis Molor, Dinas P dan K Jombang Bilang Begini",
+      "instansi_terdeteksi": "Dinas P dan",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaC1uNEtxMEJnalFReUpRUldqYVVhSDc4TnhSdWdPRW9tc29haUtIZ0ZZVnpmbWM5RVhoMlduTnctekxzWk96b29PRmkwWFdlYmN4UkZLTGZnTkF6Wlg5NW9ncG1uLWV4WDdVajhrb0dlVUhSVjNCR0k4N25BWW1kTlpYTDEzbHhLMmZrRjJkM3FNd0xQRkRxb0tmd3FuTTNEQ0RPOXRTWmVDMTd2WGtkQ01JUUo4ZHZ6ZmE1VFRxTkRITGVRLThOaUZpUzJhT1nSAdQBQVVfeXFMT0s5eTlCcGlsQzEzbGZDOUx1bXZQWEdZdG9EVUcwSEN0M1JhVUtnbThldmN3ZU1HRURZYUd4SG5OcjlEODBfUGNGTHdLME81c2hTeFhFRzRGZEprRF9WVUdGMEd5WDF3ZENIWjEweFAwbm9sR3RnWnJnZksxVkRpNlNtNEd2cTFqcmtaSVJ1UGlXTWNtUFpuWTRDZXlFTWp4R2xacHFUX0lsVW9mLXlhOVJNR1haU2JmM21UOG53M1Z3U1FzY2FRZUNzSjU3bVVEeXhpbG0?oc=5",
+      "sumber": "google_news_rss (Jombang Banget)",
+      "published": "2024-07-09T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan kain seragam",
@@ -3667,15 +3604,6 @@
       "published": "2024-05-14T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam PDH",
-      "judul": "DPRD Selayar Siapkan Rp 1,045 M untuk Seragam-Pin Emas Legislator Terpilih",
-      "instansi_terdeteksi": "DPRD Selayar",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjdoamh1ZElQbFZHX3VZc3NMNGJyOXVWX2otcnE1M2h2RlZ6aGx4Mk1lR0JUbUxOQWFRYTF0N0t2YUprNm1JTHVMVVlSWlB5Tk5Ma2hSdzBTOU5OV3hOeC12NGVhMFRkZjVVU0JUbVZ4TW44SjMtTGlwT0lYLW1XLTFWR1hGZV9Ec3B1SnhPN2RJTFMwWTBlazBPS2h1VFloUUhBWFo1Q01ENkdrVjREYU02aHV4RFptQmw4QtIBwgFBVV95cUxOdHZ3SFp1N1N5c3dxTHdqeEtaZnZDaTdjWTFYM211X1A0eThhNVN5LURkcG9UQzhfT3Q3bkUxbGZBYzVHT2U1al9kVFhRV3dBZmhXX3Y1N0pXNk5MVThEbTBJNjF3dFRmT3VVT2loT2FhN2lmZDhLOFJvemEyNy1ra1RQeTdjOWpVaTdFRXJDU05Ed2lxeXhmZWxiWkgtNkdVMGhNVkFMNlRpUURCcmRHZGNYMWwwLUJNV00zT3V1WXZaQQ?oc=5",
-      "sumber": "google_news_rss (detikcom)",
-      "published": "2024-05-13T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan kain seragam",
       "judul": "Dikbud Kota Mojokerto Alokasikan Rp 2,1 Miliar untuk Bantuan Seragam Gratis Peserta Didik Baru 2024",
       "instansi_terdeteksi": "Kota Mojokerto",
@@ -3700,6 +3628,15 @@
       "jenis_klien_tebakan": "tidak_diketahui",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcUk0UVFicWdldkx4OF82YzlsZnNUSWxHRlNfWERlTnM4bUZMOWVXVnUtaV9zNzc4VnJpQ2Iwc1FwQ1R4LUVpQWdqUmd1dVdfVzRvdlZ3TXVBSkFZTVQ2UG1HdjlWcXl3UURJajA0LUNZZHpidUp4VnAwcVRzSDR0cE5GeU90TjZiUzFIREk4QnZYSmVXaDhieTNQamRvNzdmRHN2QXFDeDFTU0g4V0JYOEFQOERsVjFhT2Mya1BUbDRMZ0pBYnA2RUNic0Nvak9aejZVNndrVdIB3AFBVV95cUxPYWVKejJMbTdzZDFVME5BaEx4bW80RWFXbF9XWHhRUkRwWU5tV01pNm1yZVVqUzVmazh1UXJZelR2bGVVUGpWNHFkYVVwMDVZdjViQnRqUV9mOVdLaDhlMFZpTnczd2p0cXN3ZDRfTHRRWU9La0F1cDMtUGo2X3BUaUI3YnhkRks4Tm1oYmxBXzd4dFVsWFd4aW9BbnVCNXFsejd2N0Jxb2JYeGwxY1BOOVF1WXZnVld3OTFOcjgwYnktd3A3UG9qZTRPNjRmX0RoeU0xYTZZTlNvRGFl?oc=5",
       "sumber": "google_news_rss (detikcom)",
+      "published": "2024-04-24T07:00:00+00:00"
+    },
+    {
+      "keyword": "pengadaan batik dinas",
+      "judul": "Oknum ASN Dinas PMD Sumsel Jadi Tersangka Ketiga Kasus Korupsi Pengadaan Baju Batik Tahun 2021",
+      "instansi_terdeteksi": "Dinas PMD Sumsel",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOERybWtKSzRscGNueVdhSVlUSEg5MXR2bXVnUGNDNXJvb2RHUXhaZDQxRVNqSDhhVWFMMmZhRjF1UVU1ZlJreUdoS0RMSmJxVno2c2VNbTVGcUsxVnNlWk9ncEpUYjZybWhHRHZ5NUJXbEVkVEtpMjJ5SnhnbGIxQzhZSDlGREE3UE02ZkE5MlBPX3djcV8xc2phMEN2Y0ptX3dvdER0allENE5sV1VsSmg5Z0dmVkJMWGhFOXJFR2htbVJMdUdyY1FYdlNidXo5NzhJ0gHKAUFVX3lxTE9qX2Q3elNBVFRkSTFqS21DX005QVJXRzlqZXlSVTMzd3U4QzRjNkNuWVlxZ3drU2RzSDNJRFVoZk81U1o3T0Jfc2NZNG1tYzdtcjRxT1ctZDhOM0FwS0VNWnROUnhDZWhTekZYV3U3VGRwN3NBY0prM0Y2VzhoU21scUR0QjVabXhnY18xWEdTRldhdDd2b29adWxqdWZpNGQ0YTNuTlVqY1JWUFhTOWRyWTFjdkg0SFJpckIwSG5YN0t3LVI2bng5dkE?oc=5",
+      "sumber": "google_news_rss (Sumeks)",
       "published": "2024-04-24T07:00:00+00:00"
     },
     {
@@ -3791,15 +3728,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWVdNSVJ3VDQ3cmw0RmM3QkdZRjljZnJKS3AtZnd4UExLWkFJX3ZlVlFaZ2JNMThGM1hOX3hRNUxrcmZ2a0ZqSHY2dVVaWXc1TTdMNDhoLUpaRmV1ZE5xSl81eVY0RXE4cHJVMUVQQm13RkJESFMxSzNvQlNzeklrYUpMQ3ZxdEJXUFF1Sm1NMDhNWEltVVVxb3I0cjlDR1JydTJqclNNRzRNTVBRblZyYUpKYjhiRE93VldlNGJQbGVaTzRyWWdrRVNucnljRXJORzk1NUJvN1ZDZzkwT3Y2NmxvYzlLV1Rnem530gHTAUFVX3lxTFB4cVlUdVBCeGREaldwZlRvcGRMb0l4WUlxRTlYbGpZVlgxSFkwWTNKY0RvRXdYQ0lxSXhrUmZlTDNoN2hvTXFlT2VvRFBNcklKaTdCMWthVUxGRjJaRVFRbmJjb3N6TXJ3cmRPOHZMWE5IbkVXeW9MaG9ieUg0NXZOSzVpY0tqTUpQNnRUQVYzLUg4UU0wSmxQLXNyNjl6ZmRsRVY4dDNxOWF4STBOVV9jeHc3OEpyT3hvbXl4SUk1a3FtLVhIbmpNdWZKaXNhZUF5c1E?oc=5",
       "sumber": "google_news_rss (Sumeks)",
       "published": "2023-11-29T08:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan kain seragam",
-      "judul": "Pengadaan Seragam Sekolah Gratis Gresik di Tahap Uji Kain",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDkyMDEtemhaR0NOWEFVNkJPZ2lIblBMZm8yem11Vk44dTRuZ0NDMmdkZ0pNNHVuaUxBVVp2WE9zNmxVN1dCeDkzY3MzbTFxM25rSzhEclh3Y1h1S1FwWWZmZHp3Q2Z0VTlZRVU2emZDWFQ2dXhyUkhqWWE1SEpvR2FtX2c4VGdU?oc=5",
-      "sumber": "google_news_rss (beritajatim.com)",
-      "published": "2023-11-09T08:00:00+00:00"
     },
     {
       "keyword": "pengadaan seragam PDH",
@@ -3910,15 +3838,6 @@
       "published": "2023-01-21T08:00:00+00:00"
     },
     {
-      "keyword": "pengadaan kain seragam",
-      "judul": "Telat Lebih Seminggu, Denda Proyek Seragam Bisa Lebih dari Rp 57 Juta",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXV6NE1TT25mTm1uLWxKTWV3RHQ3R1Brd1NOdTM4cC1DNEFXS081a0xQakxJRTFBMXpBb0NsYmFfR2JMd1RMQkt5eGl3RDdPRGxOcW42aGFjU0YtTF9jQlFaZFVhNVU4c1EzWF9ncmsycHZfWkhTSjFnMEVRXzJTNWREVnV1aGdJUk5BblpLakFLRTh2VnUwN0R5T0tIVEt0RjV0M3Y5VUdVaVpRek9fQ2NaMFNqdEhmNDdJVmZQOXVlZGVn0gHKAUFVX3lxTE5rNE1MWmZRTkFOaGpjTmxMOHM2MWhqaVZSWjdVMUpJQndLS1RNczRORU1kZHhQNDVuOEFZNzZfSVlZRHNVOVY5OXBqcWZCV2pVaGtLMWt0TTFTdEhpLXgyUkJfaUpuWWpBNzZUaGl5NmgyS0RGWkpNQUc0czZDYWtoeXZNV0hlRER3c0IxR2d2bjVKVlBqM05KZWg4ay1XZG5mZGZtRmlYS0dlU0k5MGR1RDAyU1FGYVZyaTEzeEhURC1ibGVLVzlRSXc?oc=5",
-      "sumber": "google_news_rss (Radar Jombang)",
-      "published": "2022-11-24T08:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam PDH",
       "judul": "Anggota DPRD Karanganyar bakal Dapat 2 Seragam Anyar Senilai Rp119 Juta",
       "instansi_terdeteksi": "DPRD Karanganyar",
@@ -3971,15 +3890,6 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcjNUWC1zQW5rSzNRbTAyN1ZVdjB6RGhGYmhORHM2d2JOcFJnejBYMmhlQk1nc0wxbUxTRnAwalMyZHpuRzhnXzJHMlMyMUJZTlpOMWZ1eVlTMk8yMGthd3R1Mkg2cVJzWUh5NGtnQnBvWW5MT0dwTlg3ck1PbUV3Y3g3a19wcVAyQkJkOFA0MTVJbV9kZXNCUzNJT3pMaktrcWhpbm1ENzVrMU5rcHVFeURoZkFFb0Z6bjk2OUstMHlQazFqelMwRnNR?oc=5",
       "sumber": "google_news_rss (republika.co.id)",
       "published": "2022-07-09T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan kain seragam",
-      "judul": "Dapat 6 Setel Kain, Harga Seragam Sekolah SMP Negeri di Sidoarjo Rp 1.8 Juta",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzJUZG9uX1JkRGd0WkFBZllzNzRfNm9MYlg5ZnBsbHU3TnBodDF3WEJvSHFKUklNWnZtam5lTkpOT2dUR3JCREowOElQNEdyTDc4RHlwNU1sNGxia1lzcjNaX0w4aGZfRDJiUEM3MkpaSEFoVjZTNFhHbzZfdWFkelVOd1VFMGdoNjdWZnZfMmlqQ0hsZXRBdGdtYmpHNHNvWENNVzhjR3lELV8yNGdNRtIBtgFBVV95cUxPRU1tSGVwS3F2OFN0cFNyeEhza0gweEJvdFZSQzcwcUl3U1FPTmFZblpYb0xONG5WZWp3OGNpNW1uYzhuUU02ZEt3clZPTjI3N0xUN3hlR19qRTRKNG5Va09lQTg1ZV9FS2E0Q19Sc0VhcEpXYk1sSUdDM3piOUtGNnB4aVc5TGtMcE1kZENSNnZydkZ5Z3pveEhhT0p6OGhGaDM4dGFicnowMGk1T3JqSkZhSWF1dw?oc=5",
-      "sumber": "google_news_rss (suara-publik.com)",
-      "published": "2022-06-30T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan kain seragam",
@@ -4108,6 +4018,15 @@
       "published": "2021-09-09T07:00:00+00:00"
     },
     {
+      "keyword": "pengadaan batik dinas",
+      "judul": "Ditengah Pandemi, Dinas Pendidikan Tuban Belanja Baju Dinas Hampir 2 Miliar",
+      "instansi_terdeteksi": "Dinas Pendidikan Tuban Belanja Baju Dinas",
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd0tJS1ZLRDZmNUY4SV9ZQzNLWV9xdk5BUTUyMHl4NFRPdk4zVGtLdUVWc01PRU9sYWFxYjdCX2otMllyYzBveWxaMWdkeFFCS0xHTllzUWhrN1JVSjZMMVR5UzhuQm9LcndnTFdkMW9BUmdRTVBVUWFKVEZkM1JTZTBsU1cydU9kMW9sTkVIR2RGcGwtNF9KdEVZbU5oTW9oQ0tjSWZWc0I4MzFwMDJwcnMtVU40amlVNTNyMGdxd0FIaGZqOFdDVjd5cFRSb0s2VkY5Ymx3?oc=5",
+      "sumber": "google_news_rss (suara indonesia)",
+      "published": "2021-08-28T07:00:00+00:00"
+    },
+    {
       "keyword": "pengadaan kain seragam",
       "judul": "Bantuan Seragam Gratis di Jombang Batal, Wali Murid Kecewa",
       "instansi_terdeteksi": null,
@@ -4153,15 +4072,6 @@
       "published": "2020-09-21T07:00:00+00:00"
     },
     {
-      "keyword": "pengadaan seragam PDH",
-      "judul": "Seragam Satpam Mirip Polisi Demi Narasi Muliakan Profesi",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPazl6OUFDYXNiRnR5WjN4OVVOWEdWSTZaY09MQ1RfalRybHJPMVFfcWJkU1dSX3ZoMUs4d3Bsb2t2OVFES3hmRGtEYk8taXNqa1djN1dQQ1pmM2lvbWw0b2NmU0dnMmM0UUxnbERrU2UzQXZadWprb01TdkFTaDNZUEpZV1QyQmh1bDd5dmdqWHpBcjVwMXNSY1FXNno?oc=5",
-      "sumber": "google_news_rss (detikNews)",
-      "published": "2020-09-15T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan batik dinas",
       "judul": "LSM MRB Endus Praktik Pungli Pengadaan Batik ASN",
       "instansi_terdeteksi": null,
@@ -4178,15 +4088,6 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1RRM2hGX2Z4TkxIYjBsa25FZVRtZGhRN1YtRGFmdHNFamlnMHlfV2ZzN1d3QXRTdjF6TnRNQVhnUTd2QTZZT0ltdXlTU2ZWWmoyc1JCWjd3TEhMUTNoWTFkN0tXc2FMWmJscUE5V3p3RmItMHV0UUREa2xwTUpMMHdvQ1N4VTJVQmpxdFozeDAtNEVpcXlLT1AxZnNVc2c?oc=5",
       "sumber": "google_news_rss (Tabengan Online)",
       "published": "2020-07-10T07:00:00+00:00"
-    },
-    {
-      "keyword": "pengadaan seragam PDL",
-      "judul": "Jauh Sebelum Wabah Covid 19, 50 Anggota DPRD Kabupaten Serang Dapat Seragam Baru",
-      "instansi_terdeteksi": "Kabupaten Serang Dapat",
-      "jenis_klien_tebakan": "pemerintah",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXZsWFhUNFNDSnVGVDR3VzViTnNaVnY3ODFZS0UwZDlsNFpQbTFZV2NOUEh0ZDdzVHBsMjFxQ1VjdmZwaUdnWENhbXFobWU4cU1KeXV1ckNETEFzY0xaMUpoZHQyd0FhazBCVmlxRjdaMHYwQkxuNk00ZklIM0VWZ3NEcHdfeG5IX2pRSmdVNzkxU1hCMEpmR3hIbnVVOEhLOWpmZURPeW9XTVdVcmFPcGhVTQ?oc=5",
-      "sumber": "google_news_rss (Detak Banten)",
-      "published": "2020-04-21T07:00:00+00:00"
     },
     {
       "keyword": "pengadaan wearpack",
@@ -4288,15 +4189,6 @@
       "published": "2018-01-23T08:00:00+00:00"
     },
     {
-      "keyword": "pengadaan kain seragam",
-      "judul": "Waduh, Kain Seragam Gratis untuk Siswa di Gresik Molor Lagi!",
-      "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "sekolah",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSjVkeTBfLTBhem1yQWdaMlFkbU03VHpsRkV3N0ZkeWhOajJkOFdrMmoyV3hzR1FuLUt4TkJIRHFVX2RWdDNYY1FCRE8yeHdRR1NMUEJMYmFsOWwzbFlESFJONzF2NHVGNGpqYVo0VVZnUGNBNW5lWlRrWVItVG52enhLUFc1LUxlOG5r?oc=5",
-      "sumber": "google_news_rss (redaksi.duta.co)",
-      "published": "2017-10-24T07:00:00+00:00"
-    },
-    {
       "keyword": "pengadaan seragam PDH",
       "judul": "Hmmm, Anggaran 4,2 Miliar Untuk Seragam PNS di Pemkot Madiun",
       "instansi_terdeteksi": "Pemkot Madiun",
@@ -4361,12 +4253,12 @@
     },
     {
       "keyword": "pengadaan batik dinas",
-      "judul": "KASUS SERAGAM BATIK: Disdik Sukoharjo Diminta Transparan",
+      "judul": "ANGGOTA DPRD JATIM TOLAK PENGADAAN SERAGAM BATIK",
       "instansi_terdeteksi": null,
-      "jenis_klien_tebakan": "tidak_diketahui",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb3pJd2R2cnBJTEFjdmI3Z2FuT0hSQWtrNU14UnUwMGNnRlZENTNJcjc4WlBwQ0prN05LWjI3cDAwZTVtQTQxZFllOXZ6Wk95T2hOaXk2YWotQkpEMUtndlBMQmRzODJYWkwyM0trMWdIYXFHMUZ2Qlp0b0xfMGhyd25WZ1RkbnhBTnU0Q3NCdTTSAZYBQVVfeXFMTV9GOU5KQWZ1T3RyMmtiR2tPd3o4Tm5rVTlKMGYwYmJ1Ykh6YlctaUV3V0VLVU9mczhna3BFd2VOdVFCNExqTmlVcXNCV09FMGt3U2NKRTcybVR5R2YtX0pmUW5hVEpPcWNiWHBUR0xUQzV4QTZzbGVLcmdSd0N5a3BLV3NyT0tkMDY4RWx3czl3MkpGWTRB?oc=5",
-      "sumber": "google_news_rss (Espos Indonesia)",
-      "published": "2012-02-16T08:00:00+00:00"
+      "jenis_klien_tebakan": "pemerintah",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Qc0s4bDVYUFplNkVscDRJMEFMZWlBOXFHdmhjUzBIUm1UQTlGLWlSM0NNUnE3eXV2TkJwbUN0dlB2RlNuZl9fWHNsT25EMFpVWGNKaDZmcw?oc=5",
+      "sumber": "google_news_rss (Dinas Komunikasi dan Informatika Provinsi Jawa Timur)",
+      "published": "2014-09-17T07:00:00+00:00"
     }
   ]
 }

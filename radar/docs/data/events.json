@@ -1,8 +1,75 @@
 {
-  "generated_at": "2026-12-09T06:29:04.963670+00:00",
+  "generated_at": "2026-12-10T10:11:10.312963+00:00",
   "sumber_catatan": "Sinyal dari Google News RSS — bukan kalender event yang lengkap. Kontak diisi manual dari kanal kerjasama resmi penyelenggara.",
-  "errors": [],
+  "errors": [
+    "keyword 'jersey fun run': HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "nama_event": "Lampaui Target Peserta, Metland Run for Fun 2026 Seri 6 Hadirkan Konsep Vertical: Mall to Mall",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Fa0pqUlNnU3lZeDloX0thVm5WdDVBX3RiY1hXRkNNMW80TGFBT0RoRDFPNzc3dG1Mblg0TkpVdWRSRGltNUZSV0ttZ2NQejJvUXUtN21Ib2tmUEwzRGpwVFVTdWZ5ald5TFliTkE0MTZvNGh1ZTFLQmxKR3ctOE0?oc=5",
+      "sumber": "google_news_rss (Property & Bank)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-12-10T06:10:30+00:00"
+    },
+    {
+      "nama_event": "“Stop Bullying Mending Running”, Yamaha Gerakkan Anak Muda Bogor Lewat 5K Fun Run",
+      "tanggal": null,
+      "lokasi": "Bogor",
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHpsVnBfYU5BRnZud1M1LW13X1M0UmNrcTZpUjFrc1dpaVM0Zndtc3c3UW1DdUJXTXMzTnFUZUFtc2pyUWd0Tnk1LXNxTzVUNkVUeHhodDk5bFlNVWFYWUlteEU5SnFET0cwZWRpN2thNnVMb3p5Z0JmS0x5cDh2QkxyRXpKYTA4UlB0NEwzdlpkdkxBZU82OXY3MzU1c3c?oc=5",
+      "sumber": "google_news_rss (Aktual.com)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-12-10T01:46:43+00:00"
+    },
+    {
+      "nama_event": "Peserta Tembus 12.000, Metland Run for Fun Series 2026 Ditutup dengan Lari Vertikal: Mall to Mall",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONmVPQ3JTdnJiUXNRUzU3Z2Z2amJOdEU3QUNYajFsQWZCOUx3MHNnTmJqalpjQ2t1Z1NDaWVSN1B1NFFWdVRWek05ajN1a0NmQ3k4cEJGc014WV9rSlpnTmZlNEdyRFU5QVlBX3UzSUY0ZURnd1FHTmRqZlRtcE0tUE9md1AtWHc5enRzTDlYRlpRQmxZWFhwMFhLZw?oc=5",
+      "sumber": "google_news_rss (RealEstat.id)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-12-09T22:41:50+00:00"
+    },
+    {
+      "nama_event": "Metland Run for Fun 2026 Tembus 12.000 Peserta, Lampaui Target",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ3YxeFdqdDhYSzQ5TXVYLU9uMDlKdFk5U3hZU1B2azItZjJlaFJYc1JTd09kVnRBSUtXRlp2dTR6UDNKYzdreXJQdnU0RlpfOThvVHRYR0FtUnhKZm5KM3c0MUtBZjlNc1BBTlFIeDU4U3hNS3Vlb1BNWTBGaThBSzhIYkY5QlRVTGVKNHp3LVRKTWFR?oc=5",
+      "sumber": "google_news_rss (Indonesia Housing)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-12-09T11:42:45+00:00"
+    },
+    {
+      "nama_event": "Yamaha Grand Filano Hybrid Jadi Hadiah Utama Run The City Pontianak, Sopian Indar Apriadi Pemenang",
+      "tanggal": null,
+      "lokasi": "Pontianak",
+      "kategori": "lainnya",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa2Vsb3hsSmd0aHVxLWhnd2VESm9WdWhkaWtmLUhwc2RRZDNmY0JoeXFSVmgwbzRfMm9ZSEQ5b1lXM2ZfQy1ZTlp3U2M2X2NyRkpyY2l6WlRRekx1NzJBdlE1ZWlaWWxHaVAzWlV4X0ZlY3JtOG9HcVF0dENlNXVDZFdIQV9jT09wNkJ4SkloM3I1WEhRV2hoT053ckVvVk5JOFBhQUlkM0FMWklCSE5lNGtMMzdlS0JmSmZLWGt0bFhjZ1l5VncxQkIyTzZRRm9lZVJnUFFPNVVLMWdrRWRhaVJYRGc5UdIB6wFBVV95cUxPMWpxQ2RDREVBM1V2MGtwNTR2VXUxUTdPaHpVU2Q2QjE0MUlEeTllN1JkY3Y0dGR1RF9aeHZhNWlLQVJ3dF9qa21uREg2QXlPS1ppYWZVVEVWR2FGbUpyd0JMZ3hNZnFfd0hjMzAwcFVDZUVoT0JvV3pDdXd1ajMtdU1KbTVldEhlU3cyaVdCS1FobnUycGN0aGRyRjVINUViV1pLY25ucy1VTy02cVg2WVZMS0s4ZnlGSjFrT1dJR2pzd01kbUJWTEFfLUx4WmRJNDU3UUNDNER2S09qQ3ZXUVh6TnBHc3N6dHhR?oc=5",
+      "sumber": "google_news_rss (Pontianak Post)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-12-09T06:17:08+00:00"
+    },
     {
       "nama_event": "Peringati HUT ke-81 PGRI, Guru dan Warga Ikuti Jalan Sehat di Singkawang Utara",
       "tanggal": null,
@@ -17,13 +84,13 @@
       "published": "2026-12-09T05:41:37+00:00"
     },
     {
-      "nama_event": "Family Gathering Staff Forbis Hotel: Mempererat Silaturahmi. Halaman 1",
+      "nama_event": "Family Gathering Staff Forbis Hotel: Mempererat Silaturahmi. Halaman all",
       "tanggal": null,
       "lokasi": null,
       "kategori": "gathering",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXRTUVdMSWl5NWhRVWR2VnEtVjAwd1hrdVA2SjBZUkVpUUwyTjRfVEstdFVIZEZkRXQ5MzhYUm9jdGVRWFRWam9HNUVYSzZSRHQxd1d3N3NNX2FBV19mWnJaQXdlbFFxY0FVZlRzdWNKajRWUjB2cFUwZFMwWmVoRmwzSXJCeFdwVlR0QW82TzBXVmN1Mkh5MHZwemNlZ0lHNExWeWoxeFBxTGk4OTJESXlzNlBzc0hxUnJkZjBR?oc=5",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX21XYUUwaUFXN2xCR1JvcGkzS1JDWFg4bnVjaG52Vm9tSFd4ZzZpTWMtVEg0azVWMlZ6WWJXYTRGSjdYMGQzbDJ4OC1Wak94QzctZm92ZUlQenFLZHgzUUVoZE5FbjRhQks1VGdfTkFMMXB4cVQxS3VrcWpfZFFITVo5MzFycXlhLUFCM0RncDgyNVlZekNQdFROa0NQMWxNLWNXdl83UEhLRi03MWd0aFM3ekJqOFhqb005dTR4ekhZRUEzUVl0ZW5B?oc=5",
       "sumber": "google_news_rss (Kompasiana.com)",
       "segmen": "korporat",
       "keyword": "family gathering perusahaan",
@@ -69,19 +136,6 @@
       "published": "2026-12-08T08:36:16+00:00"
     },
     {
-      "nama_event": "Semarak HUT Ke-15 NasDem, Ratusan Peserta Meriahkan Serui Fun Bike 2026",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "hut",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0hJeFAtOGJObHh6bGFjU3h1OGFBSGFCOVFXdms3a05WakFfSWl4WXVpa19jelVCdUYwQXpkaThRYm5oWXBBejBqWnJNMER6Rl8zM1ZjMGNLVHlsdVlreFplWVgzdGU3aEtjRS1BT1ZHWnJDakkxT3RfaDVFTWtmUktwQ1pGdnpaSHYxSVRjZWFsTFNtRTlrSQ?oc=5",
-      "sumber": "google_news_rss (KabarPapua.co)",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-12-08T07:17:08+00:00"
-    },
-    {
       "nama_event": "Kong Sadiki jo ……. Family Day di Bandara Sam Ratulangi",
       "tanggal": null,
       "lokasi": null,
@@ -121,17 +175,17 @@
       "published": "2026-12-07T07:58:42+00:00"
     },
     {
-      "nama_event": "Wakil Wali Kota Herlina Ikuti Jalan Santai dalam Rangka HUT / Milad ke- 96 Jam'iyatul Washliyah",
+      "nama_event": "Tanpa Sekat dengan Warga, Prajurit Yonif TP 553/Vira Raksa Sakti Ikut Berlari 5K di Srigonco Fun Run 2026",
       "tanggal": null,
       "lokasi": null,
-      "kategori": "hut",
+      "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaE9fakVPQW1INGkzVEhVNzBnNXhoUmd5dW9XN0hCRDYyWm1ncWJHeWxlT1RoSHNJNWFnb2Jib01mTmZKSXBGVnF0YjhkTVliRU5YbC1BMmpRVG5ZUTNBWUZqR3BfdU5VcGNqZmIwblpocnJORDFUNmpQaVVEUmRtTWs1aXEzVVMtWVBpS0x1dkx2Qmh5Yy14c3EtRldwNDQ1eUtxV0hHS2QzQ3NVRVdGYUdrcU8tcENBS1ROeDMxNXFJZw?oc=5",
-      "sumber": "google_news_rss (Metro Rakyat News)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNE9TWDREd3RrdGxrR19JNlNtSTVOS09CejdOcTVNajA1MVAxMFV3aTVmQm9xUUI4LXZ0bmoxOXpMSThyS2R6Zk9zV2d6SnFXRjhZcWZEei1JbTNlTnFEemxLYnVnUGllN1V4cXgxRVB4Q19maGdjbDFrMTcwUkVDVkZUNWNQakpfZWVsXzM0NV9ZU3l2cmZta2s4Vks3QnV2ZkE?oc=5",
+      "sumber": "google_news_rss (malang-post.com)",
       "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-12-07T05:02:25+00:00"
+      "keyword": "fun run 2026",
+      "published": "2026-12-07T01:02:04+00:00"
     },
     {
       "nama_event": "Kemenkum Malut meriahkan Fun Run for Integrity rangkaian Hakordia 2026",
@@ -186,19 +240,6 @@
       "published": "2026-12-06T13:02:42+00:00"
     },
     {
-      "nama_event": "Wilio Family Fun Run 2026 Hadirkan Aktivitas Keluarga",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jTXdkRDJqMGl1OV9BUW9Gc2pKOXV3X3R4b3RKbmNibEdnajRuZHlEci1TMnlXUFl5Vml6S0dFME80SjloUGpwai1PYnl0cWxxRFZRc2J3?oc=5",
-      "sumber": "google_news_rss (Technologue ID)",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-12-06T13:00:59+00:00"
-    },
-    {
       "nama_event": "Jalan Sehat PGRI dalam Rangka Memperingati HUT ke-81 PGRI dan Hari Guru Nasional",
       "tanggal": null,
       "lokasi": null,
@@ -235,7 +276,7 @@
       "sumber": "google_news_rss (Tabengan Online)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
-      "published": "2026-12-06T07:53:44+00:00"
+      "published": "2026-12-06T07:52:56+00:00"
     },
     {
       "nama_event": "Bupati Wiyatno Bersama OPD Hadiri Jalan Sehat dan Senam Bersama HUT Ke-81 PU",
@@ -271,7 +312,7 @@
       "penyelenggara": null,
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdWpJSmlyWFZSbG5LbTdQcGJsakZERDkzZkdrQm1QTXNOMkFYc040aWw0djNTNVRCb2V0MU0tdS1hWTJReWdrOTg1cW1PUGItNVVDZ1IwcFhkT2VnX29TWHBuXzlhMGxzSjhIWl9vT2g0QnZuVmZDMko5ZDBvV2J2ZnNJV3VUOGNBYzI4YzluWXN2eVZxdG9iVXhFemFXUlNVcE1WNmQzNFBVNkluS1RLdzBUM3BzWVczaHo2cXNnUWJmRE0?oc=5",
-      "sumber": "google_news_rss (Polres Berau)",
+      "sumber": "google_news_rss (polresberau.com)",
       "segmen": "pemerintah_bumn",
       "keyword": "jalan sehat HUT",
       "published": "2026-12-06T06:06:38+00:00"
@@ -283,7 +324,7 @@
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYldyUXN6WEF6Q3Rodm1xV2tYZ1NZSkdjLVZHczV1bzEyZW5tSlpfRFVuaUd1bG1CSzBvWjVJSUk4QmJraF9UOWJEMnVSdkRWZmFDSkZJNEhvXzd0U0poeGxfdVdaN3RKMFotNjFtQXpRdE9pZlRVRGNaUGJPcGRwWlhOTVRxOWpGTVNkNm9ZRHNfQmdxT3NrR1Q1MWFqRWdQZE1pcEtCdjJkSkNxR254cWtOYWRzU2VZTFJ3OHlWRQ?oc=5",
+      "link_resmi": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnhYQU5rOS1ZVWxLa0kwR3dzdmhxeWVwYVZfZUMtaXN0NzVQdkZtRkNmcjFnTHh1VGFDVHZYRGJkY3F2cWM4V1J0WHVGc3BFWHhjb0piXzNReGJzajZLdWFPQzktcVpyeXBxdXMyS3QzR1VoZW1peEZWSFZBZG1jTE1vdGtCekpSZldLeUlqX1MzVW01SzQ2RWt2SzV1b3M?oc=5",
       "sumber": "google_news_rss (Kompas.id)",
       "segmen": "komunitas",
       "keyword": "fun run 2026",
@@ -342,19 +383,6 @@
       "published": "2026-12-06T02:20:06+00:00"
     },
     {
-      "nama_event": "Ratusan Guru SD di Kecamatan Ciputat Ikuti Gerak Jalan HUT PGRI dan HGN 2026",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "hut",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVFpbWpnZ2tWR2pvR3lZaGxGZXU1ZjZGOGtzUUs3ck9TemtzamxNWmNvRnJrVDJRWXVZM1k5dFAzODUxTjFZcEJQT01WSUx1a3MxVVF3RHI2V0VmenhqaWxKQXRvZzgtOGFuYV9FcVZRWlpUNTlrVEYtV2VhRjloVFgwZTdiRTJCMHNoYjEzYm1qQzhXaXJHUkExQzktR1JMa3RuTHU2dFJkM3RmcU9tbA?oc=5",
-      "sumber": "google_news_rss (Antarwaktu.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-12-06T01:50:47+00:00"
-    },
-    {
       "nama_event": "Wilio Perkuat Kedekatan dengan Keluarga lewat Family Fun Run 2026",
       "tanggal": null,
       "lokasi": null,
@@ -366,32 +394,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
       "published": "2026-12-05T12:00:00+00:00"
-    },
-    {
-      "nama_event": "Tutup Rangkaian HUT ke-81 PGRI, Ribuan Guru di Kota Cirebon Ikuti Fun Run hingga Senam Bersama di Kawasan Bima",
-      "tanggal": null,
-      "lokasi": "Cirebon",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3d4WkFROTJhbHNUMnBCMnpOaU5fNTZQU1FZVFNvaTlhUEhhNXI5cmRTUXY3MHhZMnB1WVZtTFp2REc0d3ZRZ2JpaVI5WndnYkIzeG1ISmx5bjlxQU9YcG53V2FlMkhYU042MFZkc3d1MjZxMFdtVmpvdDlESTVhY0h6Z25CUVluS1dYc2VBU05sdHdhbGw4bE91YzhrM1NrSFY1UmttN2NjejJvekQ5UFVGczJGcWJTRHh4N005ZWR4NGJYcWp1UXRUUEtqaW8?oc=5",
-      "sumber": "google_news_rss (About Cirebon)",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-12-05T11:58:44+00:00"
-    },
-    {
-      "nama_event": "Wilio Family Fun Run 2026 Hadirkan Keseruan Aktivitas Keluarga di TMII",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFhEeTVOY2xyOENZVlJYVWo0Y3pwcW9NM2RDYlZVa0tSSGZZRXRXdDRiWFlQaGR2aG1QQy1UZUFwYmYybWpnRVEtYU9Kd052cll0NVE0Q2VrMmFwWlpFaEdvbXJhSDdFSGw2bnphbnpHYS0tVGE3T09tOEtWQ1QxaVlFTVdxMFBCMjdqQXUwS1gybDd4VEkxUGlpcWY2aEIyUzlqTnR3NGhLWTU4anc?oc=5",
-      "sumber": "google_news_rss (Industry.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-12-05T11:36:00+00:00"
     },
     {
       "nama_event": "Ribuan Guru Meriahkan Jalan Sehat HUT PGRI ke-81 dan HGN 2026: Pemkab Indramayu Tekankan Pencegahan Bullying",
@@ -420,17 +422,17 @@
       "published": "2026-12-05T09:59:00+00:00"
     },
     {
-      "nama_event": "Wilio Ajak Keluarga Bangun Gaya Hidup Aktif Lewat Fun Run 2026",
+      "nama_event": "Ribuan Guru Meriahkan Jalan Sehat HUT Ke-81 PGRI Dan Hari Guru Nasional 2026 di Indramayu",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wNGFyNmtjcFRHVmN0RHE0LU5MbVhwcHU2UkxWaG5CcUVaV1lnWHlHR0VScVUtdHdySHhIczlUaUxHQ181NUgtcEhKQ1NoRUJWaE53aDNWa2c5NXVfQy10LWI0aUJLZw?oc=5",
-      "sumber": "google_news_rss (www.suaralandak.co.id)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTE9YUDlpc3J0UGJMMXpKY3hMc21GbEFBOXppNmxaNm83cUxNWFVaaTJIV0pzZjRZX2tfcXFpUWxmNlEtUUUtRFdWN0lfaUJXUGpERzg1T3ZrRXRFRTczRFRsMjdKRGh4aENGWUNqMzh5RmxvQ054em94YXVVWkxibjFGMzZtVUhUU2xBcXBYbG5MSGFGdEN0aEN1eXl5Z2kyWGhlc2wyNFhpQWNmYm43S2ZQNWktRTdpMzFfNkhsT3lvQQ?oc=5",
+      "sumber": "google_news_rss (Media Suara Mabes)",
       "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-12-05T08:03:56+00:00"
+      "keyword": "jalan sehat HUT",
+      "published": "2026-12-05T08:00:00+00:00"
     },
     {
       "nama_event": "Satukan 1.500 Karyawan di Malino, FIFGROUP Sulselbar Perkuat Semangat One Family",
@@ -444,19 +446,6 @@
       "segmen": "korporat",
       "keyword": "family day perusahaan",
       "published": "2026-12-05T07:45:40+00:00"
-    },
-    {
-      "nama_event": "Tumbuhkan Gaya Hidup Aktif Sejak Dini, Wilio Run 2026 Digelar Lebih Meriah",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONHJxQ3FOblFELXBGcUsxWlZjaWV6ZFdwOEZSeC1NQU9LZ3BvQTduTnZ4djNoMDBhSTlhR1RjNDFST0xxaVM1Sy1nYUkxTHBTSmt3SWw3RFNPYWtNVVp4WGFhSGtrT2ItVnhtb3FuRXQ3Wk9KVGxhR0pnZ1d4OWlnUDhnbFBEaF9DRlZ2VjBScGc2MkxLNFE1eWVodXhFNXZuWnEtNkpB?oc=5",
-      "sumber": "google_news_rss (MIX Marcomm)",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-12-05T07:39:00+00:00"
     },
     {
       "nama_event": "Jadwal Event Lari di Jawa Tengah Desember 2026: Daftar Lokasi, Kategori, dan Biaya",
@@ -498,19 +487,6 @@
       "published": "2026-12-04T06:25:49+00:00"
     },
     {
-      "nama_event": "Daryoso Bawa Pulang Hadiah Utama Satu Unit Sepeda Motor di Jalan Sehat HUT ke-55 KORPRI, Wali Kota Tegal Apresiasi Dedikasi ASN dan Keluarga – wartabahari.com",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbk9MMXZOS2NtZWhYNmNoWTgzdFhRWnZ2bGZCTVFNOTlIQWwyN0laR3R5MG1WZkVMdjZCQjBSbTJWeVBmVWloYkp5SXk2Z2ZPRHkta1V4WS1UanBmNXdpYTRlMWo4a0dZeUNJWXcyYV9tVHZZMnc2dkYyQWpvV2EtS0dSampRZ2QzNDBtQ3JyMzNEUDhJTmRyQVREMS12ZFkzMGM0T2xERHRTZVJaWEdQbTlHQ3EtcWxuVkRYY09WTDM4RGJncVdCV3dkUHE?oc=5",
-      "sumber": "google_news_rss (wartabahari.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-12-04T03:32:50+00:00"
-    },
-    {
       "nama_event": "16 Event Lari di Jogja Desember 2026: Jadwal, Lokasi, Kategori, dan Harga Tiket",
       "tanggal": null,
       "lokasi": "Jogja",
@@ -522,45 +498,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-12-04T02:49:22+00:00"
-    },
-    {
-      "nama_event": "Meriahkan HUT ke-27 DWP, Pemkot Banjarbaru Gelar Senam dan Jalan Sehat",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": "Pemkot Banjarbaru",
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYUNnSEF3SnFCc1ZCby1icFluMkFsNzB6SURUUEVobGlFRFR2MjZYQmJUUmZNUzZOVFVwYmNIX25SeFpxeW5MWTRLV2xBM1hHdTFWWDdNYVVIQ2xlbmxkU05fSElBWUQzM0FNb1FneVcwM2dTQmhVa3FtQTc4NXAwdXRiYzE0VnY1ZTNHd2pldThrbnNUVkdaZi1Xcm00RXQyeUx5OWRkQl9KNk1iVFU1TDFBUEVvUGNRZjVDRlJibw?oc=5",
-      "sumber": "google_news_rss (Media Center Banjarbaru)",
-      "segmen": "pemerintah_bumn",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-12-04T01:28:56+00:00"
-    },
-    {
-      "nama_event": "Sehati Fun Run 12 Desember di Maranatha KBP, Daftar Rp150 Ribu Dapat Jersey dan Medali",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WR0ltTTgwLUhYUy1UalR3d3k1V3hJQWNHckNhWjlCVmdsei1HYjFfZjR4eHhZNXZYQmN3QmYzVHJKM3JIWmJZSW5QZjlpSFoyRzdsS0xHYWhtTXhiVzV5cTh0SE1McjJOVkJmMURqXzN6R2N5UGc?oc=5",
-      "sumber": "google_news_rss (infobdg.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-12-03T19:04:15+00:00"
-    },
-    {
-      "nama_event": "Yayasan ARA dan Koperasi AKA Gelar Gathering di Yogyakarta, Berangkatkan 55 Karyawan dan Konsumen",
-      "tanggal": null,
-      "lokasi": "Yogyakarta",
-      "kategori": "gathering",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ0MyTDNUNDdtYTR0TGstbVRITWlOUzJXYTVfNXZNZUlxanB6bG9PWW5EbmNZZWhSNVNXYXMyVFRjOUNOay04SW11Rkg3SjZ4RGpQaF95X3pvcEZUYjhTWjF2LXhiclFfSGNPYVJlVjg3X0tEeGhnbERfY2FJT0pVOGk3UjJXSDQxNEoxVnNwR1pkVUtsRDV0N0R0NmdFMV9sU2ZheDBKaHVreW9OT1IzZm1nNm1fcXNoZ3RoZHJ1VQ?oc=5",
-      "sumber": "google_news_rss (About Semarang)",
-      "segmen": "korporat",
-      "keyword": "gathering karyawan",
-      "published": "2026-12-03T16:49:37+00:00"
     },
     {
       "nama_event": "ChocoTrail di Hardricourt: pendaftaran ditutup, tidak ada nomor dada yang tersedia di lokasi",
@@ -576,6 +513,19 @@
       "published": "2026-12-03T09:18:00+00:00"
     },
     {
+      "nama_event": "Perkuat Soliditas Pendidik, Guru dan Tendik MTsN 4 Bungo Meriahkan Jalan Sehat HUT PGRI ke-81",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlZuZkxzUGtacmtZSXY4QnAxZzhCbktTVmdDMkpTMENxTThlQ0NySFgzbzAtRlJiOTVCWUNVY0dJRWF0R1lrekpSTEszTW1uXzdhVGd1WDZoaXQwTXByLVJuNFc2WElOUzFIZFFEVlo2V3Jfck94V19LTEpUZjJNdlVadjZsN21rb3JuR2t5MHdIQ20tZ3NETER2c2hteGFlakZseld3UkhudFlwcDFBdzItc0dQdU1DUVNPS1I1NGFTVE1oRFJDSnJnZ3RrXzR4X3JB?oc=5",
+      "sumber": "google_news_rss (MAN 3 Bungo)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-12-03T07:35:55+00:00"
+    },
+    {
       "nama_event": "Semarak Akhir Tahun, Ini Daftar Event Unggulan di Jawa Barat Desember 2026",
       "tanggal": null,
       "lokasi": null,
@@ -587,19 +537,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
       "published": "2026-12-01T03:10:34+00:00"
-    },
-    {
-      "nama_event": "Dari Jeep Merapi Hingga Gala Dinner, Ini Panduan 3 Hari 2 Malam Gathering Perusahaan di Jogja!",
-      "tanggal": null,
-      "lokasi": "Jogja",
-      "kategori": "gathering",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdjhXNjFTZDhlOUVETktoV2swQ3ZMdndJVktSU1Y0Rjk4RlNNNWY4ak9MUS1Ubml2cW9uSkFFWmVzOEZPeEhKTE5mcDZiNk5FdS1WOHQyUGVfS0NJZEtpWG9lSGdLUG9MbVJtMm9LUEVKNVliSXA3YkF6TDkxY1lKcnBCSmdNNTgyS0FyWmFfb1pTVmp2cDE0bGVzUV8tLXNLZHNKNFNoMV9uTFlIb2FWWndWNk05VEU?oc=5",
-      "sumber": "google_news_rss (Beritalima.com)",
-      "segmen": "korporat",
-      "keyword": "gathering karyawan",
-      "published": "2026-12-01T02:47:00+00:00"
     },
     {
       "nama_event": "Wakil Bupati Muba Semarakkan Sungai Lilin Color Fun Run 2026, Ajak Masyarakat Budayakan Hidup Sehat",
@@ -626,6 +563,19 @@
       "segmen": "pemerintah_bumn",
       "keyword": "jalan sehat HUT",
       "published": "2026-11-30T09:15:02+00:00"
+    },
+    {
+      "nama_event": "Lepas Jalan Sehat HUT ke-109 RSUD dr. Iskak, Plt. Bupati Tulungagung Luncurkan Logo Baru dan Resmikan Ruang Bougenvil",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU1BMYlJqLVAwbTNmQ3JDVjB1Z2hsamhrNFg2N2RrWFQwY3E1dWJia0MwX0wyZmZPTGVTSnN6MXpYVWxQTHJhZlJtTTFBQWFnSHB0ZlNiNU8wdlBILU1vYk1Qa0lCMl9PRGd6djlaMkVzWjFwR3FiTHhOQ0J0TzlGZHVtaE9KT3RubzVWQ0pNaTNLajVlUGJCemNFQ0pOZmlWRGNlR3M0Y1kyQWhjYUNqeUZ4RFgzRGVqelY1d1RjQkx4U28yQWVxRTFMMG9CU3NuVjZySWFEMERlM1pnN1F3Q2d0SmdzSW01cjYtUg?oc=5",
+      "sumber": "google_news_rss (Portal Tulungagung)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-11-30T08:00:00+00:00"
     },
     {
       "nama_event": "Jalan Sehat HUT ke-55 Korpri di Sambas Pererat Silaturahmi Aparatur dan Masyarakat Daerah Setempat",
@@ -680,6 +630,19 @@
       "published": "2026-11-29T08:20:00+00:00"
     },
     {
+      "nama_event": "Semarak Hari HAM Sedunia ke-78, Fun Run 2026 Ajak Masyarakat Junjung Tinggi Kesetaraan dan Keberagaman",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd1VuSUVPNENIR2NSZXlPQlJVNk1pZFpmcFQtakUxTXRhZ1Zua0V5VF83Wk0xT25leTMwMUV4dVY3MUhWYzRydFhHSmVmeW1lWExHV3RWMlQxMnEtSnR1MWtMdTIxWEZvOUhra2RuelJUZUVhamI1V2hoVXJtOXRwRVBVRGNvUnNtd1BQZDBaZFdlOTNTTno0Wlltcmc1TUhjb2IzdHN6Vzc1LTZBdTRJZXNUWlRGYU1HTTBIUks1azViMXdVbHI1ODlwTmdkTWFnZUhEQUVQel9scjRJYWZEbTdVcndRVFlvc2c?oc=5",
+      "sumber": "google_news_rss (Kementerian Koordinator Bidang Hukum, HAM, Imigrasi dan Pemasyarakatan)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-11-29T08:00:00+00:00"
+    },
+    {
       "nama_event": "Peserta Jalan Sehat HUT Korpri di Jateng Raih Hadiah Paket Umrah",
       "tanggal": null,
       "lokasi": null,
@@ -732,6 +695,19 @@
       "published": "2026-11-27T08:00:00+00:00"
     },
     {
+      "nama_event": "Ribuan Warga Ramaikan Jalan Sehat HUT Korpri dan PGRI di Gemolong",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUhST2pDbW00enJsZEJ6NE5SX056ZXR6OHJwMFgzT1hlZGl2SkJRUEh1ODFKNGxld2dEV0RzcmlZbmlLbkZuMkplY1l1NUtCS0wtSE9mRmlHWnFtRF9PS0ZFZUxYakFNd1N3WEZsV3ZmUnFJUEpHd2g3bVlNU1ZLMzY5OWthakVwUG85cm1BbkpNMWJia1VtVzVaejg5XzDSAaQBQVVfeXFMTUZPc3pEX0VHNTF4WU9zZXR5akNnVjBjNXRocG5tbmlYQVVaYTlQUGl2N0wxMy1iVk9mSkhPM3NGT3dyN2hLZ0xUUEdPdjQwY0kyYlV2S1VWam52UzA1RnIwUjNMcmxnVDZjV0c3SExUeG1FazBTT3l2S05kQXpnYng3RkVRRWFXdFU1SWlFbUZ2WmxhTWdoSzBXazBDbzRTVGtqR2I?oc=5",
+      "sumber": "google_news_rss (Espos.id)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-11-27T08:00:00+00:00"
+    },
+    {
       "nama_event": "Portal Demak - Berita",
       "tanggal": null,
       "lokasi": null,
@@ -745,30 +721,17 @@
       "published": "2026-11-27T06:15:00+00:00"
     },
     {
-      "nama_event": "Ribuan Warga Ramaikan Jalan Sehat HUT Korpri dan PGRI di Gemolong",
+      "nama_event": "Jalan Sehat HUT KORPRI ke-55, Kang Suyat Titip Pesan untuk ASN Magetan",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUhST2pDbW00enJsZEJ6NE5SX056ZXR6OHJwMFgzT1hlZGl2SkJRUEh1ODFKNGxld2dEV0RzcmlZbmlLbkZuMkplY1l1NUtCS0wtSE9mRmlHWnFtRF9PS0ZFZUxYakFNd1N3WEZsV3ZmUnFJUEpHd2g3bVlNU1ZLMzY5OWthakVwUG85cm1BbkpNMWJia1VtVzVaejg5XzDSAaQBQVVfeXFMTUZPc3pEX0VHNTF4WU9zZXR5akNnVjBjNXRocG5tbmlYQVVaYTlQUGl2N0wxMy1iVk9mSkhPM3NGT3dyN2hLZ0xUUEdPdjQwY0kyYlV2S1VWam52UzA1RnIwUjNMcmxnVDZjV0c3SExUeG1FazBTT3l2S05kQXpnYng3RkVRRWFXdFU1SWlFbUZ2WmxhTWdoSzBXazBDbzRTVGtqR2I?oc=5",
-      "sumber": "google_news_rss (Espos.id)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcEZsaEZlSFB3Qm9NRnVWSnVoT3IyUXJOT0tIRUlZY1RTenlFbmN2RDNrSG0wQk5yUmdyWldBeG54b3gtN0pOY0tfZjhBbW5JY1poVDE1V21Fcnp4SnBjc0FHNjQtZ1pTdVlibnlRMnhMWTVJNTFkbVI2dmxqemJZXzk4clZKUWVTbVVKdFhKQTY4RzZ6NFpV?oc=5",
+      "sumber": "google_news_rss (https://magetan.go.id/)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
-      "published": "2026-11-27T01:25:00+00:00"
-    },
-    {
-      "nama_event": "Berhadiah 1 Unit Sepeda Motor, Golkar Ambon Siap Gelar Fun Run 6,2 Km",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWG52NG1vYi1BeHZrTDNEY25pYnd5bWFfTzBCTldURzAzbmtmWm1UTEdLajVKWll5aHV6Uk5VOUFRYmJrSkxPUjRyd3hoWUp5RjM0aUpncnpqMzNWM1dUbFk1RnBVU05oQVJHMkc5V1pGNXFEWTlSYVZWRTgxSF9oRFB0T2NZdXJYeVVwb0lrMEZ0TFFvU1dBMQ?oc=5",
-      "sumber": "google_news_rss (BeritaBeta)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-11-26T10:53:48+00:00"
+      "published": "2026-11-27T05:24:00+00:00"
     },
     {
       "nama_event": "Jalan Sehat Sambut HUT KORPRI ke-55 Tahun 2026 Kabupaten Demak",
@@ -782,6 +745,19 @@
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-11-26T08:57:42+00:00"
+    },
+    {
+      "nama_event": "Perkuat Sinergitas dengan Dunia Pendidikan, Polsek Dukupuntang Amankan dan Ikuti Jalan Sehat HUT Ke-81 PGRI",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLUY4WlYwQU1vcjRNdm5KenNyb3J5VHh3SlREcFY5T3lBazZab0J3TVVEMENoNkN0enFuRzBQU0xwYVNyak5xSXpDQzVWeVN2RnNrRXluVWxlTFkxVHlqa0M4Zkd4WVg4VF9kUkZBTGlRRWRyNmRDbXY1UlFNSW9qTUdJX19Td25mUDhWN3Nzb3E4NnFoZjROU3BwNUxIeDR3ZVpUOXc3VWRMNW81YzVleEYwNERTRmdJNmctUE4yd0ZxdUZPTkhBTnpuaDZGaFhXUVJLbVp2cHBvdTdxTXZKazVB?oc=5",
+      "sumber": "google_news_rss (Polres Cirebon)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-11-24T08:00:58+00:00"
     },
     {
       "nama_event": "Plt. Bupati Pekalongan Ikuti Fun Run Hari Guru Nasional 2026, Gaungkan Deklarasi Sekolah Aman dan Ny",
@@ -823,17 +799,17 @@
       "published": "2026-11-24T08:00:00+00:00"
     },
     {
-      "nama_event": "Fun Run GAPKI Kaltara 2026 Dibanjiri Peserta, Gubernur Apresiasi Antusiasme Warga",
+      "nama_event": "Bank Jateng KC Jepara Ajak Masyarakat Sambut Ukir Run 2026 Lewat Fun Run",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
-      "penyelenggara": null,
+      "penyelenggara": "Bank Jateng",
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGJpQ1Itd3BkWHg4V3NsNW9DVmJxZUIxZnkyYlJQSkpjZ0ZXc29zczF2RGtxb0h0RU52YUl5c0xVYjVyVHh2ZFpldm5ENjRpVVctbkNVU3RXNnNtS2V2ZndKUl9HendqaXQycWVsYmpMNHN5d0w1X3pOTFFKX1h2OEtLaUVpYkJBTXBpc0c0MkttWldxM0xwdElTQWtTUQ?oc=5",
-      "sumber": "google_news_rss (Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI))",
-      "segmen": "tidak_diketahui",
+      "link_resmi": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkxGdE1YWUIwa25ob0ZYTHpDVlBjZnlVdnoxZDBXOEZhNzdkT1ZGSWtBcUhhNTVkaFJIalEwQ3VfYmh4TWlxZUxXMy1JSTFqMURGb1h0bzJlRkVPOGpTdDBPeXJ4dUU1XzJvWmdlcGtFWnRuWm1lV1QtUGZFVXFweXN1UzdfRktqSUQwa2twY1lRdXJveGNlT3dIcTFRYmtOcFc5S0UxOA?oc=5",
+      "sumber": "google_news_rss (BeritaJateng.id)",
+      "segmen": "korporat",
       "keyword": "fun run 2026",
-      "published": "2026-11-24T02:00:00+00:00"
+      "published": "2026-11-23T12:35:17+00:00"
     },
     {
       "nama_event": "SMARTFREN Fun Run Batam 2026, Hadirkan Pengalaman Unlimited 5G",
@@ -953,14 +929,14 @@
       "published": "2026-11-22T08:00:00+00:00"
     },
     {
-      "nama_event": "Garut Regent Opens Brata Fun Trail Run 2026 to Commemorate Brimob's 81st Anniversary",
+      "nama_event": "Rakercab GAPKI Kaltara 2026: Perkuat Konsolidasi, Kenalkan Sawit lewat Fun Run",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmRjVlp1TzZHN3pmTUJlcmtTTWNRdkptcExjQUF4WldKcThqRzRJSkVJcmhuUUZBVjVKYnZLLVlfWXltRWxYOVFUUnRsOWxjRDZkTGFZQkdYZnNPWEJZOExWU2IwemVhWnY0TzRZaFNmU3RGTzQydGNMNFBxYkNOMXM2bVl0dFZDX1V3eTl4UEY3dXFPSXVfUTVEODVRTmNUMzA4Umg3RVBBTlYtLXFCbHBjbzkzeHc?oc=5",
-      "sumber": "google_news_rss (Jabarprov)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQU52LXNPSkhNRl9fVWREUkFLTUlqVGdPV2dOS0M2dHI1Yl9sWEhuZHQwTmdpZzFSdDBBd09Yel9fUnFUN3hEdUQ1dzVhSXFieHlYQzZhNFRNb0otdTM3RFFxSC1CUl9EQmt0cUp4MkxublRZbkstdlp3dHI5ZjNlVERn?oc=5",
+      "sumber": "google_news_rss (Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI))",
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
       "published": "2026-11-22T08:00:00+00:00"
@@ -1083,19 +1059,6 @@
       "published": "2026-11-22T07:15:15+00:00"
     },
     {
-      "nama_event": "Rakercab GAPKI Kaltara 2026: Perkuat Konsolidasi, Kenalkan Sawit lewat Fun Run",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQU52LXNPSkhNRl9fVWREUkFLTUlqVGdPV2dOS0M2dHI1Yl9sWEhuZHQwTmdpZzFSdDBBd09Yel9fUnFUN3hEdUQ1dzVhSXFieHlYQzZhNFRNb0otdTM3RFFxSC1CUl9EQmt0cUp4MkxublRZbkstdlp3dHI5ZjNlVERn?oc=5",
-      "sumber": "google_news_rss (Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI))",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-11-22T02:00:00+00:00"
-    },
-    {
       "nama_event": "Panitia HUT ke-20 Koran Kaltim Pastikan Kupon Jalan Sehat Masih Tersedia di Lokasi Acara",
       "tanggal": null,
       "lokasi": null,
@@ -1107,19 +1070,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-11-21T11:19:14+00:00"
-    },
-    {
-      "nama_event": "Jalan Sehat Berhadiah Peringati HUT PGRI dan HGN 2026",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzRhTTRZWFF1V2dfNC10bUNnTE1kU29FZGFJdk5GWTdvaXNraS02bUhNM2pfNWkxY3hMMW5wY3N1clg4V1d0Vm5NT3Y0WmZXcG1vNW1icU4wSm9qUUJxUEtTQW1JbnlJaFBDeW5CQmtFUE42MjBRUURiMkZjYVVaMjl1MVhOZlI1cVkzQQ?oc=5",
-      "sumber": "google_news_rss (Metro Kalsel)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-11-21T08:46:00+00:00"
     },
     {
       "nama_event": "Buka Jalan Santai HUT ke-55 KORPRI, Sri Wahyuni Ajak Generasi Muda Terapkan Pola Hidup Sehat",
@@ -1148,19 +1098,6 @@
       "published": "2026-11-21T08:00:00+00:00"
     },
     {
-      "nama_event": "MERAH MUDA FEST FUN RUN 5K MASOHI DISERBU RIBUAN PESERTA, BUPATI MALTENG LEPAS PESERTA",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZzFUYXNBVjRSSVBwNl9BWEEtZldiYlRQZnZLTFlGa1ItS0pxTkdITEZTRHUwNnRqdUxKZVpoMzYwQW9LU0licjBybU0wUXdpM2pmVnZRYi1RYjNFSkV1QklhQlhXd05wbWs1MFR1aGt1WWI1a003Z24tTmFFVF9SaGZ2d1ZRUHkxR21KRnIwUnp1OFZSUXkzcWdRWHJBUndwTnctTER2ZHZqWEJHWHBEQVM3Qjg1eUE?oc=5",
-      "sumber": "google_news_rss (Mapikor-News.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-11-21T08:00:00+00:00"
-    },
-    {
       "nama_event": "Ratusan Peserta Meriahkan Jalan Sehat HUT ke-55 Korpri di Samarinda",
       "tanggal": null,
       "lokasi": null,
@@ -1169,6 +1106,19 @@
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOajFTVWM1MmUzTHZUQUtvOGN3a0F6Tk56OG9jU0dBSTlTZ2lwaERjYng4M3UtTWFrc255MERDVW10OTR6aTNGMlRuYjJVQW1EcXA0dl84dXlVb3F0UXhkN1M4TXRnNEVPSDBvWU1wWG5vemdGQnpNYk13N290c3dURVhUSXk2VUdXTFBHVEVwanlrdERkRXp0SVBpMXlsWk0xel9CM1JGeDJ1M1FweW00?oc=5",
       "sumber": "google_news_rss (Dinas Komunikasi dan Informatika Provinsi Kalimantan Timur)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-11-21T08:00:00+00:00"
+    },
+    {
+      "nama_event": "Semarak HUT ke-55 KORPRI, Gubernur Agustiar Sabran Jalan Sehat dan Senam Bersama Ribuan ASN dan Masyarakat Kalteng",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLU5obVh2WWN1U21qMV93V0x6SnZ5UzVzWGF5SXVmb3VmYnNES0o3Q05mZEs3bGVFUFRGOFJLdTZFbVFSUDBWRkFBQXM1ZG9NZmwxazFLazdQUnhqZ0libUdXVjFFUk00cDZxRmlmSklPOWVmdW5ETThGakJZaUpHcnBSMzk1SzlPQTdyZy1ONFJOcjYzeWJycXhaV29XUjdicXNzNkVhTUgwOEVZUU5aVFlpOVdham9VclR0TTZBSk4xWlNqaHFUSmRmY1FiOHhnb05HTjZmYnVqVE1zRnpQbHpaaW82SGdXN2FONGQ5aw?oc=5",
+      "sumber": "google_news_rss (Sekretariat Daerah Provinsi Kalimantan Tengah)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-11-21T08:00:00+00:00"
@@ -1200,14 +1150,14 @@
       "published": "2026-11-21T08:00:00+00:00"
     },
     {
-      "nama_event": "Persiapan HUT ke-20 Koran Kaltim Sudah 90 Persen, Wagub Kaltim Seno Aji Bakal Lepas Peserta Jalan Sehat",
+      "nama_event": "Jalan Sehat Berhadiah Peringati HUT PGRI dan HGN 2026",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMkJ4RGlFU016TUllVWFMVllHZllXdnJfTUxRZVdXbkJHY3hYbXVRdUNFaTVjR3FRV1RHVF9kaGcxYjNYbExIbU5NQ1Z2QkkwVW1MM3ZGdUoycnp1bld5NlVYNW5YVGdnc2xHejFVQko5dlJOeV9kVGFSazJMYm1wLWlKRWd4N2I5Z2wzQTBIVGlBd09vcW5WU2ZtWVVQN1BIem1EakMwZ1pGdFZRYnVNY2ViT2xGSWY4ZC1GZFFocDZTQ0VVYVNZU0k5WExSRnRfRzlidVdadWFKYmpTd3JXcnBiejhhWGkwcUdr?oc=5",
-      "sumber": "google_news_rss (Korankaltim.com)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzRhTTRZWFF1V2dfNC10bUNnTE1kU29FZGFJdk5GWTdvaXNraS02bUhNM2pfNWkxY3hMMW5wY3N1clg4V1d0Vm5NT3Y0WmZXcG1vNW1icU4wSm9qUUJxUEtTQW1JbnlJaFBDeW5CQmtFUE42MjBRUURiMkZjYVVaMjl1MVhOZlI1cVkzQQ?oc=5",
+      "sumber": "google_news_rss (Metro Kalsel)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-11-21T08:00:00+00:00"
@@ -1252,19 +1202,6 @@
       "published": "2026-11-20T08:00:00+00:00"
     },
     {
-      "nama_event": "Jalan Sehat dan Senam Bersama HUT ke-55 KORPRI, Gubernur Agustiar Sabran Ajak ASN dan Masyarakat Perkuat Kebersamaan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdmlDY1JhbTlKeWliRk1famFzdlVTWjdMaWpEMy1rbXVOdjJsc2o4REEzaGNKbFZxMEVlYVM3Q0w5MzRSd1M3cnIzWGxvLXpmSkJHLUgycEttN29SaXlZd2dOT0NHWW9YYUgteWNJc0x1MDBwQW5qVG5lalBXaWtlM2NaYWZnbzcxVDhQZ0I5eGlub1dIWmtYOFNnR1NFNllGdXM0MHZERVA1MlloWlhPNm5hMmFTR3I3LUQ0WTlzZXdwaDNKNmZrMzJDWWlFYTFtVHdBWUEtaEJSenppTFZvRFQwdXl4UXVqT2I0MkRjRkY?oc=5",
-      "sumber": "google_news_rss (mmckalteng)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-11-20T08:00:00+00:00"
-    },
-    {
       "nama_event": "Lepas Jalan Sehat HUT Korpri dan PGRI, Suyono Tekankan Pentingnya Pengabdian",
       "tanggal": null,
       "lokasi": null,
@@ -1273,6 +1210,19 @@
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHlLeE5VODZWeWZtWDkydzhncUZDUzZKWW92aE0zZWVPNDJJd1JLcURTOUE5ME82UXhKWTJGbG5NWXRzZGFVQ2xwLUVBS2ZSc0pqNkFIRXhQZnJhQWJRazNscUkwdFNtMF8xaElqaTVRZ1FmR2dZdVk0TjVJT1Q3RWxyUlJ4YXlEczRST0hoNm9uRnNNSUwwNU4xenV6a1U5Rm5Nd1BrUi1aY0RaeEVmbUFVcU9tdGx1eDdN?oc=5",
       "sumber": "google_news_rss (Pemerintah Kabupaten Batang)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-11-20T08:00:00+00:00"
+    },
+    {
+      "nama_event": "Jalan Sehat dan Senam Bersama HUT ke-55 KORPRI, Gubernur Agustiar Sabran Ajak ASN dan Masyarakat Perkuat Kebersamaan",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdmlDY1JhbTlKeWliRk1famFzdlVTWjdMaWpEMy1rbXVOdjJsc2o4REEzaGNKbFZxMEVlYVM3Q0w5MzRSd1M3cnIzWGxvLXpmSkJHLUgycEttN29SaXlZd2dOT0NHWW9YYUgteWNJc0x1MDBwQW5qVG5lalBXaWtlM2NaYWZnbzcxVDhQZ0I5eGlub1dIWmtYOFNnR1NFNllGdXM0MHZERVA1MlloWlhPNm5hMmFTR3I3LUQ0WTlzZXdwaDNKNmZrMzJDWWlFYTFtVHdBWUEtaEJSenppTFZvRFQwdXl4UXVqT2I0MkRjRkY?oc=5",
+      "sumber": "google_news_rss (mmckalteng)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-11-20T08:00:00+00:00"
@@ -1301,19 +1251,6 @@
       "sumber": "google_news_rss (Korankaltim.com)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
-      "published": "2026-11-20T08:00:00+00:00"
-    },
-    {
-      "nama_event": "Panitia FunRun Partai Golkar Targetkan 2000 Peserta",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2t0QnRHejdjRnpuTGM5dVdZZ3V0SmVVRm1CNWItNHJ4NXRXSklwSl9fYlhnd1FHWTZzZXhMNjhkMzVjMkRXZU1IQXk2NUhPZ1U2MWphdHFKOHZ4QXp2NHdUejEtVkVKS0NxeGpCMXJpcEM4RnhQTmFLYl96MngtQnhUZWJ4WDk0ckt5RmhSSHFPU1VsUC1KSjdVUnI?oc=5",
-      "sumber": "google_news_rss (Rakyat Maluku)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
       "published": "2026-11-20T08:00:00+00:00"
     },
     {
@@ -1408,19 +1345,6 @@
       "published": "2026-11-18T08:00:00+00:00"
     },
     {
-      "nama_event": "PGRI Run & Fun Walk Bandung 2026 Digelar 29 November di Balai Kota, Rayakan Hari Guru Nasional",
-      "tanggal": null,
-      "lokasi": "Bandung",
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zVF9kclFkcWZlcEhpQW1TSF9OSGd5djdrRXpCdUJsWG5mQ1NoYVZoZWxKTDI3a1o0Nk9tVG5rRC1UdWJxMzlTVGtHQUd1MU9NMG1IU1l1TGlQcUVWNkNFc3p3SWd5ZmxtN0NhNThDdGFWZjEw?oc=5",
-      "sumber": "google_news_rss (infobdg.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "fun run 2026",
-      "published": "2026-11-17T08:00:00+00:00"
-    },
-    {
       "nama_event": "Pilih Lomba Lari Sesuai Kemampuan! Jadwal Lengkap Event Lari di Bulan November–Desember 2026, Catat Tanggalnya!",
       "tanggal": null,
       "lokasi": null,
@@ -1440,7 +1364,7 @@
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNW5QTV9yRDZzd0JGU0o3dGVvT2c2S2ItNGROZzVPS0R6SE9mblhtNXNQbzR1Z01LOXZxSzdIRDltMl9mRjJiblF6VFJiSmhPMUszUVZOanZxcVJ2VWRZc2diM1BHUmFTcE9XSk1wZlBlZVlpVzVQTTZBNEduNkNoNHRQUWtTNlVKa3lxLXJzN01jSm85MlRmbWl1eU81RjRSbDNQUEx0WGdZZ0RpZ2JTZ0p5RUQzeHJtYlpYMWFZU1NlSV90NmM4?oc=5",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUkVfM0thc0s1QWZGbGhSWmgxZUc3czhEcXdVMEtwVTd4YWVCMGgtSjg2dTNPWUxPX0otTVctUkhoZy1kTC1CWWlGUWMzU3ltbUlleEhua0o3OHdTUDRvbEpCQVZKYkdOTjBCZzJCU2lBV2JPMWszal91eGNjdl9LN2ZmWURsTmU2SXdHNkwtMk1yczdxb3B5VGhFbU9NNXJqR05LT2dXWmVzS2dlVVNhaFk0UmFDSklNREFFRTZIS1NLaXlPb0ZOVFhR?oc=5",
       "sumber": "google_news_rss (Malangkab)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
@@ -1551,19 +1475,6 @@
       "published": "2026-11-15T08:00:00+00:00"
     },
     {
-      "nama_event": "QRIS Fun Run 2026 Bertabur Hadiah Bagian Perayaan Gebyar Semarak Merah Putih",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBCUkNfSXVETURuWVk4M09sd1E1TVRDelhYbEpUakhDSmgxM0UzYWtvRXlMNm50anRVWld4bVNMc24tSDA?oc=5",
-      "sumber": "google_news_rss (Annirell.Com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "HUT BUMN fun run",
-      "published": "2026-11-15T08:00:00+00:00"
-    },
-    {
       "nama_event": "Antusiasme Warga Meningkat Jelang Jalan Sehat HUT ke-20 Koran Kaltim, Ribuan Kupon Terjual",
       "tanggal": null,
       "lokasi": null,
@@ -1668,19 +1579,6 @@
       "published": "2026-11-13T08:00:00+00:00"
     },
     {
-      "nama_event": "Jalan Sehat HUT ke-81 PGRI Pererat Solidaritas Ribuan Guru di Driyorejo",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmZxOXdVN2pGd2U2dkp5MGFnekVhZV8zT1pjS2IxbEtLX1R2ZV9SNHlLTTFiTmVHT2NKcjQ1WW5LdjUtUFZmUEpMcXB6b0o5NmVTa3JJWlZ1dHVTRUx6M0gxTFVsM0FHSU54UnFKT2hyazRkdnAzNG9Wc3VUT0NCRXpQN09LejJjWTEwdzlKamJHRVpnSWhvbldrNXRKUjNIbUhsZE5kWHNfVk5Qc3BkaDBIRzc?oc=5",
-      "sumber": "google_news_rss (Nusantara Abadi News)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-11-13T08:00:00+00:00"
-    },
-    {
       "nama_event": "Kantor Wilayah DJP Sumut I Gelar Media Gathering : Kinerja Penerimaan Pajak Capai Rp. 21,171 triliun dan Tumbuh 55,51Persen",
       "tanggal": null,
       "lokasi": null,
@@ -1694,45 +1592,6 @@
       "published": "2026-11-13T08:00:00+00:00"
     },
     {
-      "nama_event": "Antusiasme Warga Kukar Tinggi, Penjualan Kupon Jalan Sehat HUT ke-20 Koran Kaltim Sudah Tembus 1.500 Lembar",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPU3QtT0hhZUZ3aUkyQWRxLUtfTUlKOWZVOXRjZGxrV3hSZUNKZUotTWdlSUlOelc4YUppWlRGS1g2ZXhUeXI1LTFOc0lpak1rSkg5Mnh5cElNdWtjVm53VHROS3cwVTRQNHF3SF9pQk1UVmhzYlRURENEMHBYUkRiaGU2d2pBUmlzdVZ0QnA3WFNSVW5VRElBYkt3eDlRdy01bFpFNjVYY3gybi03ZENPVHI2T2NuQmk3ZXdUdnBpMzFjTFpzcUN3eU9kUW43UXJxbE9WeHZ1X2dXZW8tdzVVNnI2aWZrT1hoZmwtbjRZTQ?oc=5",
-      "sumber": "google_news_rss (Korankaltim.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-11-12T08:00:00+00:00"
-    },
-    {
-      "nama_event": "Jalan Sehat HUT ke-20 Koran Kaltim Bertabur Doorprize, Peserta Diminta Siapkan Fisik Rebut Hadiah Utama Sepeda Motor",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaThKZkdHMmZUU1JlYS1jQUo3UGpBWEJxTGEtR2VGMjAyZjdKNWpmSmdCdlpmeDAxOU5KT1RIekxielVtX3lSODdNMDBtTThLT0h0bTNWUzgtdnNROU4xWHdKU1JuSGJzejBNNkNtUmlObnpMR1JqMWdYYXg1OFAzUEJKanRac2puWmJBYWlsOHB4SWszbGhrRW9vb2ladnVEcmVMWGZZeWZ2YmptQWU1TFJYa3VDd0RGRl9HT2NnMnNhazFmb0NIMHlOOTUzXzZYM0xFMjVra0FGeVk4Y2VzekZpUFZYNDdERXFpZ2djQVR1UWpUMWY0R0JIeGM?oc=5",
-      "sumber": "google_news_rss (Korankaltim.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-11-12T08:00:00+00:00"
-    },
-    {
-      "nama_event": "Dibagi dalam Tiga Kategori, 2.300 Pelari Siap Semarakkan Gardena Fun Run 2027",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQlFuTjhGdDBZZVlHNFMzTmxMaTNQUlNCMlRuekpfeDhPcHZCN1I4RkhTbnA0cEVtYms5cnZ1QldoV3UzaXVIUjN0VGJwdTM2Tlk5MTk0TkV1N3BpZ1pSRWFKRThYd2VERW9jT1dTcHRuZWlDWDkyaUxhc3ZQNTkyZ01TQ2JTaFktUmdkc3VJMnVJd0U4Rmp4N3gyOFZTOExncjctZUh1cUFoRElGRDNsMlJYd0Vydm5pRzh4UUJneDPSAcYBQVVfeXFMTTBqbDZlWG95enZUSUdCLVc4eXl1OXhYYjZYOVphTjV5d0drdWNmSUF3V3VIV3UwM2VMMU4zVWhFaHR2eVk4bDBiTWZ4d2djNVp6WjA3bnliNlBDY3JjTXJuWmVVeTZHeHVwamlZQ1FnNzBNRE1YdFE5MDdtRVV5NHpQOHN1Z1V0WW1oZkpfRFdNQW14QkdMNjB6cU0ycjdpZ0xLbmtPX1ljX25EVTZNS2hJWWpMb0Q1akVSOWtkVWstRm9tOUdR?oc=5",
-      "sumber": "google_news_rss (Radar Jogja)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2026-11-12T08:00:00+00:00"
-    },
-    {
       "nama_event": "Undana Libatkan Mahasiswa Asing dalam Pontuak Fun Run 2026",
       "tanggal": null,
       "lokasi": null,
@@ -1744,6 +1603,19 @@
       "segmen": "sekolah",
       "keyword": "fun run 2026",
       "published": "2026-11-11T08:00:00+00:00"
+    },
+    {
+      "nama_event": "IDI TIDORE FUN RUN",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UeDQybFdCQnRQWVI1dmEzUGpNakZ2Z3kyU09uUHFjOHZnbVltRGlzd3Zsa0dtQUJmMkl4SzVKTnBtZmpPRFAzaGdHdE8zNUFkRW93R1Z6ZDNXYUZoYk1F?oc=5",
+      "sumber": "google_news_rss (InfoPublik.id)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-11-10T08:00:00+00:00"
     },
     {
       "nama_event": "Dispora Kalsel Gelar Dua Kegiatan Olahraga, Fun Bike dan Fun Run Libatkan 400 Peserta",
@@ -1772,6 +1644,32 @@
       "published": "2026-11-09T08:00:00+00:00"
     },
     {
+      "nama_event": "Tiga Perusahaan Outsourcing Gelar Family Gathering di Samosir, Penuh Tawa dan Keakraban",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "gathering",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORkNJa1NiZ1VmaE9OOUlGWEYtUk8zTVlrVFRib2w3YnlyNGJoV3VIVVFLb1pFQ1NId0F4VVFoUmR3Mlg5TE85b1AxOElnMG55V0E1eG9DZzY0eHZ2elJTdnBXSEZZNV9wREtZUGhHNXd1cFN6V0FXUlpaalNEZ1JQLVFSVFpXeFJhLTdDSmNHdDN4SlVmM2w3LThkYzRmWk15NGJtWU9Zb2pHcGdLM0FVdXZR?oc=5",
+      "sumber": "google_news_rss (infotren.id)",
+      "segmen": "korporat",
+      "keyword": "family gathering perusahaan",
+      "published": "2026-11-09T08:00:00+00:00"
+    },
+    {
+      "nama_event": "Polsek Kedondong Kawal Ketat Jalan Sehat HUT ke-15 Partai Nasdem di Lapangan Tritura",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcHgteTNWREtMZEFuMGZzWXJpM2pLSm5BMERYYml0b2kzYVlNUnFUX0k0SEV2S2dadEZjRTR6azVhUG1pV0hqaEx5ZGJNeC1KVnNZTGVKN2ViWU5SblhlV0J1WmJaZmNaMHYxcDdmU2dvX3lhWkNMWVBUdEhXck5yYk1XOHFlZkN3dlN1N3ROWlpGRmE5SHgzQzFTREhWVVFERTBWalREZFZsbUlQWmtMR2dWUFprZS1EdXVsTmhPVVNNMkt4Tk9WNkxSZ3ZwdjZIaW1r?oc=5",
+      "sumber": "google_news_rss (Tribratanews Polda Lampung)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-11-09T08:00:00+00:00"
+    },
+    {
       "nama_event": "MUHIBA Fun Run 2026 Ajak Masyarakat Hidup Sehat di Pantai Goa Cemara",
       "tanggal": null,
       "lokasi": null,
@@ -1780,6 +1678,19 @@
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0p6aWd4dWZoQ3ZfUVh0UmxjQXIyWXNvMm00MVlZNzdLRWlGZ3RzYnduZjlvOEpscWZESlZYanJTY3h4X3JsWlhDOXU0aGFkWXlaMzZiYWxoTmIwdWFvdlJVNkprUlBoNXowRFN4V0V3V2JvM1MwMzZ1UURtYUJkdVVoVW1xWkZiMTVDY2NEZDFXbGstZWZBV1QwYjgxQUV3RElDMUx5cTNJaWFrc3NWRFdHUWh2Vjg?oc=5",
       "sumber": "google_news_rss (Pemerintah Kabupaten Bantul)",
+      "segmen": "tidak_diketahui",
+      "keyword": "fun run 2026",
+      "published": "2026-11-08T08:00:00+00:00"
+    },
+    {
+      "nama_event": "UGIKN Fun Night Run 5K 2026 Semarakkan Nuansa Malam di Ibu Kota Nusantara",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzRuS3FZaWlFV0pvalk3aV9UT0YtVU41d3VQeDc5dnMyRHJNb1pQX0JnRkdFOERfbTBoWk5GZm9rb1lQdFVGQ2NDQ3dUYVRrbUZnWHpIaG9mZnJ2bEhzeGZKQWRFQUdjYlFGekRhWUFhajNJRzkzVkpUQi1oRy10ZVNzdUxaeWpHeHE5NTU1SVBtNW56WU5veWNQQlFEdXExU0E?oc=5",
+      "sumber": "google_news_rss (ikn.go.id)",
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
       "published": "2026-11-08T08:00:00+00:00"
@@ -1834,19 +1745,6 @@
       "sumber": "google_news_rss (Kabarpas)",
       "segmen": "korporat",
       "keyword": "family gathering perusahaan",
-      "published": "2026-11-08T08:00:00+00:00"
-    },
-    {
-      "nama_event": "Al-Markaz Hijab Fun Run 2026 Siap Digelar di Makassar 21 November",
-      "tanggal": null,
-      "lokasi": "Makassar",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa213U2RrVGNlX1FTOEk5TzJJQ0FranN3TVRCbHR0NnhwdjZ6dS1DNFJSdU5GWXNGSDlEbHdhdjRnb1dfelBabGZBWDlXeTljSTdPN0Z2Qk4tVm5ULXM3TmRXQjB3dmpaSk56OE5ZaE81aFBWb293QTRVeFVBUk5LYlFnTmY4TUtWeGZocXJjcWZxVXl5RGVnLXFfVW8zQTlRTFp2SW5JTzMyM1lPNDNiS2ppeFl4a0pxRS1XddIBwwFBVV95cUxOUk9xVDJTLVpqa0VDSVV6d3hjcFQxTmxYTDRBSXJucUNFUHM0eE1aZjRJQVJmSFN2OHVxWDRta0F2SThPdnpJUC1HekI1LU8ybEZac3M2ODh5VG13Zm5GN1BGbzNEWVFqaGpnRVA3ODlEclRYQzNFd2xRMkphZ1hJX3FnZG9mc055YUk4SlkyMjJjbXVkalEwaE5HeGQ5N0Vyd2wyRXY0akx2TjF6RE4tTVl5cTF3ZXQteEI4VlJVeW9XNTg?oc=5",
-      "sumber": "google_news_rss (SINDOmakassar)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
       "published": "2026-11-08T08:00:00+00:00"
     },
     {
@@ -1915,26 +1813,13 @@
       "published": "2026-11-07T08:00:00+00:00"
     },
     {
-      "nama_event": "Al-Markaz Hijab Fun Run 2026 Siap Digelar, Start dari UMI Makassar! Ini Jadwal dan Cara Daftarnya",
-      "tanggal": null,
-      "lokasi": "Makassar",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcnZMQUNYTlpnUEdXWVlGRzkxSk1xTE4xd3gzYlQ1WGJKanRxSlYtMVZQWm05OFdQdklFdzhUa3drclkyeno5WTJzZEFndVBaRG9XMDVJR0NNZ2RWbm5LZlBGVkF0N2pRZDR1TkxQdDNGLWkzdXNXeWVSdW4tUm5ic0NjWGFveGJXRlgwb2xEUHc2SW5mVnoxdmtCZUpmY01kdlZvNG1RSmpTSHhrQTVuVmxVMkV3dzlicWpLUldFY19za3VWX0w0V3dIbGFfa2c?oc=5",
-      "sumber": "google_news_rss (harian fajar)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-11-07T08:00:00+00:00"
-    },
-    {
       "nama_event": "Awali Pontuak Festival 2026, Ratusan Peserta dan Tokoh Penting Ramaikan Pontuak Fun Run Undana",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMnlrUTZPOGoybXJGQ2U4V1Y5dE4wQVRRV2dXZ3JLRElDWkVicG45d3k5MlVnbjNqVmV1RFJ0ellwVENrd3NmVDF1RFZmajRGay1BcTJOdlNkSjFTdEFjY25zRU02RWxtNTNteXl6NVV2b0w0RHprZVZ3WWRsTFNqbXVsU1A0M2dGSUpYa1FFdFpycEJ2Nkdab1Exb2ViU1pWclktWjRMLXlNU3lRYjJqZUZuLVhoeDJDdTRwaw?oc=5",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdE15UG05Z0VRNGhXRklxMzhnSjBlMkMtRlpBd0ZuX0JQWVNtRE5MRWNfVWljX3IyRDVIMGF4OEZ2S1d2cTMwZWFxOEVxeG5EWkxlZTVvbHQ1c21UWnZkOXpZX01PQmFOdFRYbGJjN1NHSTRHWlpkTi1YWVg5Tk5NUmtaX3pZcEVtOGhpN2RaTl9vLUtzVUh0aEZ4ZTBuVkdxcW9XbUhNMUc0eUtzS1phYzJRWEh6QldlZVlqTTJaZkI?oc=5",
       "sumber": "google_news_rss (Universitas Nusa Cendana)",
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
@@ -1967,19 +1852,6 @@
       "published": "2026-11-05T08:00:00+00:00"
     },
     {
-      "nama_event": "Catat Jadwalnya! 6 Event Lari Bandung November 2026 yang Sayang untuk Dilewatkan",
-      "tanggal": null,
-      "lokasi": "Bandung",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2FZVWhKMmtKUHlkdmN5QzJ3bWl2X0ZMUHViaEt4dUtRNDY0WUd6WkRpZHN4N2JtNGhGMWFEVUNnSmlUd2tGelFOSUxRa1hrZUxiOUp3ZVlyZHJScm03bGxJM005YXhKVXBPTEsyeEZvUXh6eFp5SUUzVk9VLTBHVWYzWmtwOEJLUlllc3BIOURpemMtM2NDd1VKNG5TWlZqS1dnZEEwNnBoWEJuT3gxSmo1bGFrQnc?oc=5",
-      "sumber": "google_news_rss (Poskota)",
-      "segmen": "tidak_diketahui",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-11-04T08:00:00+00:00"
-    },
-    {
       "nama_event": "Pendaftaran JAKIM 2027 Dibuka Kamis 5 November, Slot Early Bird Terbatas",
       "tanggal": null,
       "lokasi": null,
@@ -1988,6 +1860,19 @@
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNemlRVkEweGs3c1g3ejdhY2c0YnpRWkFxUnJlWHdVV3hwWE9PQkdmeEQ2WjdKQXRFRks1MGRwX1Q5SDBaV1RVX0pLZWVRLTZrR28zbmdyLXNWN0pMbWxtN1JnTUZZbGhJWkhvM1NoWW1ISlEzNnZGYlBlQXNuZi1jU01DVVNFcllpM3locEcwSkY5UnNBY09yS3FtN1JvYjhtOUcxR0hQV01lcUszWFF4aGhSNmRwNFBPQURxaTdmMXFSbnJJRzZjS0taWHFWWWhC0gHWAUFVX3lxTFBJV3lTRmlWLVM3S0pvXzhyYWtkcndMVUtJMlp3dW1uTkVmSTBHR245WWRfbGx1NHdNTEdYU2NOOWZjbzk2TkNSR2t1VUZUNUYwUXVJTU05M2ZKZm9NTWQzMFFubXp0VHdkUGIxQmRNZVJtV05RWk5wT3RxWXh1ZGN1VTdTOFh6U0VTTmUzOUloYzNPMEZ5UVRMNk4zdVZFd051UkNxMW5uOTFNU29jXy02TXowd2ItSEozNDNMLTFuUkJWZndrc3BpZDhNTmZEUUMzWXdyWGc?oc=5",
       "sumber": "google_news_rss (Indo Bali News)",
+      "segmen": "tidak_diketahui",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-11-04T08:00:00+00:00"
+    },
+    {
+      "nama_event": "Catat Jadwalnya! 6 Event Lari Bandung November 2026 yang Sayang untuk Dilewatkan",
+      "tanggal": null,
+      "lokasi": "Bandung",
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2FZVWhKMmtKUHlkdmN5QzJ3bWl2X0ZMUHViaEt4dUtRNDY0WUd6WkRpZHN4N2JtNGhGMWFEVUNnSmlUd2tGelFOSUxRa1hrZUxiOUp3ZVlyZHJScm03bGxJM005YXhKVXBPTEsyeEZvUXh6eFp5SUUzVk9VLTBHVWYzWmtwOEJLUlllc3BIOURpemMtM2NDd1VKNG5TWlZqS1dnZEEwNnBoWEJuT3gxSmo1bGFrQnc?oc=5",
+      "sumber": "google_news_rss (Poskota)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-11-04T08:00:00+00:00"
@@ -2279,19 +2164,6 @@
       "published": "2026-10-17T07:00:00+00:00"
     },
     {
-      "nama_event": "605 Peserta Siap Ramaikan Kosong Tujuh Fun Run 2026 di Serui",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTl9ZdHhpT2p6aWo2VWYyb2Etdl9pYmJ5VDJVbW02SlFreGZIMEdwWE0wbVpsb2ZPSlIwVmxYSGh1X2Q2R1JwcjJ2WkZONDhfamZVV3JxY1RELS1XT2h3aGNJaGVLeWl3ek5ncG5XMWxucjJTZ1hlQTR2c3N3YWRjLWpXbFZ2LVVtamtZ?oc=5",
-      "sumber": "google_news_rss (KabarPapua.co)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-10-17T07:00:00+00:00"
-    },
-    {
       "nama_event": "Pelaksanaan PWI Health Fun Run 5K Mandeh Dimatangkan",
       "tanggal": null,
       "lokasi": null,
@@ -2318,16 +2190,16 @@
       "published": "2026-10-16T07:00:00+00:00"
     },
     {
-      "nama_event": "Kosong Tujuh Fun Run 2026 Siap Digelar, 605 Peserta Ramaikan Serui",
+      "nama_event": "RS Brayat Minulya Surakarta Gelar Gathering Karyawan: Dolan Gayeng Bareng Brayat",
       "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
+      "lokasi": "Surakarta",
+      "kategori": "gathering",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN25LRE9wNDF0cjJ4SzJUSHpJNG1nWHJDWThJVjJ1eUE4cEY1SFprQy1CNjVOVnpWVWtNNEx4cjBWY3RHQ2F3X1k3bGV3dUgyRzdpYlc5NElIVUlhUFJpUFA3Y2liVDRJT2NDbkNpTE1BSTItOC1nQnlYcXVpRzMyRl82Mm0tbDYwNGxqcnJxTkdna21STWpxYkR2UmlFQlJMRDBKMDFLU1Q1dw?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1lQR09BdDV0UW1QSnZ4cnFfWnV2R3Flem9XQTg1T3JoR3hGOVlXclZrVVpnS08zSnhPdzJCUjBpOGNrWTdEcmlYaWQyN3RPbWNDY1VCa3ZyNHZJWXoySTVPSEdvY2ptaldhY0toLUFtMTNsbWdHZUU2dzRBQnhYbXJuWHdlakk5MmNBNHJ6Q2dpNDhhZzc3WW5sLXpQcjY1cGlxbFIxZ1Zpb0p3a2c1cDI5SUNNMDVHSlE?oc=5",
+      "sumber": "google_news_rss (katolikana)",
+      "segmen": "korporat",
+      "keyword": "gathering karyawan",
       "published": "2026-10-16T07:00:00+00:00"
     },
     {
@@ -2368,32 +2240,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
       "published": "2026-10-15T09:06:43+00:00"
-    },
-    {
-      "nama_event": "Persiapan Kosong Tujuh Fun Run 2026, Panitia Mulai Bagikan Race Pack kepada Peserta",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHA4NjNsOGpWaU11bkV0RmJHS0Z5Um9FOTBrMEdwRWxER0RTdGZIWEJJdXA3cXJ2NlVhTVc3V29maXBzSXBLajN2Y1B5d0ZFTGNLS0lqTWhKS0xfR1NkYlljUnJlYzMtem5GREhMUmQ1Ump5eEdWX0Rrd3VuQ082WTJCWDRPM3ZwaUUyT2lwLXVpUWc4bWVuaTBfY01yR2xxbGkxdVJGLVo0UlpyTHNJVmpRc2FSRWw5MEhYUmlMalA?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-10-14T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Konongger Fun Run 5K Buka Peluang bagi Puluhan UMKM Fakfak",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnFwbU5kcldNU2k3R1lxb1N3Mk5OUkZkSHhzU00wb20zTm4yZ1VjWnRBTUp4LUZzUGdxZFJJd1JjNFFkMnBfZk14VTN5d1MxX0gtWjRMdGZ2b0NJXzNvekRjbzNFMExSV3pNY0tILTY2RnVZdXdVLUFmVkdranpJMXBIdGU0ejFaRGVxYmZ5WHlBMW56eWd4VzRwTkxVRU5qYlJqZzdFSQ?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-10-13T07:00:00+00:00"
     },
     {
       "nama_event": "Depok Kids Run Festival 2026: Ajang Olahraga Lari Terbesar untuk Keluarga",
@@ -2578,19 +2424,6 @@
       "published": "2026-10-02T07:00:00+00:00"
     },
     {
-      "nama_event": "Simak Kalender Event Lari Samarinda Oktober hingga Desember 2026, Ada Apa Saja?",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTVTS2RJZG1KZzdPaGRQd0pMTTRvMTB2eHAzWnUwZ3JWa3dHWHFZUDl4S29WYV9qc1UtTkk2OG91cmdTUm44TlRCVzQ3eXpYRjI4MWdiZk5lWFFReTdoM3p4Q0JlV1VhLUF3VDBERkdHcjZRT3FZRzBPNGZQOU9hYzBoUFNfa2lMallCNUZSenJCZktVMXdVMF9SX1pEX3BRUDA0Y01HamRjd2RS?oc=5",
-      "sumber": "google_news_rss (Arusbawah.co)",
-      "segmen": "tidak_diketahui",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-10-02T07:00:00+00:00"
-    },
-    {
       "nama_event": "Pecinta Lari Merapat! Skybridge Run Kembali Hadir, Bonus Slot Daftar Purwokerto Half Marathon 2027",
       "tanggal": null,
       "lokasi": "Purwokerto",
@@ -2599,6 +2432,19 @@
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSnliRThfb05GOEttWmtGZEIyZ0dzeVNHU3lrSlBZTlYzeU44NFc0NmRJRjhxaHhYWC0wZmpLUmticThQUHhiTUFjbnl6OUgxZXpIbEJyNE9EdVR0a0NrYy12RFlqR1J0UlMzQ1drM01QeDBsanFtMXhlTTN5NGZEcFR2Wnp0WHdFTDd0NDhSNnRsOVpkOTFwb2tzU05HWElmMUctdzJkUHRxZWtER3ZJSUV6VHBMd296a21Ud2NNNXFXUWZVeGxGaWp1Wk9PVUwxTTZPemF6QW00eGs0VDJ2cFdHUGU?oc=5",
       "sumber": "google_news_rss (Tribunbanyumas.com)",
+      "segmen": "tidak_diketahui",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-10-02T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Simak Kalender Event Lari Samarinda Oktober hingga Desember 2026, Ada Apa Saja?",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTVTS2RJZG1KZzdPaGRQd0pMTTRvMTB2eHAzWnUwZ3JWa3dHWHFZUDl4S29WYV9qc1UtTkk2OG91cmdTUm44TlRCVzQ3eXpYRjI4MWdiZk5lWFFReTdoM3p4Q0JlV1VhLUF3VDBERkdHcjZRT3FZRzBPNGZQOU9hYzBoUFNfa2lMallCNUZSenJCZktVMXdVMF9SX1pEX3BRUDA0Y01HamRjd2RS?oc=5",
+      "sumber": "google_news_rss (Arusbawah.co)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-10-02T07:00:00+00:00"
@@ -2903,32 +2749,6 @@
       "published": "2026-09-20T07:00:00+00:00"
     },
     {
-      "nama_event": "Gelombang Partisipasi Masyarakat pada Ajang Bergengsi TNI Fun Run 2026",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVF9rQXRneGxmWDk1RlVDYWxsRGxib0xIVGZkTlMxOE9Xa0NNNTNoWDVCMFNNWEhlamdvSkpvd0ttVEN6ZGFqSExTOUFIZTRVa2VyRWtlOFQwSm9mLWRSY0djRU8xU0d2MlpmZ012eVFOaDdrT3NWdmltaXJPOV9xNWhhZ1V6a1kyblJ3NHNDUDg4SElnQzQ1ZElkbThEMWlIeTBzWG85WTRyQ245WWNlcTBB?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "pemerintah_bumn",
-      "keyword": "jersey fun run",
-      "published": "2026-09-20T07:00:00+00:00"
-    },
-    {
-      "nama_event": "BuruanPendaftaranSTIHPADAFunRunTutup30SeptemberDaftarKlikwwwstihpadafunruncom",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUzFqTlRMZlVLTV9tcmhvRU9VTGF4VWtuQTBpSzRSRzJrNGx2RDJJV0JIS3RHZnJFNGZuQzF5TUpid1E3NEhBa25mall5YW9YaURWQVVVZk5LbTJBUzhrcGZUUFgzb21DVlNsUTFXdDRHVnNhcDNVb3Jqd09CVFAzMlIyQ3kwMEpycUtEdDEzdGkyVWxVQjljRUNWazVzeTZOd3dYdFJ6WUhSaUVRREtvbF94ZHdDcC0tbzJiUHUwdlp5MUhEbk9nQXdDOHRCSlB5a21UZVhSa1JCdS1tWFE5RExMTdIB0AFBVV95cUxPVl85ZlhLUlpvNlpyOGRNVG9zZlB6SUJoZU9RQTZfQjVaZENIaE5xaE1zNkxKckk1NGltbll4djJwRF85dmV3Mjk3dXM2RkhDeG5rN2pJa04zS2t4UDduNkp3SFBaV2s1QTN5eDZSdDFOUzhCQTIySW9SaFI2SjhCRXo1dXdYU1VibmdsdWJ0MFZMaXNydC1rOHVaRjk2OURkQXlFRlR4TzBDV3c0N0h6TXdHempVRjlLek40ZEZjdmJCRlA3dlhiaFVodk9NWlVQ?oc=5",
-      "sumber": "google_news_rss (Sumatera Ekspres)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-09-20T07:00:00+00:00"
-    },
-    {
       "nama_event": "Sudaji Peace Trail Fun Run 2026, Padukan Olahraga, Pariwisata dan Aksi Pelestarian Lingkungan",
       "tanggal": null,
       "lokasi": null,
@@ -2940,19 +2760,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
       "published": "2026-09-20T03:45:54+00:00"
-    },
-    {
-      "nama_event": "De Tasikmadoe Heritage Run 2026 Resmi Diluncurkan, Sambut Hari Jadi Karanganyar",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY1VISVNnR3ZScnpnTEl2STFwSjB0RW9DT19jeXJxOUt5SmoyNG5GdHgxX181S1pnN3ZjR25HelRpTXBYbVd4TnF1UmJaN2EzQ3ZXeDJWWS0wZVdQTzllZUd2OU1oOGt1ZFZMc1pNbzJ1cEYwNnhhWE54aEdWeUtLWnd0blJPOG5GRXNuUzhEeklDb2RNeVhkeWlVVmxUbnJBNmVrMU5lT2VWbEp3S3lTcEVUSmJZejdfa1hucVBramU?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-09-18T07:00:00+00:00"
     },
     {
       "nama_event": "Lari Seru Bareng Anabul di UGM Vet Fun Run",
@@ -3046,19 +2853,6 @@
       "published": "2026-09-11T07:00:00+00:00"
     },
     {
-      "nama_event": "Daftar 12 Atlet Atletik Indonesia untuk Asian Games Aichi Nagoya 2026",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNXU3dHVKSXFuNXVoWDY1eS1iN3FlVjNJNnRFMW5ESV9oY1lZZVdTQjkxUHFteVFCbkMwVnFxZWVOM2RqV1BsREhucDlOMEdMUDFfMlBtUDFqRU5hNlcyZS1vRUM1QXVJaDRBanU0SkZfQ19PTnI3RVZaSy1SbHFnVF9MS0RRRFB0ZHc?oc=5",
-      "sumber": "google_news_rss (Cerita Pelari)",
-      "segmen": "tidak_diketahui",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-09-11T07:00:00+00:00"
-    },
-    {
       "nama_event": "Pendaftaran Astra Half Marathon 2026 Dibuka, Ini Kategori dan Harganya",
       "tanggal": null,
       "lokasi": null,
@@ -3083,6 +2877,19 @@
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-09-10T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Gelombang PHK Melanda Lebak, Ratusan Pekerja PWI 6 Rangkasbitung Kehilangan Pekerjaan",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lainnya",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnB2d3l3RU9KWnRQci1oYUpXV0dHUDNDdEttWFFoT0FXYWxUZk9aZFo1WHJuLV96SUtTZ3hoMzhpT2FGX2VmeTJwTm1uOVUxVEtGZDRxbDVtRTN5dlVTaGxZRXVvbGMtXzl0Y01yYUhrdG13ZVZlN3BoelNwWVAyazNqNU1vQmptSWdWT01UcFBURUhwQnRqLXByQ192cDZZNUF2dUFuV0Z4RW1MMkNwS0cwazk1RjRi?oc=5",
+      "sumber": "google_news_rss (Faktabanten.co.id)",
+      "segmen": "tidak_diketahui",
+      "keyword": "family day perusahaan",
+      "published": "2026-09-09T07:00:00+00:00"
     },
     {
       "nama_event": "POLRES MUARA ENIM GELAR “FUN RUN 2026”, SAATNYA SEHAT BERSAMA DAN RAMAI-RAMAI MERIAHKAN!",
@@ -3163,6 +2970,19 @@
       "published": "2026-09-05T07:00:00+00:00"
     },
     {
+      "nama_event": "Kampus PIP Makassar Gelar Run 10,5K, Ada Hadiah Puluhan Juta dan Umrah Menanti Anda",
+      "tanggal": null,
+      "lokasi": "Makassar",
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDFiNjhLZjV5a3V4OEQwS0lMUmMwTVBaak1BTnp0N2tMWGxTRDdUYk45QUNfNHd1Tnd2YkwzN3J5d0JfNkl6OExSM0FpNXFzUHdKSGVBNjJkY3VJS2FpLVFHcW5XN0dyQXNXckFsSDRlUEVtNnF6ZXJmN01xY2thVGFXcGd0M1JNdU9XbTVGUjFBODhtQ2NRQ3lhVFhlY0ZiUWlOaVE3WHZCN0FKMWQ0?oc=5",
+      "sumber": "google_news_rss (Makassar Terkini)",
+      "segmen": "sekolah",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-09-04T07:00:00+00:00"
+    },
+    {
       "nama_event": "Pendaftaran Milo Run 2026 Masih Dibuka, Bisa Ajak Anak Juga Loh",
       "tanggal": null,
       "lokasi": null,
@@ -3189,19 +3009,6 @@
       "published": "2026-09-04T07:00:00+00:00"
     },
     {
-      "nama_event": "Kampus PIP Makassar Gelar Run 10,5K, Ada Hadiah Puluhan Juta dan Umrah Menanti Anda",
-      "tanggal": null,
-      "lokasi": "Makassar",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDFiNjhLZjV5a3V4OEQwS0lMUmMwTVBaak1BTnp0N2tMWGxTRDdUYk45QUNfNHd1Tnd2YkwzN3J5d0JfNkl6OExSM0FpNXFzUHdKSGVBNjJkY3VJS2FpLVFHcW5XN0dyQXNXckFsSDRlUEVtNnF6ZXJmN01xY2thVGFXcGd0M1JNdU9XbTVGUjFBODhtQ2NRQ3lhVFhlY0ZiUWlOaVE3WHZCN0FKMWQ0?oc=5",
-      "sumber": "google_news_rss (Makassar Terkini)",
-      "segmen": "sekolah",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-09-04T07:00:00+00:00"
-    },
-    {
       "nama_event": "Pendaftaran Gorontalo Half Marathon 2026 resmi dibuka",
       "tanggal": null,
       "lokasi": null,
@@ -3215,19 +3022,6 @@
       "published": "2026-09-02T07:00:00+00:00"
     },
     {
-      "nama_event": "Purwokerto Village Run 2026 Siap Digelar, Pendaftaran Dibuka Hari Ini",
-      "tanggal": null,
-      "lokasi": "Purwokerto",
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRVRFdGU4dWJrVFBRTlJWcktzLTY2dHhZOFhZUnBWWTNwOURGTXRJSzRyLTgxdkNZbHh6Y1RaUnZLUFZCcWZ4dy1PcURwVE40WVFMdVEzaHE3TElPSGJ0aUFDd21ySVUxVDczdllsazRYVVM3ZVBNQjlHcGQ2ZmI3R1hQMVdqY0VnQk1WanNCX0RaY0RrRFk0YVBrOF9WUXZhWDc3SU84WHVycWUwWkRMS0dFcw?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-09-02T07:00:00+00:00"
-    },
-    {
       "nama_event": "10 Event Lari September 2026 di Jakarta, Ada ISOPLUS Run sampai Polytron Fest",
       "tanggal": null,
       "lokasi": "Jakarta",
@@ -3236,6 +3030,19 @@
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVR1UDRnMjJhMjZsa1o4eGl3YlgxbGF0LXUwemV3NmxKcXo4anhHM1RncEF0cDJuUTdBdVJkRVp0LXF1MGF0UnVjamVzcmwwYXdFQUZmR0NoLWtrS0t0NmJseklsMk8wdGM2a2gxdFhEc0ZfbFp1ZVh3UnhMNHRMd2JwaG9NYmw4V1RpdkVmQ0ZNSm1YME5wTUxXNnZhUkpUdV8xMExUMzBnRE9oU0ZwNXFrdzZxaml6VVE?oc=5",
       "sumber": "google_news_rss (Girls Beyond)",
+      "segmen": "tidak_diketahui",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-09-02T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Purwokerto Village Run 2026 Siap Digelar, Pendaftaran Dibuka Hari Ini",
+      "tanggal": null,
+      "lokasi": "Purwokerto",
+      "kategori": "lainnya",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRVRFdGU4dWJrVFBRTlJWcktzLTY2dHhZOFhZUnBWWTNwOURGTXRJSzRyLTgxdkNZbHh6Y1RaUnZLUFZCcWZ4dy1PcURwVE40WVFMdVEzaHE3TElPSGJ0aUFDd21ySVUxVDczdllsazRYVVM3ZVBNQjlHcGQ2ZmI3R1hQMVdqY0VnQk1WanNCX0RaY0RrRFk0YVBrOF9WUXZhWDc3SU84WHVycWUwWkRMS0dFcw?oc=5",
+      "sumber": "google_news_rss (RRI.co.id)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-09-02T07:00:00+00:00"
@@ -3306,19 +3113,6 @@
       "published": "2026-08-30T07:00:00+00:00"
     },
     {
-      "nama_event": "Jalan Sehat Warga di Batang Dimeriahkan Kostum Unik, Dari Pakaian Adat hingga Kesatria Kera Putih",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVlHODViN1FBYXo0b1Q0YmowRzFmNHBjODZEX09veUFlWGVHS2JmWWxRQThZR1ladzZmZlpWemw5SFh4RERvU0hpellkZE0yLU5xRzdCUGl4TV96dVVXWUV6NWxOS2xDRjFoOHRUN3ZfcGdpcTA4djlWdXZMWlZjVmVQWWhoQW9YZUt6YVl5V1FWcWZzbjJrdGR2ck85T2hLa0F6UEFCRWJ1Z1BIMlBHcEFueFA1TVFHaE1RUUtuN1FSNnpSbW13RXVnVWVfbWY3MnU0YzFDdw?oc=5",
-      "sumber": "google_news_rss (Pemerintah Kabupaten Batang)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jalan sehat HUT",
-      "published": "2026-08-30T07:00:00+00:00"
-    },
-    {
       "nama_event": "Semarak Jalan Sehat Akhir Agustus di Kota Pasuruan, Warga Antusias Rayakan HUT Kemerdekaan RI Ke 81",
       "tanggal": null,
       "lokasi": null,
@@ -3329,19 +3123,6 @@
       "sumber": "google_news_rss (Pemerintah Kota Pasuruan)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
-      "published": "2026-08-30T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Ikut Charity Fun Run Ini Bisa Dapat Jersey, Medali, Kesempatan Umroh Gratis",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFE5TVhLWG5xR3JfNnotVlI5X2R6TWh1bVR0MWwybGpSbUZfTXladDNqTGhnV1l4OHBSZExoR3hyZVc2ODBkSk9JZHpnakRfVFRTdU92RUFMdEVDbHN6eDNPTnE3Y2t3SDNBWFdVWHM5Z1I1cnRHM0xXMExpY1o4LU95V1ZwZkFXUnM4OUFkVmRoQm9zMGx1Q3dkNVJPa3d2WnZFdlpkcVRGaThXTEtKNnRTSi1LX05ZdkHSAb8BQVVfeXFMTlZmdllqM1BTZGdJTGlTZXJCTFRFWnpRVDdSWk8zYXpDSW8waEZGVlNvY3BobHpJSXB0RTVtbERmYjF4ZFpUZlVDU20zVms5QVVjZDNuQUE4aDc4MkU4YjRPQXltYUY3dElWempJNm90S2djWWlWUTMtc24yZXplUUxDSjhjQ2hHWFhVcW1Vb093dGVUTGNDUGdkb1ZhbWFNNmhrTUVubGtPTUtjazFVdUZnQ2pZY1hibTdlZVBjMWc?oc=5",
-      "sumber": "google_news_rss (detikSport)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
       "published": "2026-08-30T07:00:00+00:00"
     },
     {
@@ -3397,32 +3178,6 @@
       "published": "2026-08-27T07:00:00+00:00"
     },
     {
-      "nama_event": "600 Race Pack QRIS Fun Run 5K Sudah Diambil, Panitia Ingatkan Batas Pengambilan Terakhir Jumat Besok",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPazJNWFRPRUhUNE5ZcXVvOVhtb0QtODdqbW9EVG1HMlFnSDJ6SUg5dmU0UXlwazhHR2t6NGVULVEzSldEOGptazktUDVrTk1RX21PWm9QZ0d2VjFydWIxX2JoX0VFdFdFRnUzTU9QcFdGZGUwLUVPcTFNcmVyN1VhTUsxWkdvdDc5V2pGNXhma19XbVdveGhORk9hXzRRNm11MVA3Mi1qU1A4WUw1bVhpTk9hM1JQN1VXNm9nSWZSdXF3ZW52Zmo3WmJsX2tqSnVRbHdfeFp1Tm14OXM?oc=5",
-      "sumber": "google_news_rss (Bangkapos.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-08-27T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Lari Sambil Beramal, AbbA Charity Fun Run 2026 Bakal Hadir di Banjarnegara",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQWtIOWRHV2l1RzdRRTEyS2tnU3c1Uk5wZmdrYWtodkRMNnBLQ0I1S05POXlfMVpULVBNMm9vTHVGb0VzcDNLd0U4RV9qb0hRVHFIeTZyY29lRHhkaE5ZRjk1X3ZEdk0zbDZxazFrOElWOWhUZkVDSkZLQ1BmVUZOVEc4YW1fRmpNM0t2NEQtalFybnVHQ2tSbTFtdC1ESmRWSThwMTZ1X0NDc1BSUUtWbTdVNmsxakZJV3FxcXZtbnFaSko4?oc=5",
-      "sumber": "google_news_rss (suara indonesia)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-08-27T07:00:00+00:00"
-    },
-    {
       "nama_event": "Pendaftaran Jakarta One Running Series 2026 Dibuka: Cek Jadwal dan Harga Tiketnya!",
       "tanggal": null,
       "lokasi": "Jakarta",
@@ -3433,32 +3188,6 @@
       "sumber": "google_news_rss (HARIAN DISWAY)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-08-26T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Siap-Siap War! Industropolis Run 2026 Buka Pendaftaran Mulai September, Terbatas Untuk 2.626 Pelari",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc0wtWlJGeXhMVXFBRWhjam1KUVd6aGh1ZW54UTdrWXlJVEkyTV95cFZfbThoOUFidlhYYTlUa2VvUWx3ZzBOakwybmJjUEs0YjRNTWZwWXpWYlJ4M3YyWkxJRU5Mc3RvR2ZJWmpQMHpWYi1DQ0haNEtZUFB2cFpqQVFQSEpnNEpvX2R0V0dIS09MQlRtdm5iS3RPR1lQTnJsZHJFZmU3WlZLRXhpN09qU19xRDhzTkQ5OEFOQ2VwVmJpWFE4NDlYcXQyckVTNU16dHdTV2dwSjIxNjQtNndYMDVONNIB2AFBVV95cUxPWWN4aGxWQkZIUW83ekMxUTA5YVZ3VE44YmFHQXVOdERFX2lFY3NGSmpDOGdxMHVxWU9vWXFHMGgybTNidllvWkR5ZEZ3YTA3cGpFUzlrQ2NQLXNxWEJvajk5MXkxb1ZpdmVsR1lySUszN0haSDhxbjdRSGRqRGt5Umx3b1NXMkx0MngzYlh5STZIcmJkdUJWa0x6Y016NUhxUWpTU1BaY0JLTE5ZZGRJc1RBUm0zZlR4cjhqV2hoYXlvUHdXZmt2RU5NcXowdTljTTBEa0ZqcXY?oc=5",
-      "sumber": "google_news_rss (Radar Pekalongan)",
-      "segmen": "komunitas",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-08-26T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Bukan Sekadar Jersey dan Medali, QRIS Fun Run 5K Hadirkan Wastra hingga Mercusuar Lengkuas",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT011eGx4OVJ6T1c5YkR2dHktbDRvcHNnX2tqbWxBenRMVUtpa0lQSlljMDF4WW94UjRTMW5SdnlkeEV0MV9YdWxZa3lnWGlKZ19xbnVoczNnOF9mcmREcGRmTVBfb2Z2YkJnY3duVXFQOGJGRlhqRnZRdEt0WkdkNFVwTC1IVUVNal9sZ2wzczNFQjM3TS1DLVk3V3ZXaEFBdU9TTWxNWnZQcGJQcXFxbjl3UWZPai1iMmhYaGZpMFptU1p0Vk5fMGctUVZjdw?oc=5",
-      "sumber": "google_news_rss (Bangkapos.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
       "published": "2026-08-26T07:00:00+00:00"
     },
     {
@@ -3514,19 +3243,6 @@
       "published": "2026-08-24T07:00:00+00:00"
     },
     {
-      "nama_event": "Fun Run teman kumparan Running Club Hadir Lagi, Catat Tanggalnya!",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhRQVU1eEFPbFRDSmhFbmVyckw0WV9uS0pzWFhnNVRlNkV0QTZwcklHZWo0TDdhS0hmNnRNVHY3LVFVcmt5cVdYTXFEek5sVVpWOFA4c1J5bzJieG40VHRrTzJvNldaUTlMQjAxSElZb0R0ZW42TFNqN01LT0x1dFI0Szljc1hXLWlfVy03Q1lHcEpWOW5kc0YzSFdObTJBN1NKZ3l3YXY3LVp4UVNSS9IBuAFBVV95cUxQOExCelBSNEs3TDNNTzhyY0ZqWURyendaSTVlNGdWd1JTdERzMldqR3MwckZjQTFQazJHamt4RWtnMU9LSnJTTnFNejZGU0VlMUoxak9fMmxYeTRmRHdGUVFoQVpBcURqekIxNzAtT1c4RXRpbHg4ZWl3bDVZbm5iQ2hpVFlzODkta2oyOE5QV0llZndIUzYxUUhfUTVOeGQ4aXB6dlF6UVJLbHdOUlZBaTFQTkVjZHB0?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-08-24T07:00:00+00:00"
-    },
-    {
       "nama_event": "1.660 Peserta Meriahkan Fun Run Wali Kota Jakarta Barat 2026",
       "tanggal": null,
       "lokasi": "Jakarta",
@@ -3537,19 +3253,6 @@
       "sumber": "google_news_rss (Beritajakarta.id)",
       "segmen": "tidak_diketahui",
       "keyword": "fun run 2026",
-      "published": "2026-08-23T07:00:00+00:00"
-    },
-    {
-      "nama_event": "BRI Dukung Penuh Pekalongan Fun Run 6K 2026, Wuled Semarak Semangat Sehat & Ekonomi Kuat",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3FWaFhoNzFnR09MXzRXTlN0VzBDMWgwNXdkN0dDVnF6bm9kdEFFLTlEY2lhSDJzVy1NdGc2WFRuMzlJc1M2a0VhLWx4ckI3TW94RGRiUjFEU3JuX3AzT1BkWE5jY3pmNHI2cTU2d1Y3TnAwbERIRktVY2ZGMnNGVkxOUzk1WFc0ZGlhRkFEa01QR2Z5ZFBiR0pJTnVlNHZobzZFX201TUctTHBYV3d3eGhVUEloVG5EanVjdk5ZaDkzRnpZZVRTZ3lWTDh4VWhPMXZB0gHKAUFVX3lxTE5RblFRVDFHX1J6UXBOYm1qY2M3SDNkLUhYWV9kaE5wY3Z4WFlaWU5iSG5YaUlMNkxPdjJyMDlRdVRIMzBXaEtNOEZ4Qk4zWVpKTjM1eW9taHVrVUE5bjZTVEtzanJKYVM2UE1KdHR0X3U0NGdTMEQ5b2U1bEhfY1JCc0IzUXRaSnpkY0p0MkY0UC1MRUJMSE5nR0FzVnVPa3ZNR1NiTXdQUW9mYWtZSWo1ZFMyZEJRMzR6TWRlbmIyd2gzQzZldVhab2c?oc=5",
-      "sumber": "google_news_rss (Radar Pekalongan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "HUT BUMN fun run",
       "published": "2026-08-23T07:00:00+00:00"
     },
     {
@@ -3644,19 +3347,6 @@
       "published": "2026-08-20T07:00:00+00:00"
     },
     {
-      "nama_event": "Sambut HUT ke-81 Jateng, ratusan UMKM pameran di halaman kantor gubernur",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "hut",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUklmeG5aaUoxWGJBRi1MWnk2OEpmYmwzZ2VVejRSOFRuLWRXSTVQZXBqdnREdzU1dUphRV91bkM0T2tTLVpyYlowNERaWG12aXJrWmFHNzFUNC1kNXZJRjBCV0ptRndHUFFMV0hLZjdHcW05VTdvanpoOUZqdVp2b1FWT09henVpLS1NZi1qaFhsNWVFVGJTVkxkOGdqNGQyUVVVOXlsUlRqZF8wVV9tSGRaN0s1Zw?oc=5",
-      "sumber": "google_news_rss (ANTARA News Jateng)",
-      "segmen": "korporat",
-      "keyword": "HUT BUMN fun run",
-      "published": "2026-08-20T07:00:00+00:00"
-    },
-    {
       "nama_event": "HUT ke-81 Jateng Bertabur Ratusan UMKM dari Berbagai Provinsi, Ada Fun Run Sampai Konser KLa Project",
       "tanggal": null,
       "lokasi": null,
@@ -3666,6 +3356,19 @@
       "link_resmi": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd25tZVlubk1xcXBKUUJaTjNwTjVDNGtQYy1qWmo4N3gwRnZ3YmZOMGFkdlhlMFc4UVNkR1NlWVpLeG1McWdjOWFjU2MxTDgxWmU0aDctODBGeDN4WVpaRjEwemhQVVVWVU1RMmZBU0dGYU9hTEZEVEg3Um9VMnE5QmpzRE92MG4yOHNlZFNPSkpRMnYxRFhHY3p4MW1XTVlxZXYwZ2dFb0dWN01FaHNSN0tqTXloMDNtcTZFMHFtcnQ0NFBROVk1UjBpdHh5Sl9L?oc=5",
       "sumber": "google_news_rss (Joglo Jateng)",
       "segmen": "tidak_diketahui",
+      "keyword": "HUT BUMN fun run",
+      "published": "2026-08-20T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Sambut HUT ke-81 Jateng, ratusan UMKM pameran di halaman kantor gubernur",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "hut",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUklmeG5aaUoxWGJBRi1MWnk2OEpmYmwzZ2VVejRSOFRuLWRXSTVQZXBqdnREdzU1dUphRV91bkM0T2tTLVpyYlowNERaWG12aXJrWmFHNzFUNC1kNXZJRjBCV0ptRndHUFFMV0hLZjdHcW05VTdvanpoOUZqdVp2b1FWT09henVpLS1NZi1qaFhsNWVFVGJTVkxkOGdqNGQyUVVVOXlsUlRqZF8wVV9tSGRaN0s1Zw?oc=5",
+      "sumber": "google_news_rss (ANTARA News Jateng)",
+      "segmen": "korporat",
       "keyword": "HUT BUMN fun run",
       "published": "2026-08-20T07:00:00+00:00"
     },
@@ -3826,6 +3529,19 @@
       "published": "2026-08-14T07:00:00+00:00"
     },
     {
+      "nama_event": "Kua Mantrijeron ikuti Jalan Sehat HUT Ke-81 Kemerdekaan RI Bersama Kemenag Kota Yogyakarta.",
+      "tanggal": null,
+      "lokasi": "Yogyakarta",
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmdubDB2YVNxNWdkSlBnTzY0dXRpWjRmdTZaUTdoNnhJR0ZSSGFmNWJQbk9MNElWSGlKbU1nUTVzQVJaeUg1UGVrSEIzZDJuanJGQWtBc2ZQN04yd1lKcFJORGliX1c1NUdCTmxnTHVTOFRkaUpvdXNTWExpSDFXNHgzaEM0NVQyUmFSNm9aX1J1LXZuM3RXdlNVQkl2ZmpnbVNaSVItOGVvdDVNdUxXaUNobGdrWUlRZmZpZkdTTVNrT0xlcm9V?oc=5",
+      "sumber": "google_news_rss (Kemenag Kota Yogyakarta)",
+      "segmen": "tidak_diketahui",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-08-14T07:00:00+00:00"
+    },
+    {
       "nama_event": "Kuota Mau Ditambah, Ini Cara Daftar Merdeka Run 2026, Syarat, Jadwal",
       "tanggal": null,
       "lokasi": null,
@@ -3927,19 +3643,6 @@
       "sumber": "google_news_rss (ANTARA News Megapolitan)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-08-11T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Keseruan Family Gathering BPR Tanjungpinang-Bintan, Ratusan Karyawan Ikuti Beragam Permainan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "gathering",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNy11eE9xel9vTEpaTU5MM0Q5RkpNNlJTaElMMkxZbnN0WmxIcFpPS01uWWE3bjFyekp3R0xyQVBwQUNVZ0l6ZEZSNzdpWGJXZFEzUThrRlJ3WXNGbzRxbTZSTnJ5Tnl5aVRqMjJOcktWQ19COHRhQzRmV19kTDlERmcyN1Q4Nk9pWS1aY18xcXQzZHNRSGhwcW5vRlh6NGs2WXcwMmV0TWUzZmJOS1dRMldsc0VHUQ?oc=5",
-      "sumber": "google_news_rss (Gotvnews)",
-      "segmen": "korporat",
-      "keyword": "gathering karyawan",
       "published": "2026-08-11T07:00:00+00:00"
     },
     {
@@ -4047,6 +3750,19 @@
       "published": "2026-08-09T07:00:00+00:00"
     },
     {
+      "nama_event": "Gelorakan Budaya Olahraga, Ribuan Warga Ikuti Jalan Sehat HUT RI dan Hari Jadi Kalsel",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY2daZzF6cFRjQXozZkV2NGhGVlYwTmNMVk12NVdudHF1M3NpekJnWkFod1hmQ2M4akE4V0FkdGoxeGVwWVlNeVZ2OGhqN1lLVGR0QWQ1bjNmcnpQUUFCWXdCelNPaEZIUHkwUll0Z3BuQjBKMEFBc0xvZm5BdFZqbDV0dU5GZG0tdkRUblRYSHE2N2swakFWYkx6WTF3ajVqcHI5SUVJRnRwLXVsNEw5ZUZGMVpwV0Noa1c3SzBtV3JWb1pDcFhuekp5OFR1UzA?oc=5",
+      "sumber": "google_news_rss (Media Center Provinsi Kalimantan Selatan)",
+      "segmen": "pemerintah_bumn",
+      "keyword": "jalan sehat HUT",
+      "published": "2026-08-08T07:00:00+00:00"
+    },
+    {
       "nama_event": "Wakil Wali Kota Surakarta Semarakkan Jalan Sehat HUT ke-61 IKPI, 361 Peserta Padati Balekambang",
       "tanggal": null,
       "lokasi": "Surakarta",
@@ -4054,7 +3770,7 @@
       "penyelenggara": null,
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEdFTnI2T2hwRGZrSi1ZMjhqUzluM1lxdkZ4VzdQblZ3UHBDWDRkOFpxYzNBNUNNYnNKb0JCamVjOWk0Q1dXbmdCSGRNVWQ4OWxxcC00T1ROUlJlQ2gzN21EMWU0LUhVb2NEeHJ1M3NscWhjSE01bDJjbTlzLXR3eUR4SWdGcHEwRkExX2FXNmlzZTlOVngwTFBNNkE4QnRWNmlYdU85Y0o5c19SVk9rY2RvUF8wMkdhNXE5UFNiRQ?oc=5",
-      "sumber": "google_news_rss (Ikatan Konsultan Pajak Indonesia)",
+      "sumber": "google_news_rss (IKPI | Ikatan Konsultan Pajak Indonesia)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-08-06T07:00:00+00:00"
@@ -4070,19 +3786,6 @@
       "sumber": "google_news_rss (Akurat.co)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-08-03T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Begawan Fun Run 2026 Hadir di Malang, Daftar Rp150 Ribu Sudah Dapat Jersey, Medali, dan BIB",
-      "tanggal": null,
-      "lokasi": "Malang",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTTVjZURpaUVsakxMN3F1N3FUTi1hUWFZU3BEeDhNT1hySnBCX1pnelMweTFMeEJYNEtCRjY5RjZmY1BlQ0hkZzBxcUdaZXFuVUUycTNFd3NUc0dYWjBUeEctVlhxdS1mMlRnR1AwZzdDcDZaLWhBMlMtQ2gzUkljcU5jeE9vQmZrUUhNdm9rX0d0bHktOGptS3ZVMm5nMmtJbkh3dlh2eGxfX1FYTWo1Nm9Va0N2MlpBc29aOGZKc05ndkhwcndCajFzNzczcXdObmhHSFlZUkjSAcABQVVfeXFMTkhWbVppUUpzb2FUWmdwTTNCV21jUzI5MVJkU0NybkFXTW5zaENVVkNqTXVlTTlWUEJDVGxUa0ZhUnZVcmd3M2Y3YzBzcFFWMUtxY0RyWHBpbU94QzlaOEFNMFpJNXlrS0YxSjVIQXM0LWtocEZqcmVQaFJHdWVEcWEwMXJteW0tVTQzZHJTTHFpNElfOUhQOUFyTkVqQ181WDBzOGM1OUhwalA5dHJrc3JtQlNVTHZTMzVGUnlsaGRs?oc=5",
-      "sumber": "google_news_rss (Disway Malang)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
       "published": "2026-08-03T07:00:00+00:00"
     },
     {
@@ -4106,7 +3809,7 @@
       "penyelenggara": null,
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDRKVkdmRldwaHA4V0xwYnZ1dWVKZ0RONXgwWkZudXJhTU5kc25GNTFoanZkOWl4Wl9FUFJ4SUp3b0U0V2JGREI4dXA4U0c1dEpCemVjNWhYRFVOVFlBOUliNHFyQzNsOUxpQnZFQ25YVzZTc1lQOVBhZWdmcXNMVEstcjRKQzZMMnRSckRuWU5SLS1CZkcyVTFidW9KcTFBN0FiNEljblBnZw?oc=5",
-      "sumber": "google_news_rss (Ikatan Konsultan Pajak Indonesia)",
+      "sumber": "google_news_rss (IKPI | Ikatan Konsultan Pajak Indonesia)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-08-02T07:00:00+00:00"
@@ -4119,7 +3822,7 @@
       "penyelenggara": null,
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQckFzQWNvUVM1RGNjbklZdGJtN3VkOVZVZzktWUE1S1JybTBIR2dvRGxkQmp3VE52cmV5dHlYeUItNTd4YUplczJMYkNaaktLeDB3dXU0QVBHZjlidVRUTEQ0dUJOM1NDaUJLMExtY3dCMEpKY3l3MEZtWnlRZDBjYlJKeHB3d3loV1Q4XzZXVURyVFVKQ3VwbURYTTdYSVlBSkJBZ0NR?oc=5",
-      "sumber": "google_news_rss (Ikatan Konsultan Pajak Indonesia)",
+      "sumber": "google_news_rss (IKPI | Ikatan Konsultan Pajak Indonesia)",
       "segmen": "tidak_diketahui",
       "keyword": "jalan sehat HUT",
       "published": "2026-08-01T07:00:00+00:00"
@@ -4203,19 +3906,6 @@
       "published": "2026-07-30T16:57:48+00:00"
     },
     {
-      "nama_event": "Kalender Lari Agustus 2026 Jakarta & Jogja, Ada Event Apa Saja?",
-      "tanggal": null,
-      "lokasi": "Jakarta",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VUkZGa25zQXNLb045TEVxa3hvSXY1OXV4SWVUdnNvZThxNlVYU2RZQTJHQmViMFk2aVRTR3dNYjlpeGJkRkxfYjlYQXJzQlBYQ3dvRTFEU2xDQnlOU3dMTHZpQmdaYjhyU092Qkgwdw?oc=5",
-      "sumber": "google_news_rss (Tirto.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-07-29T07:00:00+00:00"
-    },
-    {
       "nama_event": "PLN Electric Run 2026 Buka Pendaftaran ‘Early Bird’ demi Kampanyekan Gaya Hidup Hijau",
       "tanggal": null,
       "lokasi": null,
@@ -4225,6 +3915,19 @@
       "link_resmi": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjQ3Y1pVZW9aX2dtN3puUzAzZ2x4S1FIWFV5UVNGTm9VeFFldk9ZQjkwWGk0X1hKclhRWnB2U3hZQkFPVWpOUXhPeV9hX202NU91NkRPUzlUeWxCQWU5aFlJREluYWlQY0h4YkxEOVJnb3VBNlhrM0Z4SlllZmdoVzgtd2RxN3d3OExQb3VyZkZybXdPSVFPZXJSTTM2MlEtZ0dBUzhlT2xrZjJpWUNhMUZhWDM?oc=5",
       "sumber": "google_news_rss (| Barta1.com)",
       "segmen": "pemerintah_bumn",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-07-29T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Kalender Lari Agustus 2026 Jakarta & Jogja, Ada Event Apa Saja?",
+      "tanggal": null,
+      "lokasi": "Jakarta",
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VUkZGa25zQXNLb045TEVxa3hvSXY1OXV4SWVUdnNvZThxNlVYU2RZQTJHQmViMFk2aVRTR3dNYjlpeGJkRkxfYjlYQXJzQlBYQ3dvRTFEU2xDQnlOU3dMTHZpQmdaYjhyU092Qkgwdw?oc=5",
+      "sumber": "google_news_rss (Tirto.id)",
+      "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-07-29T07:00:00+00:00"
     },
@@ -4279,45 +3982,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "family day perusahaan",
       "published": "2026-07-25T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Indomaret Ajak Warga Bali Hidup Sehat Lewat Event ‘Catch the Fun Run the City’",
-      "tanggal": null,
-      "lokasi": "Bali",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM251VVdtWmMwbk1tN0hCMmQxNWxnZU0wdkkwTEdlay13ZV9OOFVyWGh3RTJIcm5lN3pIdFdKMnp0ZUJWZTJHTU9QQXI2MnFramIwcEpjMUQ0OFdoMTRjUDVrQUt1eHZyOTk4RnBWaXJQVmlyclpBalUxUW5DdXVpbkFUVDdyRTFYUzZhcjE1T1J4eGJFanJlN0tvTjFlV0txQWJNZzZsaDQ?oc=5",
-      "sumber": "google_news_rss (indomaret.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-07-24T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Ini Rute Indomaret Fun Run 2026 di Semarang, Catat Tanggal Daftarnya",
-      "tanggal": null,
-      "lokasi": "Semarang",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3lremh1MWhDVmhSRnNFcThrMG1TbUdhTWFGWHZXcU56X28yTmp6b3ZlQ1RzRFpfLWVKVzhBRFhVLW1IcjNzdGo1UEE2QkZZR0dfWWJ5bFdpMF9OV2N5WGxNaEF0RWZFdGktS0VBVnF0ZTNpODE3U1ZlaUppbjlJTDZiZWVzVGZPVFRxdjN5ZVlzTmlycHdVdC0tcEM?oc=5",
-      "sumber": "google_news_rss (Radio Idola Semarang)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-07-24T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Indomaret Fun Run 2026 Kembali Digelar",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdDYzd0Vzc0Y3d3NaSFBiQnMxalRoaFpkUHE0SFk4NGlMd3RoRUxqSFZBUms1NDNENm44S0VSSlRYbjAwbTI3VElUcllIVnNzQVhWcHNKbGs2RDQyYml3c0VPcnJiUjczSFdubzNRY1lBZTY5eWVWYWhzNnQtNzRJN1JnVllJODZTN3c?oc=5",
-      "sumber": "google_news_rss (jatengpos.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-07-24T07:00:00+00:00"
     },
     {
       "nama_event": "Sidang Jatim Half Marathon 2026: Saksi Korban Beberkan Kronologi Pembatalan hingga Berujung Laporan Polisi",
@@ -4385,19 +4049,6 @@
       "published": "2026-07-19T07:00:00+00:00"
     },
     {
-      "nama_event": "Sasar Rute Ikonik Malioboro, Indomaret Fun Run 2026 Targetkan 5.000 Pelari",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmItNXBydnF4V2l5QWtmcDJrbWhLTGd5MWhRY3BsSzdpcmUwYjY5V1BBR244dHI5YnNyc3F1YWJ2SE5TcDRuUmVfNWVfUjROZjMtSEFQSVR1Q2I3QUo3YkdNNklBVnZVaHJSdTRMMkRza01pcmZ4dFhtOTJIRFMzRnFYbkdoWTVvVlBEb2d2b0lvajhJWnV4a2hHNE5RYlI4V0toYzdla0VocVJPdXlvMDNVT00zeVN5?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2026-07-18T07:00:00+00:00"
-    },
-    {
       "nama_event": "Summarecon Bandung Run Fest 2026 Tawarkan Rute Steril dan Flat untuk Cetak Personal Best",
       "tanggal": null,
       "lokasi": "Bandung",
@@ -4411,19 +4062,6 @@
       "published": "2026-07-16T07:00:00+00:00"
     },
     {
-      "nama_event": "Terbongkar! Pelaku Website Palsu Bhayangkara Run Ternyata Pernah Beraksi di Event Lari Lain",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWNrSllvcV9GUVIxTVE5SC1NV0ZvOVlZeHNBTlMtLWpMYzN6Y3lraWlpeVVIVE5mc0FiWDFtRFRsQmE2d0FtN3NvZ19mRW9WdW84ZkcxcThZS3ZQdUhrMGtjU1VlS0ZnQ2lsZFZIRDZCVzNlUmNHRjNqaXd5SWJNTXR1a0pmc1Qtekg4dXlQZFdqTFRGZmtJUnE5UjhYRWRoNkpWdHVvRllpa1AzRVBDdWhCNS1GdlZjNWYzU043QkFRdHV4N3RpX3IxdkM0Z9IBsgFBVV95cUxNVDQ3MWZ3YUdLcXdJY1NmUjNsYnROTlQzX3JLWG9pc2J2SU9GQkZscmdZOXRJQktPcWJqTl8xYjRYS2NnX2lGeHJaUE9qSi1nVU9POGg3Vl9oYzlHRkNnNkxqdUYzQ09lZDF5aGp1dDVrNFFnUmxoYnNqYlBrUE9pWHlCYzRoR1NMYnNuQ01pMWVGMmFZNzJybDc5ZmNVOE5iWWVKWW1pVHZQV281Y3EtRWhB?oc=5",
-      "sumber": "google_news_rss (Ketik)",
-      "segmen": "tidak_diketahui",
-      "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-07-16T07:00:00+00:00"
-    },
-    {
       "nama_event": "2 Tersangka Situs Web Palsu Bhayangkara Run 2026 Ditangkap",
       "tanggal": null,
       "lokasi": null,
@@ -4432,6 +4070,19 @@
       "kontak_resmi": null,
       "link_resmi": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUDMxOHpERFpKN3hkcVM1b05veUwzN3RtR3JnWW9xYzhKLTJKVWIwaGl3aWpYYlQ3X1NacjlSSi1KY2M0WFhjbmNiOWN1WWJGYXJWSVlZbXZrdkdmalM5cnM5bndEOWNDVDZVMW5Sa3IwWDY3OERDUGtETkNfdnhSRkI3Q2RRTGZBUThFNEwydFRrV25ZZzk2OEhoclhiQUQxSFE?oc=5",
       "sumber": "google_news_rss (BeritaSatu.com)",
+      "segmen": "tidak_diketahui",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-07-16T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Terbongkar! Pelaku Website Palsu Bhayangkara Run Ternyata Pernah Beraksi di Event Lari Lain",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lari",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWNrSllvcV9GUVIxTVE5SC1NV0ZvOVlZeHNBTlMtLWpMYzN6Y3lraWlpeVVIVE5mc0FiWDFtRFRsQmE2d0FtN3NvZ19mRW9WdW84ZkcxcThZS3ZQdUhrMGtjU1VlS0ZnQ2lsZFZIRDZCVzNlUmNHRjNqaXd5SWJNTXR1a0pmc1Qtekg4dXlQZFdqTFRGZmtJUnE5UjhYRWRoNkpWdHVvRllpa1AzRVBDdWhCNS1GdlZjNWYzU043QkFRdHV4N3RpX3IxdkM0Z9IBsgFBVV95cUxNVDQ3MWZ3YUdLcXdJY1NmUjNsYnROTlQzX3JLWG9pc2J2SU9GQkZscmdZOXRJQktPcWJqTl8xYjRYS2NnX2lGeHJaUE9qSi1nVU9POGg3Vl9oYzlHRkNnNkxqdUYzQ09lZDF5aGp1dDVrNFFnUmxoYnNqYlBrUE9pWHlCYzRoR1NMYnNuQ01pMWVGMmFZNzJybDc5ZmNVOE5iWWVKWW1pVHZQV281Y3EtRWhB?oc=5",
+      "sumber": "google_news_rss (Ketik)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-07-16T07:00:00+00:00"
@@ -4593,19 +4244,6 @@
       "published": "2026-07-05T07:00:00+00:00"
     },
     {
-      "nama_event": "Bank Raya Kenalkan Fitur Raya Active di Fun Run bersama teman kumparan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": "Bank Raya Kenalkan",
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFJ3OVZFQ3dNeWNlVWdQbm5mZElGd0xIRTczZHNwZjNRYUxyZ0VZTG1ZcWxyTGVickkxUWRVNzU4YzU0YnNMZWZNNGhpbEJTVGdLdUt3RV9YUEV3dmEtNWF5MS12ODZqcXNXWlZNV0tTbVpsbWlMbXhacVFNRHFXV1FRLU53cFN5Wi1HTzVhaWhmUGNXUVJQNnRNSUNvb1I3d2lFck10SmJIV0hXTS1HTGs2aXFTUGVyWWfSAcIBQVVfeXFMTlFTRGpFUERRc3NoTWtmeVVETmppSnJ5SUJYUmZKYU4wVEVlTzJkZUhCUmZMck1DYmE3TVNkX3VRNl90a3hIMkxPajljNXhvbE56bGZkcE9oVTlQUW1KT243VG91YTlMX01OajJZVl85VkRkVTRsaDc1YVE2eGlpOEhFY2d2TjlnRWg3UzUwY1lLNkJuLVl3MmUzQVI1ODlUVlN4T2EyY2kxb2FvX0JVMnZEYmpvNG9xeDlJTnBUOUNRbXc?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "korporat",
-      "keyword": "jersey fun run",
-      "published": "2026-07-02T07:00:00+00:00"
-    },
-    {
       "nama_event": "SiBakul Jogja Sport & Fest 2026 Hadirkan Lomba Lari Sekaligus Festival UMKM",
       "tanggal": null,
       "lokasi": "Jogja",
@@ -4645,17 +4283,17 @@
       "published": "2026-06-27T07:00:00+00:00"
     },
     {
-      "nama_event": "Fun Run teman kumparan X Bank Raya Siap Digelar, Ada Merchandise dan Doorprize!",
+      "nama_event": "Tembus8000PendaftarSumselBhayangkaraRun2026JadiEventLombaLariPesertaTerbanyakdiS[...]",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
-      "penyelenggara": "Bank Raya",
+      "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFJTaUJxVUh6WjE1V2tEaklaVVJCbmVTVVVJczB6bW42SWhnSk1NRFNSRWQtVzRzZnNMMkdON1lZb1N4YzI0SFluNFVTQWM2R2JVcmE5WHY3WkpvV0xzbG9TUXd3ck5qOGh3aFBHaHlVODNvcHh3UnBrYUw5dlhRYXFXY1hZemRmaHU5T0lQYk9KN2t6T3hVVm1tSlQ1OXBYcE5SYXFmdnFraUF3UkhCelUwaW41TVU3cF9CVEsxRmQ3UdIBygFBVV95cUxOSTV4MHc4N3UxQzB2QWF2NEtlTk9yZ2x1YWZRUUU5MHFtRE14Znk4MlBDQlBFc1g0UVJpUUNNXzI1WXUycVRZQTUyMFZQOHhvWEdWclVwZVQyZVdDX1dfYzI2c192Y3FDcUw5RGM1cWZJMkFwSllnZ1Y1YkhEVEJFRS1OYWJJTjkycXN2UXlVVHo2NndrR1NsTFlaSHFqZDd4U0FMZThnTmh4b2NadU9janI2d3dJZkRsLV9ubk1pNU42bkozUGQ5UXZ3?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "korporat",
-      "keyword": "jersey fun run",
-      "published": "2026-06-25T07:00:00+00:00"
+      "link_resmi": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSEdJMUlnQWpvaGg2VjNXXzZrTGdkdlViX1lFTklYem04VS00T0FwQjY2VlpfZHpEUFFYM3FvaHJtQzBxZ3FBQ0c3ck1xWXJYSDhVM1NLOGxQTFdYMmc5ZVBfT3dyRmpNZGFJWTJla1B2S1g4MEhNYzI4Y3ZtaXcyRGw0NmZQWjdkRG5JcVhZRm1yckFfdlY4dkhnRHZiS1dkYllCUl9fS05LMWV3MkFWLXhBaEpXbnhmUGp5bVVHb1VMLVduRzdmR2NLdF91cUJMZFRWWmwyMmt4X2RhR3BoNUprOUxBVDJudnJ3d3BmYjJlQknSAeABQVVfeXFMTWNSUGo2TXR2YWZoRzd2SFVWcUtoRVRtZ0NjY3NlaFJtUDZFMVAxNC00dzI0MW92azVRR08wRWhTZFdwM29GV1dwRmREWDAwMl9qdmxmRnNHWVcxV0VtUE9GaGVUYk0xcE5hUUVYdzgtS3d6eUJVcVNyUTVCbG00UElOTnNEZThzZlhzeFpreU5WMXlUcnB2VWVxX3dfSnJ1Tm5kUUdjYTI0b3NXc1JQZW5MS3lSWnlGTzZORXpJbHNUbUlDNzFsZzA2aXQySkNOZnhYdGNrQXVLckdPMWFyRnY?oc=5",
+      "sumber": "google_news_rss (sumateraekspres)",
+      "segmen": "tidak_diketahui",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-06-26T07:00:00+00:00"
     },
     {
       "nama_event": "Pancasakti Run 2026 Hadirkan Half Marathon Perdana, Yuk Daftar Sekarang!",
@@ -4669,45 +4307,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-06-23T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Ikut Fun Run Juara, Legislator Rusdi Layong Kenakan Jersey Argentina",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnUyb0V6VlZPelE1MnhVU3Qwbk43NnlPVWI5YjFMdmxuM2dnQUJLMGdNbjRfOVd3M2RUb2FoMXRPalZSQXVWeUNVY3ZTcHNqY2NuLWJJZFBUeTFxX1dYejVENXU1MlJUOXdDaW16a0gyOHNvTFZ5RnRZQ2FJOHktTVBoWE11VW1rZG5LUlZGQjZUVXpVcVZnQ1k1dXN0SHIyQ2o3czJTc2TSAbABQVVfeXFMUDJaRVNuRUtMUmt2RDd4OTQ3TlR4V3RNTmtIeVBzSDNabWtCX2lGT05EWGdfWHh5MUFxbDV2RG9tOWpQaUw2MlhvYnhlNklsN1FpYm52VlVyWjY4aDk2OF8tMUNOZ2owS0lsT21hRWFoVnFQMm9NZlFBVGF4b3g1VVlnSDAzcXh2NHlKQTZ2X0cwdWpqaTZjbVpoZmxSREc2SGdFZ0F1WkVUSm5ROVJ0QXc?oc=5",
-      "sumber": "google_news_rss (Ujung Jari)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-06-22T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Family Gathering IMA Chapter Padang 2026, Mempererat Kebersamaan dan Mendorong Sinergi Ekonomi Berkelanjutan",
-      "tanggal": null,
-      "lokasi": "Padang",
-      "kategori": "gathering",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPajl1a1lwUmhEakplX01YRXo3NkthRGQxQkRrN0haUkplX2d5YTNNbjlsRWpZdXBHaFRxanQwZXJ2UjNwT19xLXhmaDRHUnBWYVU0YXgwclVlZmUtNDVKWWRFUXZvckZnRW43SlBaeXpmNnlma2Y3dFhIZUNNRmJuLThNNHp6YkFBNUFOeml1Z1I5cmtDVkY4bW5iSG4xeTBfVkRJblU0Qm5tRWNKYks0TGNzMG1EdUM0VlByQlI0WnlIaWZ1d0ZVWDZEUVXSAcwBQVVfeXFMT2o5dWtZcFJoRGpKZV9NWEV6NzZLYURkMUJEazdIWlJKZV9neWEzTW45bEVqWXVwR2hUcWp0MGVydlIzcE9fcS14Zmg0R1JwVmFVNGF4MHJVZWZlLTQ1SllkRVF2b3JGZ0VuN0pQWnl6ZjZ5ZmtmN3RYSGVDTUZibi04TTR6emJBQTVBTnppdWdSOXJrQ1ZGOG1uYkhuMXkwX1ZESW5VNEJubUVjSmJLNExjczBtRHVDNFZQckJSNFp5SGlmdXdGVVg2RFFV?oc=5",
-      "sumber": "google_news_rss (rakyatsumbar.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "family gathering perusahaan",
-      "published": "2026-06-16T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Ribuan Warga Tumpah Ruah di Jalanan Kota Batik, Fun Run dan Fun Walk Yogya Pekalongan Padukan Olahraga, Heritage, dan Toleransi",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX2VSV1JGdGh6Q1ZMOGxhYndkM2trdTBUamJ0Q1RmUFhseDlpdzJ1RmZlZ3FqWEpLWWdNMndndDBNNDFod1dYRHE4bWFGZzZ6WVNVM2pRNTBvZEw3M250Tl9rUkZYY0ktd0dGS3BUbDZxRDJTVjRFakhuek1jcFJjYzJFbGZDMUs3NWV6UkJ4ajlzNXRnaXhSb2pfdEJvaWxpdjRKSmkyNzR1aHhuS19YZTJhT1c0WEtBRzlfTFBrUjRTWDFMU28zanhydkVLd0tMejN6S0c4SXdkMEhVYVZxbC1JWkp5eWdDTFdV?oc=5",
-      "sumber": "google_news_rss (Batik TV)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-06-15T07:00:00+00:00"
     },
     {
       "nama_event": "Daftar Rute Alternatif Jakarta 13-14 Juni, Ada Lari Maraton",
@@ -4762,29 +4361,16 @@
       "published": "2026-06-07T07:00:00+00:00"
     },
     {
-      "nama_event": "Mantra Expo Bertransformasi dari Pameran Material ke Festival Lifestyle Internasional dan Fun Run",
+      "nama_event": "Penjualan Rumah Laris manis, Pengembang The Nest Sanctuary Gelar Family Fun Day sebagai Ajang Syukuran.",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lari",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWEoxM2R0M0JicUNUbVA5NTJVVlYwV3A4RG03RnYxMDFKaHlGamtheFNDQ3MxRVVDeFJNNTgyV3RSTnlROFR5LU93REhmTHhlYVQyMkgwei1CQ0hVNDg5QWt5OW4ta3hvOGFfb1A0LVpRUUpKbWNRdUNtTjZ1WEtlTC1LTERyeWJGZWtvc1hrVEttMlBlU3VMaklXQTFUZkRCT2dIeFlsdDg1UzFEbHRINUtFZTVaUmI0NFA0dWk1LTl1TGFmd3R3YldxR2d3dkt6eVZOag?oc=5",
-      "sumber": "google_news_rss (Tribunjogja.com)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVNBRGtlclpydExKVEFENWxWY1A3bFl4RkVHMkxIUEl6ZlprM3JXeHdILUl5OWo3NlFTR1RVcnUyVE9TLXMxcGFEQllRTTdrallVRFVnd05FMU1nRmFjX01vWmowUmNmdWdhQWdmczFFSzdaNHpUMHlGR09SU1JFSXNwYzl2bkVxSVY1NVR2YUxXaHVuZXIwb1VzTDE5NkN3aEIyUDM1aVFSZkNxbkJJTzZVSHVhdUdIV0pCa3pEM1U?oc=5",
+      "sumber": "google_news_rss (Mattanews.co)",
       "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-06-07T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Gelar Jakarta Sky Fun Run 2026, Transjakarta Usung Misi Keberlanjutan",
-      "tanggal": null,
-      "lokasi": "Jakarta",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXZQd0tHdy1oU28tWTdpMzB4a2ppNWNtZFkxYUZuYzNrOVQ4OERVelZjMU9qc3FMbXprQkpUTnFaRXNjUDc1NVlHRXNSLWFyQnAyV1lsTjBRckhQQkZBTm9HSVY4aWRQU0k4ek02dzZWVXEydHpaMklmS3ZBZEdiRHk4V3dkRXZSR0VWRmNDdEZLS3U1c2l2aERlbkYxeUE?oc=5",
-      "sumber": "google_news_rss (MIX Marcomm)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
+      "keyword": "family day perusahaan",
       "published": "2026-06-06T07:00:00+00:00"
     },
     {
@@ -4801,32 +4387,6 @@
       "published": "2026-06-05T07:00:00+00:00"
     },
     {
-      "nama_event": "Jakarta Sky Fun Run 2026 Targetkan 5.000 Pelari di Jalur Layang Transjakarta",
-      "tanggal": null,
-      "lokasi": "Jakarta",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2hMSXVxZkVVX0xyT2lPYXV5MnhiY2JtMzBwMlVQbnZkN1dURVhZeXRoSUxCZ3A4ZWRDa0ZEZDBzdzFReFJZLWhoTDdhTHVJVEdKcDlaUU93VlAxRDkwN1JYazNLWUdXUVBHMjRxd0NLRV9HT0hHbUdTcC1Oa3dhY2sySUdDclZ2MGozM0QtQ09wLUlsczBCNnFzaWJLeGVNY2dkeUlqanhpTjhBMnFaaTBKQkpsdE0?oc=5",
-      "sumber": "google_news_rss (InvestorTrust)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2026-06-05T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Jakarta Sky Fun Run 2026 Siap Digelar 12 Juli 2026, Lari Diatas Jalur Langit Koridor 13 Transjakarta",
-      "tanggal": "2026-07-12",
-      "lokasi": "Jakarta",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ2M4RmQ2QnJXYnh5VHBDUTdoT0Z5ZXVuMEhza0NtNVo0UG9DRFNvTld2czIyeXFKNUtIODZuQ2I4OF9ycndLMGR3TkJXaWRRZVZCOE9pVVZWWlJUTkk4X0RjVE16UnFHMXRLRHdtUnd2TGxvM3czZmdnRDYtaE5qcU8tRUhqTjNVSGFhcjdvdlhiQkY5N3gwdU9mWWtJai1VTW9peHJjajJfM0VtcXFGVndkdU9DUk0yU1J1WE5UbWpfYl9Jc0FNT3hUaFYtZ0lja0ZjMmpxSGtWbzJQSXBESHc4NA?oc=5",
-      "sumber": "google_news_rss (Wartakotalive.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-06-05T07:00:00+00:00"
-    },
-    {
       "nama_event": "Polosoro Purworejo Agendakan Bhayangkara Fun Run 5K dan Musda 2026, Cek Cara Daftar dan Jadwalnya Disini",
       "tanggal": null,
       "lokasi": null,
@@ -4837,19 +4397,6 @@
       "sumber": "google_news_rss (Joglo Jateng)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-06-03T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Lari, Sehat, dan Berhadiah! Soekarno Fun Run 2026 Jadi Event Paling Ditunggu di Sumenep",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkZRVGllQWxZaHF0aUdTU3hzd3dTWDJiUTFWWElpTmZQMThmZ3paUXhOVGR6M182dVhNekdmeWRsOTE0RnRHYnpPT3M4cFpwRkhES0U2eWF1MUJsR0pkNGhLUm9CbFFmWFphbm5FOTNMVkt4Ukg0MGJiUmlxNVpJWGxGOGJpdnNnNGlMVGJiUFgxSVBJdmdQZG5wQml1S0o0YWpycWZpZU8zTDF3UlB6bEZ3QUs0Nmx5?oc=5",
-      "sumber": "google_news_rss (Detikzone)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
       "published": "2026-06-03T07:00:00+00:00"
     },
     {
@@ -4864,32 +4411,6 @@
       "segmen": "pemerintah_bumn",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-06-01T07:00:00+00:00"
-    },
-    {
-      "nama_event": "HK 10K Kota Magelang Targetkan 10 Ribu Pelari, Desain Jersey Terinspirasi Batik, Catat Tanggalnya!",
-      "tanggal": null,
-      "lokasi": "Magelang",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeU9jTVEyRjk2cWhBWDNZZ0Z6dlJkZVljbVNIeUNCWE5nTExycFFjOVRsWEp2TS1DSkxhQlFvc2JuSTBJWXZldEVGMjFsWnNHamxjRDQ1YnRfY212NjFUcVZrWmFHbE1HNVpMY2FYU3prUVJXb28xTXVnOTE3SENwLU1NTi1FMUM0aHVJRTB6azMtTElXUm5DODBiSmx5QW1jVHFHNmg5cTYzbFdYcVVfV191ZEh3MXIwT1ExVGZsbGdlYWhOMEdCbWt3MjczLURZZmhpMi1LRnpSaXZNTEpFNE0wMNIB6AFBVV95cUxNZEE1OGZiU2Q2SURPQm01VlZyRklycmc3c1ZyUTlqU1IyTV9RaEJEZXREMHB4dDYtbkxlSUVpZlhCcFNEWV82YnNXcWd0TVZjTl9oTGRsRnB6VThUanRxN3Q0MWR1bW45OHE4b0E2VUVEanNYZ3Y2N2FxMW8zZktSZ3ZhWkl5YTJ3YWpmZEE3SW1YRFZjWGc4VWludEZnaDlhVnRmX0xxcnRfMUJobnZDcVR3VGlUQVpVb3JSR3ZDektQTTB2YjRRU0tXcDlTRWdJd0IzVWJFSk0ydXAtVG1nekQ3NTZ4Smts?oc=5",
-      "sumber": "google_news_rss (Radar Magelang)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2026-05-31T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Catch the Fun Run the City, Ajang Lari Bergengsi Indomaret Siap Gebrak Kota Malang",
-      "tanggal": null,
-      "lokasi": "Malang",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTdnaWNOU3BzOVo3WXhQZDNqQjFhQ3lPYS1IRGhMU0d1Y2YwYWk2bW9IeXhDREZkbm5ISWIwbmRsYThlTElSZEtvbVlobmlHNjhjZjNLY3VCXzVaNTV3MHlGdGtqb3hNYm9DSVhTUnFnWkRzeDRCTFhnOHhuZy1pOFAzVVZ3RkhZZlRBVlhSSVhYZDNkZjdYQnlDbGJ5R0drRDlMVEdMVzh2eER3Ujhv?oc=5",
-      "sumber": "google_news_rss (Malang Posco Media)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-05-29T07:00:00+00:00"
     },
     {
       "nama_event": "Rupiah Borobudur Playon 2026 Siapkan 4.000 Kuota Pelari, Ini Biaya dan Link Pendaftaran",
@@ -4929,19 +4450,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
       "published": "2026-05-23T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Indomaret Fun Run 2026 Bidik 6.000 Pelari, Bandar Lampung Jadi Kota Pembuka",
-      "tanggal": null,
-      "lokasi": "Lampung",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWm44OGRyMWJyWXZ5ME5XVDQ3ZHFKNldxdEpoLVlIRmJzVXo0Zmh1d3pwemIwZzBkWlNlNDdfZzR2cnVnVW5jQUpPNHgzaVdnLVFLNTUzV0NNMjk0dE1xVXZfZ2hQYkxaUkp5cnZHWWhnUWxtUXctOS1zNHpfa01iYmI2aFRTQmdnS0ZoVGRpOWQ4V0dTMkJsaGY3Wk4?oc=5",
-      "sumber": "google_news_rss (rmollampung.id)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2026-05-22T07:00:00+00:00"
     },
     {
       "nama_event": "Pendaftaran Masih Dibuka, Riau Bhayangkara Run 2026 Akan Diramaikan Artis Ibu Kota",
@@ -5035,19 +4543,6 @@
       "published": "2026-05-12T07:00:00+00:00"
     },
     {
-      "nama_event": "Ingin Cari Teman Lari? Temukan di Jogja Run D-City 2026!",
-      "tanggal": null,
-      "lokasi": "Jogja",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRUxJYUhPbHE3OHk0YmwxXzNJd3VfNHpIelJsS0lBdVdORWFRYi1Sak5OUjExcFNoc3dNV3FqSnNpQnBuMFFiWVpXZ0lETjdodFpyU01JdnF0eXlOZV9PSGxRUktyOTJhcVAtbVRGVmJYTVh6S2xMZFZLQlR0WndfWFQtQjJvRlNxZnJfT0xmb0xLandNcWctQVZNdndEQnNfVHZlalI2QdIBrAFBVV95cUxQYU03aGZjSGxJRmF4NlMxQ1RhUzV1c2JJYUVHMExORFFralVnWGk2a2JkWUc4c2gwNkM3MDVCck5XTHFnUzNqTEFadVZEZzBwRE9jSTVDRjhEdjVsVEdTQjVQc0h6VEdicnhrR0RTR2puelBocFRIMXJYd3ZzVDA5WExiVUZxX0xWUEdaejRlMmozNVpKQVFTUUoyYW9SVWJhdGhIZDNWRUFWSEpE?oc=5",
-      "sumber": "google_news_rss (detikcom)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-05-12T07:00:00+00:00"
-    },
-    {
       "nama_event": "Makassar Half Marathon 2026 Event Lari Terbesar di Indonesia Timur, Kuota Hampir Penuh",
       "tanggal": null,
       "lokasi": "Makassar",
@@ -5061,17 +4556,17 @@
       "published": "2026-05-09T07:00:00+00:00"
     },
     {
-      "nama_event": "Jogja Run D-City 2026: Digelar 24 Mei, Daftar Detik Ini Juga",
+      "nama_event": "Cek Waktu, Cara Daftar, dan Hadiah Jogja Run D-City 2026!",
       "tanggal": null,
       "lokasi": "Jogja",
       "kategori": "lainnya",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQekMwdEJERkhQNFdCYXpHMDd5N3VZMl9lQldIVkN5X2x6ZlVqMTA2YUwwdWN1MGpPdmlINFJJd21IV0JYcEJqRi1yWW5vRTY1QnBLdVhZa3NxM1NveGQ3Q2tSQVpEWENKTE1zV3dlbWZMLV9ZNmZXYTNnckgyQjhCM2JNczJ2czVhRlpyVFlqNFZOandUZUVpX28wRThNdzZIOGJrU2xB0gGrAUFVX3lxTE9ISHY4aFYxMHpaQUtadXlaWjNWS25BRTBUN0hoX0JUNy1FNjhRd3dyWXJNc1VaUHNqZ1d5V2NiT1NTNElLc2dDMDRJR1oydlRRZUFmWlpIclhLNVNna1JfMENLYzc1NzgzSWtEM0doYVVvM1g1djBSZm90Y21FUmUyYy1OODByX2JKVkd4QUJJR2Z6Z3pYYl9vVHVJZy1DS0M0MU1qbTJhZG9JMA?oc=5",
+      "link_resmi": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2o3clBkekQxNi1yZU11QUhQVFo0Z2V0QWk3SEZXcy1IcE9jT0pYRXZFNm1FWHpCQXlzNzF6WXg1YUZTRS1waEJlb1J6a0ZVSVlwTVFTbFRRTjE1bFZTZUFyYm9reFRlbFJxYU9QeU1kN3lHV0lOalFjTm80b0NHc2RKc3JsUVJkeUVPd2pkRE0wdW1aUWh3VDRacnR6OG9Q0gGmAUFVX3lxTE4wVGlkUjgxa2N4SkZEWmFUTTE3anBIS0p0cnJOQm5KY3U3VXZsQkJiVkY2Vjltay02aFZtZ3o2NHpQV3Bid0JMZ2d1R2psV1BTQ3VSdEtXWTV4bDAyeHpQcjBwNmNuYmltVkREcjhUaHlIejRCYWo0N09RSXdBUDREd1R1SmV2d2N4aGJDYjIxUXFDMTdYY0FHZDl0NUJzVERBTk1GMGc?oc=5",
       "sumber": "google_news_rss (detikSport)",
       "segmen": "tidak_diketahui",
       "keyword": "lomba lari 2026 pendaftaran",
-      "published": "2026-05-06T07:00:00+00:00"
+      "published": "2026-05-07T07:00:00+00:00"
     },
     {
       "nama_event": "Link Pendaftaran Jogja Run D-City 2026 dan Jadwal-Hadiahnya, Amankan Tiketnya!",
@@ -5113,6 +4608,32 @@
       "published": "2026-05-03T07:00:00+00:00"
     },
     {
+      "nama_event": "Pendaftaran Slawi Run 2026 Masih Dibuka: Ada Kategori Pelajar hingga Master, Cek Biayanya di Sini",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lainnya",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcFZoTDh1ckIwV1I3WnRrMXlsamFfVGpjaHRMTW1XYl9lT3M3MllsMHNDU09hcWY0T05HdmFhXy1IZENXSm5RSktNdVZuOEo0U3RJYnR3WW1tRkhuekwxSUNLSTB2b0d6RWVYcFhlY0l2bDluXzNuVlNCNUZ1UkU0ZjNMQ2ViQjV5V19hQlh6S25PanpTWTR4Z0RNS1BFSnBQZlk1THhzTlZvejBPZEJrZ1ZOblVBUUJkSDhlUUNmV01GaXF0MjRRM1RzSzJHa0pHTHh3aHVORzI2MkEtNm85ZA?oc=5",
+      "sumber": "google_news_rss (Tribunjateng.com)",
+      "segmen": "tidak_diketahui",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-04-30T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Merayakan Hari Kartini, Perusahaan Wajib Bangun Ekosistem Kerja yang 'Family-Friendly' bagi Wanita",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lainnya",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUDdoZjVVdmpDWFFNNUNjUmprVE1IRk1oRHlScDZJalhoQWl3VjFhMXBSS3RjVXdRcFBhcWlVWkFRRHVFdnBCcUxqSXV1TDZTSjhKTUlNbHU2RXVhTkVRRmxFa0pqX2JHa1lQNXo4MGpYVi0xa3lyQ3ZuTDN6ZFhkakNnSkl2bGs0U2RxcDY3elhjbmRncHNobEN4elJzZXlxYnVKQWhrMjdzY0pyOHZadUNpbXdqbEZkcW9DSEF2LW1QVkYwMGhQbWZhaGhQVFdDSmoxNjFuN3pHczdTbUHSAd4BQVVfeXFMTUhkU240aVg0STJpMVh6aWJMaHlEQmkwTUJKWnM5c0JiQlZXT2lrdmJWajRxczZJcnVLYk81eUtuU1BfZXo1Rzd4SFNiclBnVDVPYUtfcEtqTlZMbjRHWk1ZSFV3REdhcTYzeUJDc3FTWnFYeG9lQUtxdllqbF9Xb3hDVHRyVV84Nk1ZQ1Y4Ylg0LVlXa09nN1pmWDEwZWRqOGQtUWZRQmF4YWYzRU1waE4tZ0ZXQ3VweHVka0pnd0VjNzYxd0k5R3phNmx2a1hwOGx5MjA4end1RmV1b3pR?oc=5",
+      "sumber": "google_news_rss (Suara.com)",
+      "segmen": "korporat",
+      "keyword": "family day perusahaan",
+      "published": "2026-04-27T07:00:00+00:00"
+    },
+    {
       "nama_event": "Ketua PUK SPAI FSPMI PT Paxar Indonesia Sampaikan Sambutan dalam Kegiatan Family Gathering",
       "tanggal": null,
       "lokasi": null,
@@ -5139,30 +4660,30 @@
       "published": "2026-04-24T07:00:00+00:00"
     },
     {
-      "nama_event": "Rayakan HUT ke-75, SMA Regina Pacis Surakarta Gelar Ursulin 75 Fun Run, Hadirkan Kategori 2.5 K Golden Age Lari Tanpa Batas Usia dan 5K",
+      "nama_event": "Info Lengkap Rute dan Pendaftaran Untidar Run 2026 Kategori 9K di Kota Magelang",
       "tanggal": null,
-      "lokasi": "Surakarta",
-      "kategori": "lari",
+      "lokasi": "Magelang",
+      "kategori": "lainnya",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOVZON2Zrbm5mTXVOUTdkRmxXRE84b1lPdTBoRllEdE9tcXdnRlk1WDYxcG1fSVBKeXlPZEtLTWVnUXVHVEt4N1c3SjlGRDVSaGZmRy1IRGR6c25GcTVONGxhRkxUalgtVkxETXNnTWNPdVJQQ2toQWRYYWcxU05jbHlOdVlWc0Y2WTlBMm50V0FXempLUkdWOFp5TDhJZlZ6eXEzUUZ5UVp3TEFxT3E1MUVmbGJMdkhCcmdUcnY1bHFTUnJndHJ4VHFlS25XNkZPWldhVWpQMmdkUzhmTUd0NnFsMGZFOGJwZ0hz?oc=5",
-      "sumber": "google_news_rss (Mettanews.id)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQThzQ0ZYMi1FaUQ5eTB6OWxrT2ZTaXczYkQzU3VZTDNrdklrblNHemt4WlUzWXdRY2ZiVzRPaS1lSkRNTXYwbU5DY0xwTTZWZnk4QzFtM0pIa0JzRy1ndlVyalFLZ192Vi1iNVhGX0s2cmNZby1fRmJTZG9tbUx4RUNtdXljM0Z3Q1NWcXRTcDJKTlI5UHRuTGtQSUc0bmdDc0FsZzZLUTN4VU5QSmpQVEl2TmlTcVdGVVh4djZaUS16WjFoaUhSWnduSWpodGNYRU1pRXdR0gHCAUFVX3lxTE9jVGhpNHFpUG94QzJXVl9pLUpjMFJjZnJmT0kxNGpraEhHeEdNSWtmUlVtWThvUE9lTWN4RDI5TFZheGNrMHZZZExJVGw2Tk01LXR2THhSLWZsZ2ZVeGtCZzZka0dDQXhpLXhYTnZrLVYtbWtjLXEyeHFJUWJMLXMtU2tlMlpxUnZQLVdaOWgtVG1FaFp3NTZaZ2E3eGdGT21pVVBEUmZTekwwang3U3RUclZDblR3SzRBZU10RTludTln?oc=5",
+      "sumber": "google_news_rss (Magelang Ekspres)",
       "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-04-18T07:00:00+00:00"
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-04-23T07:00:00+00:00"
     },
     {
-      "nama_event": "Run For Animals 2026: Edukasi Satwa Lewat Fun Run Keluarga di Taman Mini",
+      "nama_event": "Daftar Jogja Run D-City 2026 dan Menangkan Hadiah Jutaan Rupiah!",
       "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
+      "lokasi": "Jogja",
+      "kategori": "lainnya",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNnhBV25OTEs3TFZSU3k2NlU5ckhDalVBc1owMF9sOG9MaFRFcGp6N1BkeWtobzFudVJqVWw1NE9qV1Job1NCMW1qc0VuYXRQc3VCemg2RlVIWVpjdFlrZi1GV0pIV1NmbXFrODJzSXlqMlRiZVdnc0dneU5XaTRjYlhNeFJxUDNHdktvWlBnekV2cXRyOXZRUU16YlJMUXFVNGh2c2ZUeXhJQWxXNlJpcGhWQ3MyLUNEWkVVMGtn0gG8AUFVX3lxTFBmellpaHRzNjcwcDgyQmJndXBRMm9WSWRjQXZXOFlBTUwxRUFNSElZQmR2NjIyY2habDlmMkdlUkM3QUVJVmktMVIyZDhLQ3N0b2VQcFlMXzNlMk43T3AzYmgtWDZXczk1VUlGZTVzWjBzMmx4R1lsVUpYaE9fWWpKRXI0RzdiOXNuR09DeWJZRlNONDY4UDdZdG80LUlhME1yTUxFNHJ2OUFjc0tXM3FmMnpfc1lNYUNuM1k5?oc=5",
-      "sumber": "google_news_rss (nationalgeographic.grid.id)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeXlqTjdrN0FhOUhtTVg4b000MTNyb0R2LUxSUEZfUFZpdTV3YzdFblRvUGxKRkFld3FuUVVsWXoxbm9CYWlEcGJPeGVkM0Y2NUVXQy03SFdjUTU1OTBNWUpUMWxKQnd6NkVYNGt1eDN4ZW94V2Nadkx4VWk2WnpVNUw5MHAyNW82dFdtdE5Gd2pHR2FvT1BxUWJzWXQ4WS0yVkZKV21UOHAxUHNqUkJvNllZb9IBuAFBVV95cUxNSUVNc0NlYkx6YUlHTXFSMU04OHl6VEhQMFFkeUEtY2dlN2FzNmlNMFBwbG10TEdfQUt6X1RIQ3RTUEZSajQtV1VQTVdIOEc2VGJBTU00Zms1VFIyZFpkRGdvdXpfSGhZWFVjU0pvQ0R5LVBORkRSQS0ybnJqOHpCQ2hOUGtEbDgyczFQdDl0ckN2clNaTjhJUmFZTFA1c1pLZkJsaFphWk5LZTdsaXRFeWcxbW85OXFI?oc=5",
+      "sumber": "google_news_rss (detikcom)",
       "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-04-15T07:00:00+00:00"
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-04-20T07:00:00+00:00"
     },
     {
       "nama_event": "Sekda Kota Bima Pimpin Rapat Pemantapan HUT Ke-24 Kota Bima",
@@ -5176,6 +4697,19 @@
       "segmen": "tidak_diketahui",
       "keyword": "HUT BUMN fun run",
       "published": "2026-04-02T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Jogja Run D-City 2026: Jadwal, Rute dan Cara Daftar",
+      "tanggal": null,
+      "lokasi": "Jogja",
+      "kategori": "lainnya",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0NnTmNyOHRuRVVoY3dtX0NRVlFUekFnemw1X01sdWp6QnBXTWpWYlcyaUxKNkVkR014Vm1sb2FGelMzY2hnRTRfYzJtLWJ5d1ZpY0N0bWhZMnpDQ0sxN2RSQTlOenNYMWhtampYRjRmaXlRSFdZcXRkMlloVEdJYVRGdU9uVVROcUVMWS1BZVFZSmM?oc=5",
+      "sumber": "google_news_rss (NNC Netralnews)",
+      "segmen": "tidak_diketahui",
+      "keyword": "lomba lari 2026 pendaftaran",
+      "published": "2026-04-01T07:00:00+00:00"
     },
     {
       "nama_event": "55+ Ide Tema Acara Halal Bihalal 2026 untuk Sekolah hingga Kantor",
@@ -5282,19 +4816,6 @@
       "published": "2026-02-04T08:00:00+00:00"
     },
     {
-      "nama_event": "Fun Run teman kumparan Running Club Edisi HUT ke-9 kumparan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdWVDOEh4dDhvZWpaUkhkUnJteUxHUkdFTmUyTHlJeFZCcVZBQTVKLXREdmswWmhDRnZNXzN6MjZ0dmZ4dTAydldJTWlxNDhJVkNIOFA1VFpoMjJjWGVXRTVhVVQzeHBtUE9kMTFVOGtmc2J2ZWVXZFY5bUg1aXpGcWREZ1hDcERZbXJ0blV4S1c5Q0daeXp2NVFKODJsclBDQnpTbl9lY1VlNG_SAbMBQVVfeXFMTUR5LVhQekVxV1U1SzFmVUVjRlAzT0ZvU1NicTIxR1VmR2xUdE82N2NPX2pSd1hGVTVpVEhVNHhkX3plbVNabHJ6SE84ZXJYdnpYSjdudWtfYWFJc3RnT3lFMFpMVW9scTUxQ3JseUt4UnFvaDBnbEJwRVVneTVQa1JsaW9tZWNjUWlvMVFrY0tWTnhiNFlkZkxCb29FcFJDS19xQnpEckM5UUJSMFZFSXV4UE0?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-01-26T08:00:00+00:00"
-    },
-    {
       "nama_event": "Agrinas Palma Nusantara Rayakan HUT ke-1, Tegaskan Komitmen Dorong Swasembada Energi Nasional",
       "tanggal": null,
       "lokasi": null,
@@ -5319,19 +4840,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "gathering karyawan",
       "published": "2026-01-18T08:00:00+00:00"
-    },
-    {
-      "nama_event": "RS BHC Sumenep Gelar Run Berkonsep Sport Tourism Berhadiah 1 Miliar",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdjhLUEtxS1V2T2pBaVQtbWRnaVk3UUsxN29CS2dzNTloako3WGVNTlVmbllIYXdvMksybnEzcDlvNDVYNUYxMlVBSjViSm1IcnZoWldPa0NPNWh0NUE1Y094Z2lyZGtRbmJPWk9HVHFDcDNMY1hGWTUwVlFVektNaFdzOTJQOUt6OWlkNlhwUm13TWZ3SFpocURGbUdTcVQ3aVBlLXBlMjc0RWdQcHBfQURDOWZxcVdlZDRUSA?oc=5",
-      "sumber": "google_news_rss (TIMES Indonesia)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2026-01-09T08:00:00+00:00"
     },
     {
       "nama_event": "Perkuat Go Digital, Atakrib Yogyakarta Satukan Mitra dan Brand Nasional dalam Gathering Akbar",
@@ -5386,32 +4894,6 @@
       "published": "2025-12-22T08:00:00+00:00"
     },
     {
-      "nama_event": "Hadir Lagi, 75 Peserta Ramaikan Fun Run teman kumparan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUxFTnRNdUFKa1BDRUlZREo0a2cwdWNhZ1ZUajVQNnltWEc4R1ZaYjFTMjdYaWU4amI3MDh4aGxOdUJTNHF1Y1RtT2JBdHBCaUpXQ3dOMUdGeGJmdkUzdDB5UFMtcGdlZjRBUExjblZBWVI5N0dybjVUdkdmUVFNT0xvdTlHRGZJYTA0QjNlRGlhV1pSYnNWNFRDNno5cGZLS0ZN0gGrAUFVX3lxTE05U2ZRWXluSXRfME9WRmJFdUZEVzkwOUpVczNnZnNmNTBTNzJueHJTWFRKb1dMY3BQdzhXVkZNM2k5VWcyUVZPRmlkX0djRzdTWmwxcVpweXltRDdPZ1REWkduOXdXZmlUNC1VdEVVNHgtQzNqaEtjdGUtSVYxOXFEcTAwUXhLdkY4LW5Yb3pVVUE5LXdBRTdpTi1iWE5fNG5xQmJZcXhNMUxkMA?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-12-22T08:00:00+00:00"
-    },
-    {
-      "nama_event": "Hebohnya Fun Run teman kumparan Warnai Area CFD Sudirman",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzJrUmdMRXhvc3dUU0dVTFFQaUlWZDdHU296ckhoYlFFSWR5dko3bjNlblZGaTNNYUdDTWw1V0dWaVljelBIdjVmWXlYR2JrOXpqRmZPSkhLMFJ5MWZRM3REMXI4UldzTS1pZlZ1LW45YTBCZDh2b1JDYlZlWlNkazFzdnl5T18tWS1NVHBEN2FhbWJEN0xxT092MVJQeWhRVlhIaTV1WdIBrwFBVV95cUxOaWlfY3lkdHI5aXRzckRnX3ROaGhFQVZ6SjJkNmpkSTJLUXZOMnBSUklCMXlfREZZcXpQZWx2bGZhdENLdWxqTnlLVnhWeHZLbklYYW5SUkZCMVJILXRUdkh5bGE5bENfSGZib2o5VmhFTHNrd3U2RWE4LUlERnh1NWdmNXMtTmZIMUhpUS1LY2lRTmFOV3RkLXd3OENtbVdGZ2JUSFJiYi1sV0x2Mk40?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-12-22T08:00:00+00:00"
-    },
-    {
       "nama_event": "Perkuat Silaturahmi dan Meningkatkan Etos Kerja, Atha Prima Abadi Adakan Gathering Family",
       "tanggal": null,
       "lokasi": null,
@@ -5449,19 +4931,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "family day perusahaan",
       "published": "2025-12-03T08:00:00+00:00"
-    },
-    {
-      "nama_event": "Ratusan Pelari akan Ikuti Gayam Fun Run",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjhRckk2MTQ0Vjh1Z2JudmZpMUlCNTg0Y0RqOFpCOUY0OG9kZTdGRXgyZ1ppaWdDV1VXdWNUMVlWZFc2cXZySkoxUWc0S0hZaWRkT0d5TU5neUpVZlNYVkpBSG1laFZZRElydm9wOHl1TzV1VUxjSzhUNzBCTHRMTXphbXp5SEg5?oc=5",
-      "sumber": "google_news_rss (SuaraBanyuurip.com)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2025-11-29T08:00:00+00:00"
     },
     {
       "nama_event": "Rayakan Capaian Hijau Bersama Ribuan Karyawan, BJA Group Dorong Kesejahteraan dengan Mengedepankan Praktik Bebas Deforestasi",
@@ -5542,19 +5011,6 @@
       "published": "2025-11-20T08:00:00+00:00"
     },
     {
-      "nama_event": "Heroic Fun Run 2025, Event Lari Semarak Pahlawan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTEotcERlSllES1lhM1FidGlJZ2Zubm9PcFNTSGxmQWs3bUQyU0ljTXlNaEdnSUsxcURqS2szUldjTjlmQnVOZjBPUzNIWnhvdldsQmVGQ2Q3b05DRU5FcDBIbHY0MU81S0wyRTV2LWFmbEl6bFZmOGVXU1pJYU5mWjgzTU50TGpGcmNuRjU0WQ?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-11-20T08:00:00+00:00"
-    },
-    {
       "nama_event": "Harmoni 41, Semarak Family Gathering Pekerja PT FSCM MANUFACTURING INDONESIA",
       "tanggal": null,
       "lokasi": null,
@@ -5594,32 +5050,6 @@
       "published": "2025-11-13T08:00:00+00:00"
     },
     {
-      "nama_event": "7 Langkah Awal Memulai Bisnis ala Kang Tae Poong di Typhoon Family",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3dkLXZHSmlRaFdNUWZLeXZaQ2Vxd3ZtcHpkampucnAyOXpjRVh3ajBZX3NBUTRua2VnX2ZxWXUzMVJDbkdnMWxxSzdTM2VXVVAyd3BsRFp3aDNEWFdvSVJsekRhbVVmaXIzMEk4TEQ5R0I5aGE0QUFGYTJWMlZKSk5CRWhkSEVEVW8tcmZkMlcybk5EdVpJMEJ0czR6OVhCWWprTUx2SmhQd0xmcTM5aXMxUExhRkZZcno0UTVaSFdUSTDSAcgBQVVfeXFMT0JpbWJKZndXMVFRVHd3UUlXbm52NHd5SW1wc0R5TExiS2lCb0w4ZWFTUzNlV1p3LUpqUkpoSGstb2o2WHBIbUJJMjRwU2d0REtLUzJaT2IyT0ZOSUk3S3pFaW92cTVVVUdUV0pLYjhPQl9lWU5pdDdmbGtqUFZQYzdEUnJwQTl6SU5mMFNqbE1zQnhuSllPTTZBRVRvWlhRMlcyVEdrOW1GbEtVZnhtZlphU2JvR2tWQWFSTE1uZXRfN0xOT1IwRm4?oc=5",
-      "sumber": "google_news_rss (IDN Times)",
-      "segmen": "tidak_diketahui",
-      "keyword": "family day perusahaan",
-      "published": "2025-11-02T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Serunya Fun Run RSUD Grati. Siapkan Jersey, Medali, Air Minum dan Buah Gratis Untuk Ratusan Peserta",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUUo4ZWE1ZFFVUlRwNm1feEJsRXhjZHVVZ0NkQ3JfYlpGUFQ5UGJKQ3FfLTRkcFJnQW1peVRXeVQwZVNHXy1PUFBLMUJoUm5MZlYxaXl6cGxqeXB2TFBMOGJZOVhhR0VwWTM2T25uTzdzd3JDVGprOXFSUEY3Si1wVmZRWkNwZ1QzV2VScnFMWktzRzQ0S252MFJPSWpmX2o0WUpILUcxZk1wZGRCRmg1RHNxcjlCTGtWSHgzcWlGcmQ3SGJ6QjFHNTJLcHJrNnJjd0E?oc=5",
-      "sumber": "google_news_rss (Pemerintah Kabupaten Pasuruan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-11-01T07:00:00+00:00"
-    },
-    {
       "nama_event": "“Harmony in Colour”: Momen Penuh Keceriaan di Family Gathering 2025 PT Sumi Indo Kabel Tbk",
       "tanggal": null,
       "lokasi": null,
@@ -5633,56 +5063,17 @@
       "published": "2025-10-26T07:00:00+00:00"
     },
     {
-      "nama_event": "Jum’at & Sabtu, Berikut Jadwal Pengambilan Racepack AHY Fun Run 2025",
+      "nama_event": "5 Budaya Kerja di Perusahaan Typhoon Trading dalam Typhoon Family",
       "tanggal": null,
       "lokasi": null,
-      "kategori": "lari",
+      "kategori": "lainnya",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHBuZ25MU1JBVmxNclFvMTFoSFk5dTRqQ0NDVU1FbFJJRWJsRnVwNVNKMTh4M3gzU1RXcGN4U1d6N3lCdHVBeUlEQUpid2JzTl9DTHAtekEwNEk2WnJFTGJkZ2wxNWNsd1hyV1JRcFVpQnNYYUpVNnJRd0xJa0NTNlJ4ZWN5VFNxU2lMdFlRX1M5MVhGa0E?oc=5",
-      "sumber": "google_news_rss (https://demokratjabar.or.id/)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-10-23T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Ruas Jalan Ini yang Dipakai AHY Fun Run. Ada 6.000 Peserta, Berebut Medali & Paket Umrah",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbkJ3TXZJdzRseVJvbnFmWGtJZGNsTlNuQTBFTUJwTUZUYlpDSmQwNzhkLTdLb0JhV3dib3NwU1huM2NMSVk1R1M0OHVOQldzWm1EbnhHdG96bGtwRnptejNHNF9sSFZrbTJTXzR1ZW9LazJFclFHT3RZWDc5cVoycHVtZWhkcWNwMkZHQ2FZeWctbkI4bS1SMXd2QUJIemtPbmN3WVhIOXd6OFpHZjVZb1NWcnZfRHhVRFd0SVBNLXBVUQ?oc=5",
-      "sumber": "google_news_rss (https://demokratjabar.or.id/)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-10-21T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Pendaftaran Demak Fun Run Dibuka, Peserta Dapat Jersey Hingga Kupon Doorprize",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTl9xTGZMSk9WdTBsaDlHdmxVeFdURjZWdDNRSURPc0loak9Vbk9lcFFmeF9ORE1DR29rUzloVGRUWTJVSDVmZ2VDWklVc2tXOGJIUm1uOEZ0c21HSng2TjdYaEdFclpoYW5abXVBNDVqUlQwUW9pU0lkMER5emZhLWJtZjNLVENPeEVCM3hQeWZpRXFVX3hOam05LU9QLWlWNVU2M0p4SDBXRFU?oc=5",
-      "sumber": "google_news_rss (BeritaJateng.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-10-20T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Potret Semaraknya Fun Run X Blibli di CFD Sudirman",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWlU1Q0xBcV9CQlJDbUpZNU9yS3RSaGZaZFJvVEtCS0Z0cF9Wb0F1UXpoOHNlSC1fVTN4NkVmT2NraUtuQURYOUtiUXB0bkQwN3ctSkJqc3JzZ0dLaDAyYTdyWHhpcGo3Ni1iQURsZGpyNjVLODZMbXNLaE9TQ0NDd0lfYkNFYllxMkhrNHZ4UzdWaFFfc2FRdmhReG9teU3SAacBQVVfeXFMT3lpTmVXYVlmYlh2cUI5ZUczUFdBVmlSQTBlb1JMZkJ2NlNER2lJY1Awb25BUUFWVnhNbWhnekJ2QnQ5SzlQd3NTUjFFbTNDTk5KVlN3WF9HMHFkY1hnRkxsRnZabTlMX2RRNVFKcmp3b1VIVExLNnFXU1VLU3dJNEdsZFdyeHFwbEJsd3lLcng2bmZQS0E1MnVodUZ1RVl2eFVnMlp4YU0?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-10-13T07:00:00+00:00"
+      "link_resmi": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFNWX2Z2NlNGNmIxWE05eWl6RUJaMjcwSG44UmFTTzd6WU5NMUZzSU5leEJ6ejBMaHJXbWg0RDdpcHNDZWdGa1dsU0o1SVlzWGd4eC1ReW5hMUFLckVIRDV4b1JCNzdRODhFcno3TzViNU5DQTc1YUNweG1JbHV0WWxPWURwVzJoeXcxRnNGU1pxTjNhVjJoZEFmalFEZ0VxQU56cGJ6Sk5wUTZVN202ZTJHUldvN0xqdHNXNzZ1b9IBxAFBVV95cUxNTTc2ZktzRnV1ZFF6SmI3b0E5X1QtREZPeDk0NTkwTm90eS12TFhhU05uRUppSmhhbmRHMDZDdFJoa1JLcDk4RTlRX0xnanptZ1JSTTVtU19mUVpJRXBEbjJ0b19FZkhzYkY0TmE3YVE4YUVCX1dzTnMwbWFNNHE3a2hzeUh5TzluZ1BBcXo4Zk9IUThSYkRWYkNER2xfN2Z2eVRqNVM0czVGVnBKQVNGVVlNekxRTlRScTdJMUlHbU5sSFkz?oc=5",
+      "sumber": "google_news_rss (IDN Times)",
+      "segmen": "korporat",
+      "keyword": "family day perusahaan",
+      "published": "2025-10-18T07:00:00+00:00"
     },
     {
       "nama_event": "Sinopsis Drakor Typhoon Family, Lee Junho Jadi CEO Perusahaan yang Nyaris Bangkrut",
@@ -5763,19 +5154,6 @@
       "published": "2025-09-29T07:00:00+00:00"
     },
     {
-      "nama_event": "3 Drakor Lee Jun Ho yang Membahas Bisnis, Terbaru Typhoon Family",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2NUX0phdVR6MjN0bXVERGlHMlhSdVphVDFGV2RqaFZmMHJuRzhYVEU3S05NVlJpLUlDTFUyMEk5N3c5b2Q0YzBnSEtOdTJ0bGZ1YUNqa25tZW9nRFNVSFpPWmRveDdPMlc3cjJXTlFDMloyYjlWdzI2UXUxdzdHT2RsbnhtUC1oWFhMZXpYbGMzcUcxUE5XMEFXVUhnZ1hzWkFtOVhFVjhQTDkzS0RIYWR2dVMwbE9BS2RBM9IBwgFBVV95cUxQUk16b2NfN21nVThKcUxfdDdTNUt1QTJuTy1rTmxZODJfY3A3STJxR1RuOXROTTgwc3U2MURBV1oyVlB4UndyVXh1OUUxUmVBT29aNVdGdmJSWHB3aF9LN2ZSbDJFeHhYMXZXSS00QVJUVE5yRTZkai1VWGtXejBZNU8xVU5INGxvaGZXVERkMVBIb1MxMXc1VEo0Z0QzZTktV1p5eDdCSG5xblQyQmxzeGFZNUdfTmYzNXlnQVVUOWRmZw?oc=5",
-      "sumber": "google_news_rss (IDN Times)",
-      "segmen": "tidak_diketahui",
-      "keyword": "family day perusahaan",
-      "published": "2025-09-27T07:00:00+00:00"
-    },
-    {
       "nama_event": "PT DMU Gelar Family Gathering: Pererat Kebersamaan, Tingkatkan Kinerja",
       "tanggal": null,
       "lokasi": null,
@@ -5802,19 +5180,6 @@
       "published": "2025-09-21T07:00:00+00:00"
     },
     {
-      "nama_event": "Unisa Gelar Charity Fun Run, Ajak Komunitas Lari Berbagi ke Panti Asuhan - Krjogja",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": "Komunitas Lari Berbagi",
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXRla2xFZkcwX05BdnNYU0JUam16Nkl1MVRQbmY4RW4xYTdWVWYydzVhTG9Pdkh5V0RjRG1Ya2hiWENJZlcwbUpaRU1ybGVDYVpuWlhoSVlBMkdINE5QaVgzMTJXUUFRTjNVZUJDLXZwMFNRbENqX2kzX1BYMk5qM0xPSlFTRXVSb3RReW1YVTBzTDJ6cVBNaUd6REpBZXhmWnd3ZEdRdEpVaHhzUXhxUHMxYk56Mnh10gG-AUFVX3lxTE8teGE4OENGa3hfS1U1eHo0RHhmdVlEaUk0Tm4yOGpnVl9rXzhQY0hadkVDdlQ5SjA0Zk44QjEyS2J5VnBDSG9UdkpVdW9CUnJDVlFVSWJCV01ZQVNlejZGSmVxYXV4d1hDZHZaY3phdlYzZ3V4OEE0NFFtSnlZSDV2SktsRmdENm9BUkpDa01uMS1QU3c4cmFRLUtFXzlHQ2VSZlQxcUxQYkF4TVpSdFFqVEprNlZxSFRrRGhuRnc?oc=5",
-      "sumber": "google_news_rss (Kr Jogja)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2025-09-20T07:00:00+00:00"
-    },
-    {
       "nama_event": "Rayakan HUT ke 30, PT. Paramount Bed Indonesia Adakan Family Gathering Karyawan",
       "tanggal": null,
       "lokasi": null,
@@ -5826,19 +5191,6 @@
       "segmen": "korporat",
       "keyword": "family gathering perusahaan",
       "published": "2025-09-16T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Cek Tulang hingga Gula Darah Gratis, Entrasol Bersama PJA Mart dan Indorunners Balikpapan Gelar Borneo Fun Run",
-      "tanggal": null,
-      "lokasi": "Balikpapan",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdlhaLThsT0xMcHoxd20zUWExMDVHdGM3ckhkZUp4Q051eG9OcWhVRFVQOHBvdGlGb093SHJUbnVpVW5WRmVWTVpwM1QxYm11RTZGMmxHeEhpNWxrR1RZQWpyeWtRMFJoSWxoSHpiRlJlWGV5WkhlSncwS2V4MTRhRUhDdDY3SlhQMm16R3pZMWFlekJMWklxYmJXVzhLVF9zTmwwRHh4YmlOMzNGYmdEUnd3NzFVMUU0b1U1ejV5LWxuSWh2RkctcDU1YVIyVkJUcnk5MWxyTTBlSjNaU3VVUHFTZkRlU3dXRHFlaDBKOELSAfYBQVVfeXFMUHN1ZTBpSmdXV3BldlBqVnF4RG5rTmZrYUlpYnU1SFNXR0w4aGdHeWdOcE1MTmNoYnItME1kX3pxNTBuNmVCc1ducHd5eFNrSVR0bTVlMXljR19GamZmREZxeDlNY0NqU01yWEpZSWVsZldvOWZJLVlMVF9TRHNZTFkxaW53aWVCUWtZZ1BGaFgtbDAxclkxUlBpNHRQQm5YSnJTaURWUjVtRjIyNzl6UGVIdWdUblhyODFMQXZjRUx4aHBBNWRiTzZDVjBtbFZaaV9ldmhrTnVUczZXRDFWbWhUUk90U2lXclU3YWEtR3lCTm9kSTV3?oc=5",
-      "sumber": "google_news_rss (Kaltim Post)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2025-09-14T07:00:00+00:00"
     },
     {
       "nama_event": "Family Gathering Anak Yatim Piatu Unilever: Merajut Kasih, Menebar Berkah, dan Berbagi Ceria",
@@ -5854,32 +5206,6 @@
       "published": "2025-09-02T07:00:00+00:00"
     },
     {
-      "nama_event": "11 Agenda Event Lari Jogja September 2025, Ada Lari 50K yang Menantang",
-      "tanggal": null,
-      "lokasi": "Jogja",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWk5qLThLcHB2a0xSZzNoN09vazRmcTh6bzNXVXd1ajA1aTdicFZtREpWZVB4TS1nWmxUdnJyOUp4NTg3ZEt4NU1yY1JQWEpPQml1OVVkTVRBWlByT2lUX1hPMzlFbWtjTmxkcnk0VmxCQ0dwb0J0MmxnbEZ3eTZKVHc2SmtyYlJIcVp4ZlJLLTUtOUo4SHhqVC1LRHNQU3pYdGVRUU90d3BtNWNPaHNELWY2dzl0Y1l4a2d0eE5oS1BnSkZDcVFDdtIBzgFBVV95cUxNNzJiMHMzSkxMWjhZU1RLbVlzUzJEZHZ6MWRabXhLS1N3MDRVc1Rka1NOdjM3SjltZFJLZjJmRnhSWko3eGJhbUVQeXUzSmJ2Nm5MaEhFNjVtRFlfd0pDMVF6UDJJQ2owUDY0dkJQdnVTMjhHU0stXzRGT09kVmFjWmhrcmpXQ3NsbFFxdXNsREV3VllMaURCTWFtaDYyNnRFZy1mRTN2UXJaLThBVWxGTWRGUHZDS2FiN1JrX2Zyaml2MGVWNWpTZlliTFF0Zw?oc=5",
-      "sumber": "google_news_rss (IDN Times Jogja)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-08-29T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Fun Run Spesial Kemerdekaan Siap Digelar, Ini Jadwal dan Cara Ikutnya",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVJsZl96T0k3Q3NVYi1CYXRoSzVSZEI1dEhuUVlnWjdYQ3lLa2JHR1hmT20yUk5SOFBkOUhjUWwtckYtUlNRTTBQLWs1ZG5halRDWjNYMHdWOWNiQVU1WWVTVkNSTXFMUnR5Ymt4RmM1dmMxajJkZ3lDUmUwTVFNYktRVjdqZlJkcEpyQlZocU9IQjIyekxsSC01TTh3czlhZnNXQVdIRnUxT2NUOFhXQ1JsOE55OTDSAb8BQVVfeXFMTlh4M0VUX01VZ2RqUDBIbXhBZ1R3dVA0d2FEU0tRSG9nRFkwTTZjNjlSOUdRVUlpLU01eVJWZHhwbmlHLUtCMlY4eWdIcG9hNS1hVnB0XzlZOXk3bDlWcTVKMnhZdkZzNzJhRWVPeHZNYTZseFpxdm5yRTRJbEJoZWd5d0ZESlR4QW44TjE3SmRQYzQ3NGdWWThJd0J3Y0ptOW5RcFdSNDhycV9WUm9qY0FQYW5jR005dkY1eno2M1U?oc=5",
-      "sumber": "google_news_rss (kumparan)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-08-27T07:00:00+00:00"
-    },
-    {
       "nama_event": "PT. MICS Steel Indonesia Adakan Family Gathering Untuk Pekerja dan Keluarga",
       "tanggal": null,
       "lokasi": null,
@@ -5891,19 +5217,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "family gathering perusahaan",
       "published": "2025-08-23T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Gosumenep Fun Run 5K Bersiap Menyambut Ribuan Pelari Dari Seluruh Indonesia",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNU93Y084eVFNQ3dGNWdrU3FnRUpNMllfZlpiNEtxMGFkSHJDSW5GaDh6ZFFudVFTdXluUm9IVVNkRi1PWHRxa3c1alg1UWFyaHNHWDd3THFlRktlWmFxNHlLeHRGNnI3a3d2RUtfTi0xd0ZOak56eGtEWTI0cWZQRmhZMTNjaUpyS0RmTmVwVHZfMXlQbWZla3JjRHptY3EzdF90WlV1elA?oc=5",
-      "sumber": "google_news_rss (Peka Aksara)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2025-08-21T07:00:00+00:00"
     },
     {
       "nama_event": "Respons Pengelola Kebun Raya Bogor soal Dugaan Pungli",
@@ -5945,110 +5258,6 @@
       "published": "2025-08-15T07:00:00+00:00"
     },
     {
-      "nama_event": "Gorontalo Fun Run, Pengambilan Race Pack Mulai Tanggal 14 Agustus 2025",
-      "tanggal": "2025-08-14",
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnB6WlVYR2hubTNHUml1RERHaDhTNjZlcG82TU5LaFdzbFJLRVVPVU9LX1ZtcWlrUkktMnMyWW5EVnFHYVc4SjVFYlBuaHBBNHhlb3RoM013UENwV0g0ZUhmS0pDSzJBVEFpU1hyd0RLSFU4YjJKdmhkOGp1NHdjeU9lR3lSX1ZjUEVUbG1Fal9fQTRzcUQ3VktHamM0UQ?oc=5",
-      "sumber": "google_news_rss (Go-Pena)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-08-09T07:00:00+00:00"
-    },
-    {
-      "nama_event": "10 Ribu Peserta PKB Fun Run 2025: Semarak dan Penuh Antusiasme di Kabupaten Bandung",
-      "tanggal": null,
-      "lokasi": "Bandung",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVDZqbzNObWFyd2JfQ2tPb0sxVktiVUctSFBsODFoU2hWWVJLWlJQRXVVdU1fS29aVVQtSmxMWTUtbkY5S0lHRGtWNjh4cm9SVXhWYU9XbW1Fa2RDVEJXQ2x1dk5LZnY3SFdHYV8zTTZ5bEpjRWNvRFVfUk1Jd19SMkI4WTR2c1hwWUwyTjNUbFd0S2VtTWJvZ1RIdjFkV0tvR1NQMFhSenQ5SE1OLXBIMmZsa1IzeDZpZTVfMWZiMnfSAcYBQVVfeXFMUFhtTXVXNzdrXzRfUVBBc3RIdkplamZRNTVJcFlVTmdhRUttclpybzU0ZEw4MHVmNE8wX2Z0SHEybm5KcmpvcW5ZdGpPYzJ2UUxEWVRUaW1FSnY1UlJMN1BjOGxRZktIZ2lhaUtpUEc4cFN0LWpLRDNqUUxXVC1LUDd2bWNsTzlzYjlQbnZMQkJNWDBXRjlLeV9idTktTXdENTVwLW9vdUx3WEJyZ0V0a2R3Vl9MNHdfV0lfb2ZpaTA3Y051QUFn?oc=5",
-      "sumber": "google_news_rss (Fokus Satu)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-08-09T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Fun Run Teladan Running Community Meriahkan Reuni Akbar SMA Negeri 3 Teladan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGhUUnU1UDVYLVVfbHdJSWZRRVE0OUFVS0RmcnNqdGw5a0pkUk1jRV9NUzJhazlYbDdRNUwyZjBSTWVLSGV1ZTBBZ202eWhNanNZaktkNzU4Nmc1ZEh0ck41czBMU2lEZTgwd3dUZlo1UVRmenZqYnVrRzhqSUV6clBubmphU3lPYXZaT0pKdlJkanNuSzVzMDNCUzYyOW5FbUhz?oc=5",
-      "sumber": "google_news_rss (Nusantara News)",
-      "segmen": "komunitas",
-      "keyword": "jersey fun run",
-      "published": "2025-08-06T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Rahasia Mystery Box Gorontalo Fun Run 2025: Lari Santai dan Menangkan Berbagai Hadiah",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXp4SVpoMmFpOEp4N3E3TWxySkxVbThPbjNMTXZ6NWNOcHF5cGlZZlRJSFlReC04ME1YLS1kdTZ3dGhBbEdQMGxUeXpUMHR4LTcyUFBpRjZJMm13ZGN5VmJyeWVxRkdnMXdtNjhCcTJvVHV3NzR6eUxrMTRXdDU4a2RmX0M3b3BsUlRjSE9mcE9MR1AtdjRIUndJaVE0cTVsT0J6TzV3X2w1c2hHTmVXaXpRRnZ4X2U5NDhHcWswMHlHVkcwVnJNaXNR0gHPAUFVX3lxTFBMdHMtZUhWRG95SVdPVGJKNTlEVW9xSE9ST2hQQXVheVNpS2ZPdGljWjlETVJJRS1peEZNU3NTbFFFVXB1TFVEdUw3VTFnc3ZkR1dsWVRPUllTS09Iei1lMUwxSEloRTNOc1QySURBaDBZazhNYU9zWXdUcTNJTlJ1c3l4b25nTE14OVZ5VFZXTDRDd3B3UzVhdFRlZkVSaVliUW9nd083ekJyYjJST29vMU5oTDNHWlBfNURHcllISHZ2TG1RTm11RU1pbFV2RQ?oc=5",
-      "sumber": "google_news_rss (Hulondalo)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-07-29T07:00:00+00:00"
-    },
-    {
-      "nama_event": "100 Peserta Fun Run teman kumparan Meriahkan Area CFD, Intip Potretnya!",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjFyWWxqSmUzLWdRa1BfYjNEUk5pYW50MlVBaHFCR3VwVkdVclpuTTZTS3lfTnpEM1UzdWRBYjdUR3hwdUFDU0NhZlpMOFBXb1pfRmxDM2drRDMyT0NvR1FoMWgtZTZFNXZuRmxjSEFqaVVob3JnSGFRMUZmWmU3OTlDZ29DQkk5dkpibXFYSkxSbzV3bEJUN0tGbVhBQXJNVHBhTE1tVGtWQ29xd3RxS1RBYjBMWG0y0gHAAUFVX3lxTE5xMkVXOXdFeWx0WGF3dGRVOFNuVXBPSGoyc3dCclJhM052UnFRLVRiOFliWXhKd1BvLS03VkplR0dURW1LSFdkS1dJUGJZdmtabFFpc18wMWhteFJSUWdfM1EzajJLNlN1Sm9nSHAtWjV4SUthdkVTUERPaDBNMWxMb1BHUUNaQmFZWXZkcUQ5S2R6SE9QQ2RBYmZjTGVrUlI1WW5ZeUE2ei0zMW1KaTNDdGxFaldCaDVQd0l2aV94eQ?oc=5",
-      "sumber": "google_news_rss (Kumparan.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-07-28T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Ekslusif untuk Peserta Fun Run, Fox Hotel Gorontalo Luncurkan Jersey Bahan Premium",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbGxmUXJlektLd3cyeFJBUVVxbmJQOTVGbzFuQVJvb2lLVVktekp4aGw3Y3dON01zV2hoeFp6M3FOMzBSWWl1Zy0ySlI1RWpVVDk4ZlptbjRyZEt3a25YZmx1bWlOeWVWYmhtb2FaY25MdGp5NnZBNUVzM0lRSjJTNVVFd0tFMVRjTVR1NGNzZlRNbGQtMXY3SXdjTEtiZmdHUXVXWm9hMGZqdzJLalBXa2taeW8yb0VsZS1VNXNmem_SAcYBQVVfeXFMTW1LRVhiVjFMcnJvYUJLMlQ2SUVyT252LV9NUkl3MXVrbGdSbExGeVZlNDRsUkxIcmpxWlBiQ1VhdjhBRFFGdUJlTThTYVRGeVktcDFVTnk2UGxJTS00SXg3WlBVU29xNnZBc2w0djlMZlZYeHkwRTZ6NkZlbVQ1MF9ZUkpMVWxTSGN5dHZMYjNHX2Z1OHJlRm5DNHlwYlUwNjlmN3NsajBieTBOZEstSVFfNUJkcWF5RUtYVUVtbnI1MEdDR1R3?oc=5",
-      "sumber": "google_news_rss (Hulondalo)",
-      "segmen": "korporat",
-      "keyword": "jersey fun run",
-      "published": "2025-07-27T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Fun Run Makin Gaya! Fox Hotel Gorontalo Tampilkan Jersey Adem Standar Pelari Profesional",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONS0xaWw1YW9qUDlMS3FISEFiQTk4V0dER1M4M0YtRkp0Nm9wZzJGckpJdDluUXBNMFVvaHo5bVVwTGszUTNlZzVaTWMyM0hKd3FkQk4xVVg0ckdMTVBWb2c1U2Z4cC1nTWhOWW9lWmFTZ0NqRHdQYXRFazh6R05IZWROZTVRejFaNDRTclk4NkRCdHplN2Rxam1HUEhYY1llSUhreXN5MU90QWJXZzNRUXZjaWY?oc=5",
-      "sumber": "google_news_rss (BeritaNasional.ID)",
-      "segmen": "korporat",
-      "keyword": "jersey fun run",
-      "published": "2025-07-27T07:00:00+00:00"
-    },
-    {
-      "nama_event": "KAI Bandara dongkrak sport tourism melalui \"Glow Night Fun Run\"",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTdhMWx2emwxR0gxWWR3bm5IX2lKSU4zMmJfOGwxTEpUTmloVjQtMUtuZ091cU5kLUxtY29YelNva2lPVnJXVmwwd19KZHl3NU1QYlg3TzJxcnhOWTY1ZmhSTllNeHdETG8xQ0YzSmJ4OWYyNGwybVNSZ00xU3VOOWtvblJuZThIY05sNlRvQVdOeVZWNTBMQWlHcUMzRmpkQkxkTkI0dw?oc=5",
-      "sumber": "google_news_rss (ANTARA News Yogyakarta)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-07-25T07:00:00+00:00"
-    },
-    {
       "nama_event": "BRI dan PT Eclat Textile International Bahas Masa Depan Karyawan, Dorong Kerja Sama Payroll Karyawan",
       "tanggal": null,
       "lokasi": null,
@@ -6059,19 +5268,6 @@
       "sumber": "google_news_rss (Suarajawatengah.id)",
       "segmen": "korporat",
       "keyword": "family day perusahaan",
-      "published": "2025-07-22T07:00:00+00:00"
-    },
-    {
-      "nama_event": "First Anniversary, UDM Indramayu Gelar Fun Run dengan Menghadirkan Aktor Tommy Kurniawan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2N1aGsycXVKdWMwa3dvRXBoelY2Rk9uTDFnQVYydnBlTE9FYjI3RTBPdm1WOWlKQWNhcE0xNndvQ3ZZckE4eG5iVS11cEZKRTlMM3pDVTk3dk82RDd4QlY3M3dmX0N4SGF6UzF5dWNybVJXdy1fWVJnNk9mWmtYVnpEWkowSzZlTFQ2WFVhcHoyZVlpV3A3Z1dDemdyb2pRV3QwdnlsOG5uaTEweHc?oc=5",
-      "sumber": "google_news_rss (Kabarbaru.co)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
       "published": "2025-07-22T07:00:00+00:00"
     },
     {
@@ -6101,6 +5297,19 @@
       "published": "2025-07-19T07:00:00+00:00"
     },
     {
+      "nama_event": "600 Peserta Meriahkan Family Gathering BPR Kanti 2025 “Color Up Your Spirit, Light Up Your Happiness”",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "gathering",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVlXYWlER1VvWlE4TjY1ZHRHVEFCQjE2NTVQWkhSaWJYUHllclFhZGxzRHhhTDZXSVJSMWZnOE52SmExdjVvZC14S1Y0YTMxMkVmcExDdHZrOUZBTXdjd00xRlhHQTVwQmlXV3d6azctZHdtMGlRWWJaN1liQWh5ZzJ6NGFvRDBZazdPaGlfNmRHUEtpS3N2YUU2MWRwMVdWRWhOZVZxMFJfOVlWamc5VXEtVlBzeGJFSzBUeU50OUdFaEU?oc=5",
+      "sumber": "google_news_rss (Bali Ekbis)",
+      "segmen": "tidak_diketahui",
+      "keyword": "gathering karyawan",
+      "published": "2025-07-19T07:00:00+00:00"
+    },
+    {
       "nama_event": "Family Gathering PT. NT Piston Ring Indonesia: Wujud Nyata Kesejahteraan Pekerja dan Keluarganya",
       "tanggal": null,
       "lokasi": null,
@@ -6125,19 +5334,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "HUT BUMN fun run",
       "published": "2025-07-13T07:00:00+00:00"
-    },
-    {
-      "nama_event": "AIR FUN RUN Bentuk Dukungan Pemerintah Tingkatkan Ekonomi Lokal",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ3k3UGZKSlQ4TTRsdmlrNlNVd1lQc2ZUclNEbVhyRGFFY09lY3MyUGtuN2djRzVKcy16UFJOV2h4TFJXNkdWUzhlNld3N1VkRTdMN20wRG12YWtTMVdkNTl6NjZiR1FCNHlJVUU5M093SkRtdjVENWNkQW90azBVM1JUalBjbXZPcGc?oc=5",
-      "sumber": "google_news_rss (60dtk.com -)",
-      "segmen": "pemerintah_bumn",
-      "keyword": "jersey fun run",
-      "published": "2025-07-09T07:00:00+00:00"
     },
     {
       "nama_event": "Kebersamaan dan Keceriaan Warnai Family Gathering PT. Dein Prima Generator di Go! Wet Waterpark",
@@ -6166,32 +5362,6 @@
       "published": "2025-07-02T07:00:00+00:00"
     },
     {
-      "nama_event": "Jersey AIR FUN RUN Resmi Dilaunching, Rio: Punya Makna yang Dalam",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDR0dF9Wd1BBVHBfTktoREpqdVZfb2hyWlZOZ3o1TVBMU0YyZFU2QUZUWmxsQUFfMEdUb0p2MGE2SWxwZFVZNEdXWG5EN19JZlR1bWtMNkVlUHBiY1ViYWxfYUN5QWRyT3FrTmR6OHU1RXhFZDNXZWdNUU9yOVVOSERFMEF3Q1pXTXlabHoyU2lIUURYX016b29wT05yZXFIS2pPUjln?oc=5",
-      "sumber": "google_news_rss (Gorontalopost.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-07-02T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Keren! Jersey AIR FUN RUN Siap Dilaunching, Rio: Punya Makna yang Dalam",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeVpnZlVPMWVlenhESkItOFBCZENwR3FZLVZtWEsxd012OHZKOXRmT3N5UEdjWHZqdFN3OUVpbW1qLWdXSjJCNFlEUTluaWNCTXFrcm40alhUZGxoTE8tU3hQMmcyTVdPR3Z5WGZQek5EN21DMFZ6c1BFTnhaQUlPbEVjWHlUeFdQX3o1b2J3?oc=5",
-      "sumber": "google_news_rss (read.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-07-01T07:00:00+00:00"
-    },
-    {
       "nama_event": "PT. Musashi Auto Parts Indonesia Selenggarakan Family Gathering ke Dufan Ancol",
       "tanggal": null,
       "lokasi": null,
@@ -6205,17 +5375,17 @@
       "published": "2025-06-22T07:00:00+00:00"
     },
     {
-      "nama_event": "Fakta Menarik Digiland Run 2025: Dari Jersey Daur Ulang hingga Donasi Lewat Setiap Langkah",
+      "nama_event": "Parents Gathering UC Family Business Angkatan 14 Mengangkat Tema Bisnis yang Dimulai Dari Keluarga",
       "tanggal": null,
       "lokasi": null,
-      "kategori": "lainnya",
+      "kategori": "gathering",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWVQcHdFalZyUW9EUzhqTlhXZUl3SFpwb2FMbVVtMi1tRGZGY3BTRVpaZ1BzVF9RNHBtS3lIdzVCaVI2eFhNMGVhYzJNbWdHMWgyd25QdmozSk11amljRVViZGtFQk9ndGRLTm1ZZllEV28zVm5IaXZua0I0emlfTXQ2SDNXWUpyeTBXVl9pUUlMWFpqQjRlZnFGQjllMUJfblF1VHFYcGlfRTNtck9aN3d1ZDhuNGl2ckI2UjlNaw?oc=5",
-      "sumber": "google_news_rss (Telkomsel)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcUYwRmd4bjlBT3Fua0M0dUtWTkZabktyN3owQVcwUFQtTnVXOGpZZHllWGpGMGtJWXJvWHlJTWFqb0lJV0Z0Zm84Y3kzbnkzYjZJbmw2cXQ2d2VYQ0gtR1gxYmJydnF1ZjY4bmc0OXdubmRWRHY1T2diajFBNmxUMFJ4TC1NbDd2eTZmb3BPbUJtdGc3UEtOelRucUw0TnptVjc5aTFocFVvdGNMN0xteWZwbUhzaTVLT1FrN1JOZ0U1SXNNX0VaZHJRY1AtSlJQ0gHPAUFVX3lxTE5wTU0xcDQxZGF0Szd0bXhTMWV0dHVRMXZ6enFveklmQXBuOW9qbzZOWkx4cmkxcnF5d3dSMHMySU1POXEzNDhVQ0lMeGF5aGp3SDBudzdDOU96R2FDRi1uUDRpTzlfbkR5VDh0ZWx2X3BveWRYcVh4ZW1INkxzLWlocXpseERkdC1OalJDTzBucm9HUkp4MzQ3cDdZQmtldG1mdlhzRHBCV0F4Tmx6c0JaMEZCTksxUl9zb00zMmxySUZaQnpTbkp1RFJCY09FSQ?oc=5",
+      "sumber": "google_news_rss (HARIAN DISWAY)",
       "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-05-30T07:00:00+00:00"
+      "keyword": "family gathering perusahaan",
+      "published": "2025-06-15T07:00:00+00:00"
     },
     {
       "nama_event": "Penyelenggaraan Festival Kreatif LittleDoodle - Bisnis.com - Foto",
@@ -6229,19 +5399,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "family day perusahaan",
       "published": "2025-05-15T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Targetkan 6.000 Pelari, Solo Run Fest 2025 Berharap Saingi Jogja Marathon dan Maybank Marathon",
-      "tanggal": null,
-      "lokasi": "Jogja",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWnpJQ0xUMGsxOUZaSGZwcnpLeEFEdE9QZ2ljNHJ6a1EtMjlPWUw3VGlaeGNzT2dkQ1NncXpYbndyaTNBM2pfUzR1RjlIcjM2aC1LeURXR0tkUU1DWEJXdi1jRGFvdGk1UTJXeDQ2TFpMVjFTTEJmNENFaWpjc1ZYVG9JSkxYbjE4bE9nMmRVSE16QnV2eV9ZT3lYX3JkZnBLWGdZWEZ4S1ZrM0R4aXBCLXRGREZVYms1MFBSams2WXZQTENhMVNtZ01WOEZIeWFJYUFvM055VnpuYWPSAeABQVVfeXFMUEFfaE02T0sxVHVFc3VSdTBic2hrMnp4TE9YYW9pTnR4YW9YZFFfTndaNG91cHlPMWN2QlJiaXlDc2FFUmV4eDlqNk1rc3k3ZFlhZHBvcjhESTREX2M3M0VHT3ZOcmRJN1RIazMwaExlSUZadnBSei1aVXF1djFJODF3N3kxbEhTbXV1eWxnMU9jcm1YcjFDcnZ1bkJ1NFA4ZWJKVG1KOTg0eHVUcGd3Q0sxd19WVGk5QS1Hak8zWW9EZFRlbkxBR3RKUDdBQjFIX1E1WEFkaGY2Vi1sQ2V4Y0E?oc=5",
-      "sumber": "google_news_rss (Suara Merdeka Solo)",
-      "segmen": "korporat",
-      "keyword": "jersey fun run",
-      "published": "2025-04-22T07:00:00+00:00"
     },
     {
       "nama_event": "Motivasi Karyawan dan Penguatan Kekeluargaan, Kantor Club Semut Kali Gathering di Bulan Puasa",
@@ -6281,19 +5438,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "family gathering perusahaan",
       "published": "2025-03-03T08:00:00+00:00"
-    },
-    {
-      "nama_event": "IFFA Gelar Fun Run dengan Dresscode Jersey Bola",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTFHdmxoR1AyZXdRWGh2TGlvRG4tODFsNkIxV1R3TjZ0VW8xUDR6cjAxX2dYWXVKRFpfQnVrbHZmYzU4eDVtTnpRN20wLXlLVEE2UG5XWk1UV1dqTkNBc0xEOVZWeE9DTkxGTV9LOEwtNmREeGw3Y245cTczQ2FZQjAxRkRxcnlKRnl0d2VQOA?oc=5",
-      "sumber": "google_news_rss (RRI.co.id)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-02-27T08:00:00+00:00"
     },
     {
       "nama_event": "Pererat Sinergi, Yayasan Airlangga Gelar Family Gathering dan Pembukaan Program Studi Baru",
@@ -6348,19 +5492,6 @@
       "published": "2025-02-14T08:00:00+00:00"
     },
     {
-      "nama_event": "Peserta Radar Sampit Fun Run Semangat Berlatih untuk Sukseskan Event",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYzB1N0V5Z1Q2ajVyaVlRaXFnaEdsOWxST1FLaEN2TWc0eVk2R1hoaFluRHNhT2ltdVVfNFd2X2phcGlPbm9mUUZqVnJTTjNVQl8xRzNHSlBpSXk3REJfRWRBVUYyTkpib2xBeGpwa1BkNmcwdUt1TmFnemVsem42ZktMM20yQjdRYm9keE5WWUZvMDdmNDlRU05Xa1dVTHZ4UWhuM1JyVnQ3SzV0THozc1VERzMtWWJ3YkJRcWRNUU7SAcYBQVVfeXFMT0lZek1aVVRnRFRrVFVNbDBOOVdwNlkzOXZmTVJUOWJ0ckJscldiZHRPaTFINGpTOXYxVkhyZEtJeTRDOUFDSE1IY0ZsaXA5eWZiMVl3ckNTa1ByRUd0UmVHd3FYRFJpb1ZxSFRfVjV5SlM3eGtBNW5Sejg0ck9iN2VnVTlZcVFfcDdRTUNGd1o5Y1Boc29pa0I5S0hjdjlTV3dKaUNQcFJrNmdIQUpIQWVGNGRONnIySWtsS2tXLUxjRkhJcm5R?oc=5",
-      "sumber": "google_news_rss (Jawa Pos)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2025-02-14T08:00:00+00:00"
-    },
-    {
       "nama_event": "Gilang dan Shandy Purnamasari Gelar Employee Gathering J99 Corp. 2025, Beri Rumah hingga Umroh untuk Karyawan",
       "tanggal": null,
       "lokasi": null,
@@ -6400,17 +5531,17 @@
       "published": "2025-01-29T08:00:00+00:00"
     },
     {
-      "nama_event": "Kolaborasi dan Kekompakan Jadi Kunci Sukses Putra Noling Grup",
+      "nama_event": "Unifam Perkuat Sinergi Internal dan Eksternal",
       "tanggal": null,
       "lokasi": null,
       "kategori": "lainnya",
       "penyelenggara": null,
       "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdGZ5MGtQUUpoZmliV0Z6SlRPWUkxVWltTGJ4NDJNOWN0cnYtNGNrdXBsRUg2VE5WYVAyU1c2RTQ1b19pMzdIT2xLSkhEc0dFMWRPVWp5akVMLXdvcmo3QnhxUVNwc3pXWHRGS2pCc1BseW1obTZBTVZ3NHdaaGhTcHBkUFY2UDdsVnRid1pfY0wtalYwLUkyMlhBaWc?oc=5",
-      "sumber": "google_news_rss (Bonepos.com)",
+      "link_resmi": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnVVZnVWYVNFckNmNy1CSzVLTEhqcUlYNXlGM2o4QWJ5QUdrNE4wbGZEbDRsZ1FjOTZacDRMX2c2RFU3YXJLUUNub3R1QzFXYVFsVnpfUTVLSzlVWTd3OUhIZHFYX3VURG9EdEo0TTBCRGUyX2MzUVVUZThsZVoxaUVEbHN3eXVz?oc=5",
+      "sumber": "google_news_rss (investor.id)",
       "segmen": "tidak_diketahui",
-      "keyword": "family gathering perusahaan",
-      "published": "2025-01-19T08:00:00+00:00"
+      "keyword": "family day perusahaan",
+      "published": "2025-01-17T08:00:00+00:00"
     },
     {
       "nama_event": "Unifam Gelar Unifam Connecting Day 2025 untuk Perkuat Sinergi Internal dan Kemitraan Eksternal",
@@ -6569,6 +5700,19 @@
       "published": "2024-11-18T08:00:00+00:00"
     },
     {
+      "nama_event": "34 Tahun LG, Siapkan Langkah Untuk Memperkuat Bisnisnya di Indonesia",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "lainnya",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZWNsTjRnTm9YX0l5TDRtTzRuX1VldXJxdW1kTnFDdl9tR25WWU5fNkhuSEx0SUJVbHJlTmlGX1N1S0IzeU9tTW11UFRST2ZqYkpFNU9iZXIzaW9mb3pEZWtwSUFWSjZSUWlyaUdCanl5NlV3N25kZHlWTl9SZDVEcHZTZ3hMbUJYbUlTSUxwQjJJVm9zZEc0Y3UyQ1VSUQ?oc=5",
+      "sumber": "google_news_rss (SWA.co.id)",
+      "segmen": "tidak_diketahui",
+      "keyword": "family day perusahaan",
+      "published": "2024-11-17T08:00:00+00:00"
+    },
+    {
       "nama_event": "Ribuan Karyawan Biomasa Jaya Abadi Bersatu Melawan Hoax yang Menghancurkan Masa Depan",
       "tanggal": null,
       "lokasi": null,
@@ -6593,19 +5737,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "family gathering perusahaan",
       "published": "2024-11-03T07:00:00+00:00"
-    },
-    {
-      "nama_event": "10 Kata Sambutan Singkat untuk Berbagai Acara, Bikin Kegiatan Lebih Menyenangkan",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHd6LXhxWVVWZEFBNmRNOUkzUFdfRHBCT0Q0UkRfazloeTZjbjZjd3BjdUtjUXNlTmdvZzZ0aGt6dk9FYjF5TzhtcXdLZzhjVHdPTUhqS29rb3pfdzRQR3hiTWF3M1hmbjctN1dsSXpfUlUtUTB1dWtkd1dNd0R0TGNKbDBiRDFHZ1JtcUpXZUFqMDE1S0dYQUdxWGVoR0ZNa3VnNnZQazZxeDRmSzJ6d2VFaS1BZDl6SENJUE9R?oc=5",
-      "sumber": "google_news_rss (Liputan6.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "family gathering perusahaan",
-      "published": "2024-10-28T07:00:00+00:00"
     },
     {
       "nama_event": "Bareng Karyawan, Pringsewu Gelar Gathering Seru",
@@ -6762,6 +5893,19 @@
       "segmen": "korporat",
       "keyword": "gathering karyawan",
       "published": "2024-09-02T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Apresiasi Kerja Karyawan Melalui Family Day",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "gathering",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXRYOEh0RWJYTHR1SHhGOVoyaldHazF6LWZ2aVJZRmFoTGhoeV9HTHU2elFYZmZ6RHdKazJsSEdrYnVmTTQzOXpKbHJaTlpRajNiOUFGVHRKanl3anVRMDRBSkpHdTYtTHZMM1pOQWVSN280clFKWjdIYWNBOTRWSWlQMldYRzNFN0NwcQ?oc=5",
+      "sumber": "google_news_rss (RRI.co.id)",
+      "segmen": "korporat",
+      "keyword": "family day perusahaan",
+      "published": "2024-08-27T07:00:00+00:00"
     },
     {
       "nama_event": "PT Junama Inti Karma Gelar Family Gathering Bangkitkan Semangat Karyawan",
@@ -7167,19 +6311,6 @@
       "published": "2023-12-07T08:00:00+00:00"
     },
     {
-      "nama_event": "Brand Sports Apparel Duraking Akan Gelar Event Fun Run Pada Maret 2024",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUFxSElKbjZkSjdNUHBqdVlxLW5BWmo4NmdJWmhVbUtxc3VXYnhDUWlkV2VDZEhmbUh4WXVUTEhTdXAzMy1QbXFLbl83cEdhSl9tU2FKSTRxczBsUV9xZzFnWmViTnAwYlJ4TWcxdmVSTXhXN3F0ZUxRQndkZjVwME1xYUxWdG5vajdVNlBpQWk3b2p6Q29LQV9PMA?oc=5",
-      "sumber": "google_news_rss (infobdg.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2023-12-07T08:00:00+00:00"
-    },
-    {
       "nama_event": "Perkuat Pesan Perusahaan Bagi Karyawannya, LG Gelar Life’s Good Day Campaign di Indonesia",
       "tanggal": null,
       "lokasi": null,
@@ -7204,19 +6335,6 @@
       "segmen": "korporat",
       "keyword": "family gathering perusahaan",
       "published": "2023-11-27T08:00:00+00:00"
-    },
-    {
-      "nama_event": "Event 10K Fun Run Batam Pos Banjir Peminat",
-      "tanggal": null,
-      "lokasi": "Batam",
-      "kategori": "lari",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0c1RGdLUWNzSHNGZXFVa202NXk5RnJ3OFQ4VmRpS2tUbUUyaGZKZ0ExNjdydC1GZU9id21JYTFjelEtbzZESk9MQVRLd2xScVBrbi1najlDZTE1eHhKLXdUdkdJWGRoa04tTGNOMGdVQ19xYTVOd0k4ZzFoV1dKdmwtOA?oc=5",
-      "sumber": "google_news_rss (Batam Pos)",
-      "segmen": "tidak_diketahui",
-      "keyword": "jersey fun run",
-      "published": "2023-11-17T08:00:00+00:00"
     },
     {
       "nama_event": "Eratkan Rasa Kekeluargaan, PT Astra Otoparts RDC Sidoarjo Gelar Family Day",
@@ -7323,6 +6441,19 @@
       "published": "2023-10-30T07:00:00+00:00"
     },
     {
+      "nama_event": "Bahagianya Karyawan Asia Group saat Ikuti Family Gathering di Pangandaran",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "gathering",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaE5nR1k2OU9mN3U1S0JqV1JqaGFJdEtHdUlmY240dkFFbXdnTEd4RzNkZ2dZMVZTemhOazdpSmdxTGlRSS1VbEdlV09RTkZ3WmRONDlQZFlWX3JIQURoZnUxdnZLbmZZTVpTWVJjUmUyeElCbXVrdHZEVF9XX2o2S3VPMG1fSGppZzI2N2JYdXloWS1EN3VZQUstekphVWFBSjVtcS1mSm9KVFNqdGFfNU14cnHSAbMBQVVfeXFMTzJlVlR5UXNTek5mdFVrN0U4dkRJd1llTmdZaURLc2NWdk80QXFKdnlvZE9Lb2t5YmJJSGttMzFsLVJiZ0dUOFJOT1RDOGRmRmswRVVqak1NZmFiS1NLai1SeUFVYV9wSnFhT0lDQ2FvRkVsNVZ1Ui0xZm0zWEhqanlmVU5RMzhxRWhHejloNm51MFBZY19XWk5neXBURmdLd0prS3NhZm1XcThoTDFHQ2l0UG8?oc=5",
+      "sumber": "google_news_rss (iNews.ID)",
+      "segmen": "korporat",
+      "keyword": "gathering karyawan",
+      "published": "2023-10-25T07:00:00+00:00"
+    },
+    {
       "nama_event": "Amal Zone Menyediakan Employee Gathering, Perlu Ga Sih untuk Karyawan?",
       "tanggal": null,
       "lokasi": null,
@@ -7346,6 +6477,19 @@
       "sumber": "google_news_rss (NUSABALI.com)",
       "segmen": "tidak_diketahui",
       "keyword": "family gathering perusahaan",
+      "published": "2023-10-08T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Semarak perayaan HUT KAI ke-78 di Divre I Sumut",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "hut",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalJFZjhSZGdRUTVlZkhVaXB4U0V1MGFub0owSnVoZm9XMUxGbnJMZmp4YXFBbHNBWWx4SWxyNGFPQXluYmUySmwyU2E5WU13amNyUGtuN3c0NVVXN3A2X1JEMG9FUzVMZ2h1R2U4cGRHMHJFQjJndzRnM0JlWGxKMW95ZmtaX1lJUG1ZbVNaeVp5cHRB0gGaAUFVX3lxTFBLSkpuVjRQZGxiajdPWUcxZ2J2NVg1Z1VtdXZZX0NJYk5jNWhkY3AwSHllejdZN1VyTk9IRkt5Xy0zWWxaY0FBNXl4SHRYdXdreHNFVFZ3aTVMZnJmLXVkLTBpYmJNQmQwZHhQQ0g5Wkp1Q2FjMXI4eFpJOW5TSjFYMFJjd1RoVkNGMk9KbHBQT2JJRTBUTURuYmc?oc=5",
+      "sumber": "google_news_rss (ANTARA News Sumatera Utara)",
+      "segmen": "tidak_diketahui",
+      "keyword": "HUT BUMN fun run",
       "published": "2023-10-08T07:00:00+00:00"
     },
     {
@@ -7451,6 +6595,19 @@
       "segmen": "tidak_diketahui",
       "keyword": "family day perusahaan",
       "published": "2023-07-16T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Outing Kantor Bukan Natura dan Bisa Dibiayakan oleh Pemberi Kerja",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "gathering",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlhfTGV2dUdyeHhUdVE4eWJPSjcyRE1rS05pWGtyNUViZkpwYTRmZzRvN0xZdHRybzJHNUN4OGlPOFRrWHFrcW1xeHo5TGN6Rk9xUElHQkRFX3gtTkVpUGlGX014S3lZYy16eUF3WUU2RG1RVklmLTVNaXRkWXNrNFhnaXFqMGRoV2VCZ1l3UVVneXRURnN0RHd0cFZZVk5ud1NVVEhGcjI2bUxwbXhBTjY1TQ?oc=5",
+      "sumber": "google_news_rss (DDTCNews)",
+      "segmen": "korporat",
+      "keyword": "gathering karyawan",
+      "published": "2023-07-07T07:00:00+00:00"
     },
     {
       "nama_event": "Hindari Karyawan Stress, Menkeu Bebaskan Pajak Outing Kantor",
@@ -7726,19 +6883,6 @@
       "published": "2022-09-14T07:00:00+00:00"
     },
     {
-      "nama_event": "Bareng 2D Tour & Travel, Batik Salma Cirebon Gelar Familly Gathering Goes to Jogja",
-      "tanggal": null,
-      "lokasi": "Jogja",
-      "kategori": "gathering",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3RqMHlnemgzWUpYWWFBOTlCeHBSeXlWeTdseHFQelBacTBFYUI4cFN3WWtRVEo2bkxIYVlEZ1pvaWJsZ0VJTjNjQVYyNkVvNWRmeDI1aUd1US1zT1RxSmtwUGkyN1hNclBjRC1FVWN4enBaeVpHcVpkWVloYzBTdVh3SEZuZTBIMWhRUHlKSWllZGtER2l6TW1NR0NqZlVNanhtMW1mQzlGZnNDVFNz?oc=5",
-      "sumber": "google_news_rss (fajarsatu.com)",
-      "segmen": "tidak_diketahui",
-      "keyword": "gathering karyawan",
-      "published": "2022-09-14T07:00:00+00:00"
-    },
-    {
       "nama_event": "Family Gathering 2022 PT NT. Piston Ring Indonesia di Gelar di Pantai Pangandaran Jawa Barat",
       "tanggal": null,
       "lokasi": null,
@@ -7763,19 +6907,6 @@
       "segmen": "tidak_diketahui",
       "keyword": "family gathering perusahaan",
       "published": "2022-07-18T07:00:00+00:00"
-    },
-    {
-      "nama_event": "Pengeboran Sumur Eksplorasi Timpan-1, Perusahaan Inggris Temukan 'Harta Karun' Migas di Aceh",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "lainnya",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeGRIanA0clNzVVpQVFdvSXhDMVJyRHNvckhJMWNKMnlSOTVjZ3NhQ3VxdTRZY3lGWWxZZnNwVUZKSFg4RFBOT2Z3RGtWalVJM3hZUFgzbTBEQ2lKTGU4SUpXTFd0QXRTUGZqZFQtNmw0c0lYY0NPTmRPRHlMR3hYMzFKU2NjaVFBMERZMmhYeUNvN1ZxWG9fWG5vMEIwZzd3RUpRWXhYR3dMbUNtY1Q3S2FqV2czcjQ0U1lLVWFUNVZjNVhpcndJ?oc=5",
-      "sumber": "google_news_rss (Serambinews.com)",
-      "segmen": "korporat",
-      "keyword": "family day perusahaan",
-      "published": "2022-07-12T07:00:00+00:00"
     },
     {
       "nama_event": "Karyawan PT Prima Konstruksi Utama Cilegon Adakan Family Gathering",
@@ -7815,6 +6946,19 @@
       "segmen": "tidak_diketahui",
       "keyword": "family day perusahaan",
       "published": "2022-03-28T07:00:00+00:00"
+    },
+    {
+      "nama_event": "Menjalin Silahturahmi, PT. Nusantara Surya Sakti Menggelar Family Gathering",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "gathering",
+      "penyelenggara": "PT. Nusantara Surya Sakti Menggelar",
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbGl2TmZPOUFzdlRmMlJvNm1CYXlLSXVvbjBMV1BPX3RYZE90X1ZLdndpb3BCeHQzeGJOV0lVV1p5Y0Rrb3BCZzFkbVdSSV9NQkV0Y2pWaDZWY1ozVW90OGtZSjRoUUFHdjFQOVNmd3dIZXFCTVh2MTVYRmc4OEtuaEhYMW1vdzAxOXF2OW85WVRZSG1Sb1pxM0UxV2VoZw?oc=5",
+      "sumber": "google_news_rss (Merposnews.com)",
+      "segmen": "tidak_diketahui",
+      "keyword": "family gathering perusahaan",
+      "published": "2022-03-27T07:00:00+00:00"
     },
     {
       "nama_event": "Buruh sawit di Tapin laporkan dugaan kecurangan perusahaan",
@@ -7995,7 +7139,7 @@
       "link_resmi": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFBFdDMwOXdQcG1QempGRUd3a2Y1RWt2UGI1M2JCX2RpWUJuM1dxV2xfU3BMdDRDOV8wWGxBNVZWRnJaWXg3dThaZFZVQ0t3TWhTOUl6eXZXTHd5MkQ4UVJyY2tHZThISWRjSVIyelFfanNGVE5WcEdxc2NUNTF4b3FRZXowTm44UHdieFlaNnFDRThVT1c0dWRkRjhibFotZWtPNC1Ebw?oc=5",
       "sumber": "google_news_rss (Kompasiana.com)",
       "segmen": "korporat",
-      "keyword": "family gathering perusahaan",
+      "keyword": "family day perusahaan",
       "published": "2019-10-24T07:00:00+00:00"
     },
     {
@@ -8142,19 +7286,6 @@
       "published": "2018-03-27T07:00:00+00:00"
     },
     {
-      "nama_event": "3.000 Karyawan Jasa Marga Meriahkan Employee Gathering",
-      "tanggal": null,
-      "lokasi": null,
-      "kategori": "gathering",
-      "penyelenggara": null,
-      "kontak_resmi": null,
-      "link_resmi": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFB4cDFWdmdpa3pMWWR6VGplaExTenJuejlQb3U4bzQ0TnNHN3JoSlMtWHljYU5tNmEwUUs3ZXNadHFjeU12Q3Eyc2VCTXpKdnNVQlV0Qkh0VnhaMUJXdjV6RjZ0NWdrbGRWZW56RGE3T3habEtZYWRERkJrMW04aVpVaC1ibmdaYWF0SG9BMnBCbWZzVEZKUk82WkRqNk1IbU1RWEY2dw?oc=5",
-      "sumber": "google_news_rss (detikNews)",
-      "segmen": "korporat",
-      "keyword": "gathering karyawan",
-      "published": "2018-03-03T08:00:00+00:00"
-    },
-    {
       "nama_event": "Bhabinkamtibmas dan Babinsa Kelurahan Pasir Jaya, Hadiri Kegiatan Family Gathering di PT. Cometta Can",
       "tanggal": null,
       "lokasi": null,
@@ -8192,6 +7323,19 @@
       "segmen": "tidak_diketahui",
       "keyword": "family day perusahaan",
       "published": "2016-12-19T08:00:00+00:00"
+    },
+    {
+      "nama_event": "Berita General - Grup Jaya Gelar Family Gathering Untuk Rayakan HUT Ke-55 Di Ancol",
+      "tanggal": null,
+      "lokasi": null,
+      "kategori": "gathering",
+      "penyelenggara": null,
+      "kontak_resmi": null,
+      "link_resmi": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGRPMnVLZDBxMDFWcnNFYTFNdGtBT2ZXTkdvSW1vbGZ3Rm5vVGNNRmViaVRlc1Jvb2cwa1VvbDhwblFCdlItdGtRYjJoMkxxUzcta1phbDJQc2kyOWNDN19qWFdKeVpzOTc5X0xpOV9rODFrRU1UdnVPUmE5MG1wMlE2a2gwX3lyTkpDUTkxYU4wTHBWZjFGWlFRZFlHUjU0NFUyNUN2dW1PTmQ2eC1xY0czRkhJVHc?oc=5",
+      "sumber": "google_news_rss (Ancol Korporat)",
+      "segmen": "tidak_diketahui",
+      "keyword": "family gathering perusahaan",
+      "published": "2016-09-19T07:00:00+00:00"
     }
   ]
 }
